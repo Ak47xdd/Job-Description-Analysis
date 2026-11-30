@@ -105,6 +105,9 @@ SYNONYM_MAP = {
     'nosql':                    'sql',
 
     # vectordb 
+    'vector search':            'vectordb',
+    'vector db':                'vectordb',
+    'vector dbs':               'vectordb',
     'azure ai search':          'vectordb',
     'vector database':          'vectordb',
     'vector store':             'vectordb',
@@ -304,6 +307,9 @@ CANONICAL_LABEL_MAP = {
     "deep neural networks": "deep learning",
     "tensorflow/pytorch": "deep learning",
     # Vector DB aliases
+    "vector search": "vectordb",
+    "vector db": "vectordb",
+    "vector dbs": "vectordb",
     "vector databases": "vectordb",
     "vector database": "vectordb",
     "vector store": "vectordb",
