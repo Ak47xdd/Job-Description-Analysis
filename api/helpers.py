@@ -5,7 +5,7 @@ import re
 
 SKILL_CATEGORIES: dict[str, list[str]] = {
     "Core Skills": ["python", "sql", "ml", "nlp", "r", "feature engineering", "model training", "model evaluation", "statistics"],
-    "Frameworks & Libraries": ["langchain", "langgraph", "tensorflow/pytorch", "scikit-learn", "pandas", "numpy", "hugging face", "llamaindex", "crewai", "autogen", "n8n", "mlflow"],
+    "Frameworks & Libraries": ["langchain", "langgraph", "tensorflow/pytorch", "scikit-learn", "pandas", "numpy", "hugging face", "llamaindex", "crewai", "autogen", "n8n", "mlflow", "fastapi", "pydantic"],
     "Infrastructure": ["docker", "kubernetes", "aws/azure", "ci/cd", "git", "github", "mlops", "system design"],
     "AI / GenAI": ["llms", "rag", "vectordb", "genai", "agents", "mcp", "prompt engineering", "anthropic /openai sdks", "openai"],
     "Web & Full Stack": ["apis", "react", "javascript", "full stack", "django", ".net", "c#", "c++", "java"],
