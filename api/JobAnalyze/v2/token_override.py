@@ -43,6 +43,9 @@ SEMANTIC_ONLY_LABELS = frozenset({
 # This map is deliberately conservative; it does not infer a tool from a
 # related ecosystem term (e.g. GitHub does not count as the exact token Git).
 EXACT_KEYWORD_ALIASES = {
+    "vector db": "vectordb",
+    "vector database": "vectordb",
+    "vector databases": "vectordb",
     "fast api": "fastapi",
     "j meter": "jmeter",
     "figma design": "figma",
@@ -53,6 +56,8 @@ EXACT_KEYWORD_ALIASES = {
 }
 
 EXACT_MATCH_MARGIN = 0.02
+HIGH_SIGNAL_PROBABILITY_BOOST = 0.15
+HIGH_SIGNAL_BOOST_LABELS = frozenset({"mcp", "vectordb"})
 
 def select_regex_fallback_labels(
     label_vocab: list[str],
@@ -149,6 +154,7 @@ def apply_token_matching_override(
     thresholds: np.ndarray | list[float] | None = None,
     margin: float = EXACT_MATCH_MARGIN,
     matched_labels: list[str] | None = None,
+    high_signal_boost: float = HIGH_SIGNAL_PROBABILITY_BOOST,
 ) -> tuple[np.ndarray, list[str]]:
     """Promote exact lexical hits above their own calibrated threshold.
 
@@ -166,6 +172,8 @@ def apply_token_matching_override(
         )
     if margin < 0:
         raise ValueError("margin must be non-negative.")
+    if not 0.0 <= high_signal_boost <= 1.0:
+        raise ValueError("high_signal_boost must be between 0 and 1.")
 
     threshold_values = None if thresholds is None else np.asarray(thresholds, dtype=np.float32)
     if threshold_values is not None and threshold_values.shape != scores.shape:
@@ -180,8 +188,13 @@ def apply_token_matching_override(
         if threshold_values is None:
             scores[index] = max(float(scores[index]), 0.90)
         else:
+            # First guarantee eligibility at the calibrated per-skill threshold.
             scores[index] = max(
                 float(scores[index]),
                 min(1.0, float(threshold_values[index]) + margin),
             )
+        # A small ranking boost is applied only to selected high-signal labels.
+        # It never replaces the threshold guarantee above.
+        if str(label).strip().lower() in HIGH_SIGNAL_BOOST_LABELS:
+            scores[index] = min(1.0, float(scores[index]) + high_signal_boost)
     return scores, matches
