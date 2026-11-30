@@ -8,6 +8,7 @@
 const char PYTHON_INSTALL[50] = "winget install python3";
 
 const char REMAINING_COMMANDS[100] = "pip install jobselect && jobselect";
+const char UPDATE_COMMANDS[100] = "pip install jobselect --update && jobselect";
 
 void install_py()
 {
@@ -17,7 +18,7 @@ void install_py()
 
     if (res_py == -1)
     {
-        printf("Could not install python\n");
+        printf("Could not install python, skipping\n");
     }
 }
 
@@ -36,7 +37,7 @@ int refresh_and_continue()
     Sleep(1500);
 
     char parameters[256];
-    snprintf(parameters, sizeof(parameters), "/k %s", REMAINING_COMMANDS);
+    snprintf(parameters, sizeof(parameters), "/k %s", REMAINING_COMMANDS || UPDATE_COMMANDS);
 
     INT_PTR result = (INT_PTR)ShellExecute(
         NULL,        // No parent window
