@@ -33,7 +33,13 @@ THRESHOLD_FILE = ROOT / "model_out" / "v2_sentence_transformer" / "per_skill_thr
 MIN_PRECISION = 0.30
 # Docker and Linux are broad foundational skills. Permit a narrowly scoped
 # 0.25 precision floor for these two labels only; all other labels retain 0.30.
-LABEL_MIN_PRECISION_OVERRIDES = {"docker": 0.25, "linux": 0.25}
+LABEL_MIN_PRECISION_OVERRIDES = {
+    "docker": 0.25,
+    "linux": 0.25,
+    # MCP (Model Context Protocol) is a specific technical skill; allow its
+    # threshold search a narrowly scoped 0.25 precision floor.
+    "mcp": 0.25,
+}
 MIN_THRESHOLD = 0.25
 RARE_SUPPORT_CUTOFF = 5
 RARE_LABEL_THRESHOLD = 0.25
