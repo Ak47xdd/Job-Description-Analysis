@@ -1,4 +1,5 @@
 import numpy as np
+import pytest
 
 from api.JobAnalyze.v2.token_override import (
     apply_token_matching_override,
@@ -113,3 +114,40 @@ def test_rare_fallback_requires_exact_explicit_skill_name():
         fallback_labels,
         "JMeter and FastAPI are required; SQLAlchemy is used elsewhere.",
     ) == ["fastapi", "jmeter"]
+
+
+
+def test_vector_db_alias_and_high_signal_probability_boost():
+    labels = ["mcp", "vectordb", "python"]
+    probabilities = np.array([0.10, 0.10, 0.50], dtype=np.float32)
+    thresholds = np.array([0.60, 0.55, 0.40], dtype=np.float32)
+
+    updated, matched = apply_token_matching_override(
+        probabilities,
+        labels,
+        "MCP and Vector DB are required.",
+        thresholds=thresholds,
+    )
+
+    assert matched == ["mcp", "vectordb"]
+    assert updated[0] >= thresholds[0]
+    assert updated[1] >= thresholds[1]
+    assert updated[0] > thresholds[0] + 0.15 - 1e-6
+    assert updated[1] > thresholds[1] + 0.15 - 1e-6
+    assert updated[2] == probabilities[2]
+
+
+def test_high_signal_boost_can_be_disabled_with_zero_boost():
+    labels = ["mcp"]
+    probabilities = np.array([0.10], dtype=np.float32)
+    thresholds = np.array([0.60], dtype=np.float32)
+
+    updated, _ = apply_token_matching_override(
+        probabilities,
+        labels,
+        "MCP",
+        thresholds=thresholds,
+        high_signal_boost=0.0,
+    )
+
+    assert updated[0] == pytest.approx(0.62, abs=1e-6)
