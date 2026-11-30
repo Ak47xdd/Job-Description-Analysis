@@ -106,6 +106,7 @@ def memory_diagnostics() -> dict:
         "batchSize": BATCH_SIZE,
         "thresholdFile": SBERT_THRESHOLD_FILE or str(ROOT / "model_out" / "v2_sentence_transformer" / "per_skill_thresholds.json"),
         "semanticAliasesEnabled": SEMANTIC_ALIAS_ENABLED,
+        "exactKeywordBoostEnabled": os.getenv("SBERT_EXACT_KEYWORD_BOOST", "true").strip().lower() not in {"0", "false", "no"},
         "semanticAliasMinScore": SEMANTIC_ALIAS_MIN_SCORE,
         "semanticAliasMargin": SEMANTIC_ALIAS_MARGIN,
         "artifactManifestRequired": ARTIFACT_MANIFEST_REQUIRED,
@@ -601,12 +602,14 @@ def _apply_hybrid_token_override(probabilities, label_vocab, job_desc, threshold
 
     for index in range(probabilities.shape[0]):
         raw_text = str(job_desc[index] if isinstance(job_desc, list) else job_desc or "")
+        boost_enabled = os.getenv("SBERT_EXACT_KEYWORD_BOOST", "true").strip().lower() not in {"0", "false", "no"}
         updated, _matches = apply_token_matching_override(
             probabilities[index],
             label_vocab,
             raw_text,
             thresholds=thresholds,
             matched_labels=exact_matches[index] if exact_matches is not None else None,
+            high_signal_boost=0.15 if boost_enabled else 0.0,
         )
         probabilities[index] = updated
     return probabilities
@@ -730,6 +733,21 @@ def JobAnalyze_v2_SBERT_batch(job_descs, role="", job_type="", top_k=50):
                         output = [item for item in output if item[0].lower() != "nlp"][: top_k - 1] + [
                             item for item in output if item[0].lower() == "nlp"
                         ]
+
+            # FastAPI and Pydantic are not classifier-vocabulary labels in this
+            # build. Preserve their exact explicit mentions as deterministic,
+            # output-only skills (no retraining or fabricated model probability).
+            if os.getenv("SBERT_EXACT_KEYWORD_BOOST", "true").strip().lower() not in {"0", "false", "no"}:
+                from .token_override import skill_is_explicitly_present
+                for output_label, patterns in (
+                    ("fastapi", ("fastapi", "fast api")),
+                    ("pydantic", ("pydantic",)),
+                ):
+                    if any(skill_is_explicitly_present(pattern, batch_descs[local_index] or "") for pattern in patterns):
+                        output = [(skill, score) for skill, score in output if skill.lower() != output_label]
+                        output.append((output_label, 1.0))
+                output.sort(key=lambda item: -item[1])
+                output = output[:top_k]
 
             results.append(output)
 
