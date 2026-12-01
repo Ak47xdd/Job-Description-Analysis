@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v9-clean-umbrella-labels"
+TAXONOMY_VERSION = "v10-parent-buckets-and-title-case"
 
 SYNONYM_MAP = {
     # docker 
@@ -569,6 +569,46 @@ CANONICAL_LABEL_MAP = {
     "ci/cd pipelines": "ci/cd",
     "github pipelines": "ci/cd",
     "devops monitoring": "devops",
+
+    # Consolidate framework/tool-specific noise into broad, reusable skills.
+    # Aliases are pooled before support counting; model keys remain lowercase.
+    "fastapi": "apis",
+    "fast api": "apis",
+    "flask": "python",
+    "django": "python",
+    "pydantic": "python",
+    "uvicorn": "apis",
+    "gunicorn": "apis",
+    "starlette": "apis",
+    "express": "apis",
+    "express.js": "apis",
+    "swagger": "apis",
+    "openapi": "apis",
+    "api development": "apis",
+    "api development frameworks": "apis",
+    "claude code": "ai tooling",
+    "cursor": "ai tooling",
+    "codex": "ai tooling",
+    "github copilot": "ai tooling",
+    "copilot": "ai tooling",
+    "langchain": "ai tooling",
+    "langgraph": "ai tooling",
+    "vector db": "vectordb",
+    "vector dbs": "vectordb",
+    "vector database": "vectordb",
+    "vector databases": "vectordb",
+    "vector store": "vectordb",
+    "vector stores": "vectordb",
+    "embedding database": "vectordb",
+    "embedding databases": "vectordb",
+    "embedding store": "vectordb",
+    "chromadb": "vectordb",
+    "chroma db": "vectordb",
+    "pinecone": "vectordb",
+    "weaviate": "vectordb",
+    "qdrant": "vectordb",
+    "faiss": "vectordb",
+    "milvus": "vectordb",
 
 }
  
