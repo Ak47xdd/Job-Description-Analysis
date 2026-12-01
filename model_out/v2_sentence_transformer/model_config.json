@@ -10,11 +10,11 @@
   "dropout": 0.3,
   "batch_size": 32,
   "epochs": 170,
-  "best_test_loss": 0.18142028284627337,
+  "best_test_loss": 0.18143317158832106,
   "loss": "BCEWithLogitsLoss",
   "positive_class_weighting": "sqrt((negative_count + 1) / (positive_count + 1))",
   "positive_class_weight_min": 1.0,
   "positive_class_weight_max": 20.0,
-  "classifier_pt_sha256": "53dc7b271e3534adc9a3f40cf8dccee15415d2a65a49955c356739bca5d8dadc",
-  "classifier_npz_sha256": "78bd2965d7f16f9d37eed5f4fd94d2a835e905264de51bdb6766554ca552744d"
+  "classifier_pt_sha256": "1c0e61fd21fa61270733a18e966340b8b8efa87f2045f48407d34a5bd5538a5a",
+  "classifier_npz_sha256": "b1b34c979f25c98cccb123b35614ac273081c7cbe5de22e2cb2cc4697ce25c9f"
 }
