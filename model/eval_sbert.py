@@ -91,9 +91,10 @@ def main():
     label_min_precisions = np.full(len(vocab), MIN_PRECISION, dtype=np.float64)
     label_min_precision_by_name = {}
     for label_idx, label in enumerate(vocab):
-        if label in LABEL_MIN_PRECISION_OVERRIDES:
-            label_min_precisions[label_idx] = LABEL_MIN_PRECISION_OVERRIDES[label]
-            label_min_precision_by_name[label] = float(LABEL_MIN_PRECISION_OVERRIDES[label])
+        override = LABEL_MIN_PRECISION_OVERRIDES.get(label.casefold())
+        if override is not None:
+            label_min_precisions[label_idx] = override
+            label_min_precision_by_name[label] = float(override)
 
     thresholds, threshold_f1, threshold_precision = optimize_per_label_thresholds(
         y_test,
