@@ -22,9 +22,11 @@ from iterstrat.ml_stratifiers import MultilabelStratifiedShuffleSplit
 
 try:
     from .sym_map import CANONICAL_LABEL_MAP, SYNONYM_MAP, TAXONOMY_VERSION
+    from ..label_display import display_label
     from .dataset_source import sync_latest_clean_dataset
 except ImportError:
     from sym_map import CANONICAL_LABEL_MAP, SYNONYM_MAP, TAXONOMY_VERSION
+    from label_display import display_label
     from dataset_source import sync_latest_clean_dataset
 
 
@@ -111,25 +113,28 @@ def main() -> None:
     df["skill_list"] = df["tech_skills"].apply(normalizer)
 
     freq = Counter(s for lst in df["skill_list"] for s in lst)
-    vocab = sorted([
+    internal_vocab = sorted([
         s for s, count in freq.items()
         if count >= MIN_LABEL_FREQUENCY and s.strip().casefold() not in GENERIC_LABELS
     ])
-    if not vocab:
+    if not internal_vocab:
         raise ValueError("No v2 labels survived the minimum frequency filter.")
 
-    vocab_index = {label: i for i, label in enumerate(vocab)}
-    y = np.zeros((len(df), len(vocab)), dtype=np.float32)
+    # Keep lowercase keys for matching; persist readable display labels while
+    # preserving the exact same output-column order.
+    vocab = [display_label(label) for label in internal_vocab]
+    vocab_index = {label: i for i, label in enumerate(internal_vocab)}
+    y = np.zeros((len(df), len(internal_vocab)), dtype=np.float32)
     for row_idx, skill_list in enumerate(df["skill_list"]):
         for skill in skill_list:
             label_idx = vocab_index.get(skill)
             if label_idx is not None:
                 y[row_idx, label_idx] = 1.0
 
-    if y.shape[1] != len(vocab):
+    if y.shape[1] != len(internal_vocab):
         raise RuntimeError(
             f"Internal v2 label construction error: y has {y.shape[1]} columns "
-            f"but vocab has {len(vocab)} labels."
+            f"but vocab has {len(internal_vocab)} labels."
         )
 
     jd_input = (
@@ -189,10 +194,10 @@ def main() -> None:
         print("WARNING: labels with zero test positives (per-label test metrics are not "
               "meaningful for these labels): " + ", ".join(test_zero))
 
-    if y_train.shape[1] != len(vocab) or y_test.shape[1] != len(vocab):
+    if y_train.shape[1] != len(internal_vocab) or y_test.shape[1] != len(internal_vocab):
         raise RuntimeError(
             "Generated v2 split labels do not match label_vocab_v2.json dimensions. "
-            f"train={y_train.shape[1]}, test={y_test.shape[1]}, vocab={len(vocab)}."
+            f"train={y_train.shape[1]}, test={y_test.shape[1]}, vocab={len(internal_vocab)}."
         )
 
     V2_DIR.mkdir(parents=True, exist_ok=True)
