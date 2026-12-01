@@ -14,6 +14,7 @@ from collections import Counter
 from pathlib import Path
 import pickle
 import re
+import sys
 
 import numpy as np
 import pandas as pd
@@ -25,6 +26,7 @@ try:
     from ..label_display import display_label
     from .dataset_source import sync_latest_clean_dataset
 except ImportError:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
     from sym_map import CANONICAL_LABEL_MAP, SYNONYM_MAP, TAXONOMY_VERSION
     from label_display import display_label
     from dataset_source import sync_latest_clean_dataset
