@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v10-parent-buckets-and-title-case"
+TAXONOMY_VERSION = "v11-broad-skill-buckets-and-title-case"
 
 SYNONYM_MAP = {
     # docker 
@@ -609,6 +609,71 @@ CANONICAL_LABEL_MAP = {
     "qdrant": "vectordb",
     "faiss": "vectordb",
     "milvus": "vectordb",
+
+
+    # v11: consolidate framework / tool names into broad skill families.
+    # FastAPI and related web frameworks are API skills; Python libraries
+    # remain under Python; infrastructure automation tools share one bucket.
+    "terraform": "platform engineering",
+    "terraform cloud": "platform engineering",
+    "terraform enterprise": "platform engineering",
+    "terraform modules": "platform engineering",
+    "terragrunt": "platform engineering",
+    "opentofu": "platform engineering",
+    "ansible": "platform engineering",
+    "pulumi": "platform engineering",
+    "cloudformation": "platform engineering",
+    "aws cloudformation": "platform engineering",
+    "packer": "platform engineering",
+    "chef": "platform engineering",
+    "puppet": "platform engineering",
+    "saltstack": "platform engineering",
+    "crossplane": "platform engineering",
+    "infrastructure provisioning": "platform engineering",
+    "infrastructure as code tools": "platform engineering",
+
+    # API-specific subskills and tooling are represented by the broad APIs label.
+    "api design": "apis",
+    "api integrations": "apis",
+    "api integration": "apis",
+    "api testing": "apis",
+    "api development": "apis",
+    "api gateway": "apis",
+    "api gateways": "apis",
+    "web api": "apis",
+    "web apis": "apis",
+    "restful apis": "apis",
+    "postman": "apis",
+
+    # Python ecosystem frameworks / validation libraries use the Python bucket.
+    "pydantic": "python",
+    "marshmallow": "python",
+    "sqlalchemy": "python",
+    "pytest": "python",
+    "py test": "python",
+
+    # Keep Security as the broad parent category; fold common variants into it.
+    "cyber security": "security",
+    "cybersecurity": "security",
+    "information security": "security",
+    "infosec": "security",
+    "application security": "security",
+    "appsec": "security",
+    "cloud security": "security",
+    "network security": "security",
+    "endpoint security": "security",
+    "data security": "security",
+    "security engineering": "security",
+    "security operations": "security",
+    "security testing": "security",
+
+    # Normalize vector database wording to the existing Vector DB bucket.
+    "vector db": "vectordb",
+    "vector databases": "vectordb",
+    "vector database": "vectordb",
+    "vector stores": "vectordb",
+    "embedding database": "vectordb",
+    "embedding databases": "vectordb",
 
 }
  
