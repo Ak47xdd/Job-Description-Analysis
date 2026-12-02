@@ -155,5 +155,6 @@ def display_label(label: str) -> str:
     def format_token(token: str) -> str:
         return _WORD_OVERRIDES.get(token.casefold(), token[:1].upper() + token[1:].lower())
 
-    # Keep separators while formatting each human-readable word.
-    return re.sub(r"[^ /+-]+", lambda match: format_token(match.group(0)), value)
+    # Normalize Unicode dashes and title-case every word on either side.
+    value = re.sub(r"[‐‑‒–—]", "-", value)
+    return re.sub(r"[^ /+\-_]+", lambda match: format_token(match.group(0)), value)
