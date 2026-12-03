@@ -7,6 +7,18 @@
     "Linux": 0.25,
     "MCP": 0.25
   },
+  "force_enable_threshold_overrides": {
+    "MCP": 0.3
+  },
+  "force_enabled_precision_warnings": [
+    {
+      "label": "MCP",
+      "threshold": 0.3,
+      "measured_precision": 0.0,
+      "configured_min_precision": 0.25
+    }
+  ],
+  "force_enable_policy": "Configured labels remain active at their fixed threshold even when constrained optimization is infeasible; measured precision is reported but is not guaranteed to meet the configured floor.",
   "effective_min_precision_by_label": {
     ".NET": 0.3,
     "2d Drawings": 0.3,
@@ -2236,7 +2248,6 @@
     "Mat 3d",
     "Material Selection",
     "Maze",
-    "MCP",
     "Mechatronics",
     "Medallia",
     "Meta",
@@ -5586,10 +5597,10 @@
       "status": "disabled"
     },
     "MCP": {
-      "threshold": 1.0,
+      "threshold": 0.3,
       "best_f1": 0.0,
       "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "status": "active"
     },
     "Mechanical Design": {
       "threshold": 0.5,
