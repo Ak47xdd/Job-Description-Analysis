@@ -137,6 +137,22 @@ def test_vector_db_alias_and_high_signal_probability_boost():
     assert updated[2] == probabilities[2]
 
 
+@pytest.mark.parametrize(
+    ("phrase", "expected"),
+    [
+        ("MCP", ["mcp"]),
+        ("model context protocol", ["mcp"]),
+        ("vectordb", ["vectordb"]),
+        ("vector db", ["vectordb"]),
+        ("vector database", ["vectordb"]),
+        ("pgvector", ["vectordb"]),
+    ],
+)
+def test_mcp_and_vector_database_aliases(phrase, expected):
+    labels = ["mcp", "vectordb", "python"]
+    assert detect_exact_keyword_matches(labels, f"Experience with {phrase}.") == expected
+
+
 def test_high_signal_boost_can_be_disabled_with_zero_boost():
     labels = ["mcp"]
     probabilities = np.array([0.10], dtype=np.float32)
