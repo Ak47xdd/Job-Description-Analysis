@@ -43,9 +43,15 @@ SEMANTIC_ONLY_LABELS = frozenset({
 # This map is deliberately conservative; it does not infer a tool from a
 # related ecosystem term (e.g. GitHub does not count as the exact token Git).
 EXACT_KEYWORD_ALIASES = {
+    # Model Context Protocol
+    "mcp": "mcp",
+    "model context protocol": "mcp",
+    # Vector database ecosystem
+    "vectordb": "vectordb",
     "vector db": "vectordb",
     "vector database": "vectordb",
     "vector databases": "vectordb",
+    "pgvector": "vectordb",
     "fast api": "fastapi",
     "j meter": "jmeter",
     "figma design": "figma",
