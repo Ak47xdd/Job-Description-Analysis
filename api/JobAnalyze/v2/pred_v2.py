@@ -734,20 +734,12 @@ def JobAnalyze_v2_SBERT_batch(job_descs, role="", job_type="", top_k=50):
                             item for item in output if item[0].lower() == "nlp"
                         ]
 
-            # FastAPI and Pydantic are not classifier-vocabulary labels in this
-            # build. Preserve their exact explicit mentions as deterministic,
-            # output-only skills (no retraining or fabricated model probability).
-            if os.getenv("SBERT_EXACT_KEYWORD_BOOST", "true").strip().lower() not in {"0", "false", "no"}:
-                from .token_override import skill_is_explicitly_present
-                for output_label, patterns in (
-                    ("fastapi", ("fastapi", "fast api")),
-                    ("pydantic", ("pydantic",)),
-                ):
-                    if any(skill_is_explicitly_present(pattern, batch_descs[local_index] or "") for pattern in patterns):
-                        output = [(skill, score) for skill, score in output if skill.lower() != output_label]
-                        output.append((output_label, 1.0))
-                output.sort(key=lambda item: -item[1])
-                output = output[:top_k]
+            # FastAPI and Pydantic are canonicalized into their parent skill
+            # buckets during data preparation and input normalization
+            # (FastAPI -> APIs; Pydantic -> Python). Do not append them here as
+            # separate 1.0-confidence output-only labels: that would undo the
+            # taxonomy consolidation and misrepresent lexical matches as model
+            # probabilities.
 
             results.append(output)
 
