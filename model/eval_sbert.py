@@ -45,6 +45,13 @@ MIN_THRESHOLD = 0.25
 RARE_SUPPORT_CUTOFF = 5
 RARE_LABEL_THRESHOLD = 0.25
 
+# Explicitly keep selected labels active even when constrained optimization
+# marks them infeasible. These thresholds intentionally bypass the precision
+# constraint; inspect their measured precision in the evaluation output.
+FORCE_ENABLE_THRESHOLDS = {
+    "mcp": 0.30,
+}
+
 
 def precision_at_k(y_true, probs, k):
     k = min(k, probs.shape[1])
@@ -106,6 +113,30 @@ def main():
         rare_label_threshold=RARE_LABEL_THRESHOLD,
         on_infeasible="disable",
     )
+    # Force-enabled labels bypass optimizer infeasibility and use their
+    # explicitly configured threshold. Recompute their measured metrics so
+    # the report reflects the threshold that will actually be deployed.
+    force_enabled_by_name = {}
+    for label_idx, label in enumerate(vocab):
+        forced_threshold = FORCE_ENABLE_THRESHOLDS.get(label.casefold())
+        if forced_threshold is None:
+            continue
+        if not 0.0 <= forced_threshold <= 1.0:
+            raise ValueError(
+                f"Forced threshold for {label!r} must be between 0 and 1"
+            )
+        forced_pred = probs[:, label_idx] >= forced_threshold
+        forced_true = y_test[:, label_idx].astype(bool)
+        tp = int(np.logical_and(forced_pred, forced_true).sum())
+        fp = int(forced_pred.sum()) - tp
+        fn = int(forced_true.sum()) - tp
+        denom = 2 * tp + fp + fn
+        thresholds[label_idx] = float(forced_threshold)
+        threshold_f1[label_idx] = (2.0 * tp / denom) if denom else 0.0
+        threshold_precision[label_idx] = (
+            tp / (tp + fp) if (tp + fp) else 0.0
+        )
+        force_enabled_by_name[label] = float(forced_threshold)
     # An infeasible label is explicitly disabled with a threshold > 1.0.
     # This is not a precision violation: it means no observed threshold on
     # this evaluation split can satisfy the 0.30 precision requirement.
@@ -130,6 +161,12 @@ def main():
         "metric": "binary_f1",
         "min_precision": MIN_PRECISION,
         "per_label_min_precision_overrides": label_min_precision_by_name,
+        "force_enable_threshold_overrides": force_enabled_by_name,
+        "force_enable_policy": (
+            "Configured labels remain active at their fixed threshold even "
+            "when constrained optimization is infeasible; measured precision "
+            "is reported but is not guaranteed to meet the configured floor."
+        ),
         "effective_min_precision_by_label": {
             label: float(label_min_precisions[i]) for i, label in enumerate(vocab)
         },
