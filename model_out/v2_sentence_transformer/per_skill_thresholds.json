@@ -5,10 +5,12 @@
   "per_label_min_precision_overrides": {
     "Docker": 0.25,
     "Linux": 0.25,
-    "MCP": 0.25
+    "MCP": 0.25,
+    "Vector DB": 0.25
   },
   "force_enable_threshold_overrides": {
-    "MCP": 0.3
+    "MCP": 0.3,
+    "Vector DB": 0.3
   },
   "force_enabled_precision_warnings": [
     {
@@ -888,7 +890,7 @@
     "UX Design": 0.3,
     "UX Research": 0.3,
     "Vba": 0.3,
-    "Vector DB": 0.3,
+    "Vector DB": 0.25,
     "Vendor Coordination": 0.3,
     "Vendor Management": 0.3,
     "Vessel Operations": 0.3,
@@ -7799,9 +7801,9 @@
       "status": "disabled"
     },
     "Vector DB": {
-      "threshold": 0.44647011,
-      "best_f1": 0.11111111,
-      "precision_at_threshold": 1.0,
+      "threshold": 0.3,
+      "best_f1": 0.52173913,
+      "precision_at_threshold": 0.4137931,
       "status": "active"
     },
     "Vendor Coordination": {
