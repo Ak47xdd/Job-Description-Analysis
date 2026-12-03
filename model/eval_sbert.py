@@ -39,7 +39,7 @@ LABEL_MIN_PRECISION_OVERRIDES = {
     # MCP (Model Context Protocol) is a specific technical skill; allow its
     # threshold search a narrowly scoped 0.25 precision floor.
     "mcp": 0.25,
-    "vectordb": 0.25,
+    "vector db": 0.25,
 }
 MIN_THRESHOLD = 0.25
 RARE_SUPPORT_CUTOFF = 5
@@ -50,6 +50,7 @@ RARE_LABEL_THRESHOLD = 0.25
 # constraint; inspect their measured precision in the evaluation output.
 FORCE_ENABLE_THRESHOLDS = {
     "mcp": 0.30,
+    "vector db": 0.30,
 }
 
 
