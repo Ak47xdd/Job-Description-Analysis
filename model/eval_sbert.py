@@ -142,16 +142,49 @@ def main():
     # this evaluation split can satisfy the 0.30 precision requirement.
     disabled_labels = np.flatnonzero(thresholds > 1.0)
     rare_labels = dataset_supports <= RARE_SUPPORT_CUTOFF
-    invalid_precision = np.flatnonzero(
-        (thresholds <= 1.0)
-        & (threshold_precision < label_min_precisions)
-        & ~rare_labels
+    # Force-enabled labels are an explicit policy exception: their configured
+    # threshold is retained even when the measured precision is below the
+    # normal floor. Exclude only those labels from the fatal validation check;
+    # keep the measured precision visible in the report and saved payload.
+    force_enabled_indices = {
+        i for i, label in enumerate(vocab)
+        if label.casefold() in FORCE_ENABLE_THRESHOLDS
+    }
+    invalid_precision = np.asarray(
+        [
+            i for i in range(len(vocab))
+            if thresholds[i] <= 1.0
+            and threshold_precision[i] < label_min_precisions[i]
+            and not rare_labels[i]
+            and i not in force_enabled_indices
+        ],
+        dtype=np.int64,
     )
     if invalid_precision.size:
         bad_labels = [vocab[int(i)] for i in invalid_precision]
         raise RuntimeError(
             "Threshold optimization returned precision below the safety floor "
             f"for: {bad_labels}"
+        )
+
+    forced_precision_warnings = [
+        {
+            "label": vocab[i],
+            "threshold": float(thresholds[i]),
+            "measured_precision": float(threshold_precision[i]),
+            "configured_min_precision": float(label_min_precisions[i]),
+        }
+        for i in sorted(force_enabled_indices)
+        if thresholds[i] <= 1.0
+        and threshold_precision[i] < label_min_precisions[i]
+    ]
+    for warning in forced_precision_warnings:
+        print(
+            "WARNING: explicitly force-enabled label "
+            f"{warning['label']!r} is below its precision floor "
+            f"({warning['measured_precision']:.3f} < "
+            f"{warning['configured_min_precision']:.3f}) at threshold "
+            f"{warning['threshold']:.2f}. It remains active by configuration."
         )
 
     preds = (probs >= thresholds[None, :]).astype(int)
@@ -162,6 +195,7 @@ def main():
         "min_precision": MIN_PRECISION,
         "per_label_min_precision_overrides": label_min_precision_by_name,
         "force_enable_threshold_overrides": force_enabled_by_name,
+        "force_enabled_precision_warnings": forced_precision_warnings,
         "force_enable_policy": (
             "Configured labels remain active at their fixed threshold even "
             "when constrained optimization is infeasible; measured precision "
