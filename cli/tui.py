@@ -14,6 +14,7 @@ from textual.screen import Screen
 
 from .api_val import infer_mode
 from .model_select import MODEL_6K, MODEL_SBERT, predict
+from model.label_display import display_label as format_model_label
 
 ROLES: tuple[tuple[str, str], ...] = (
     ("AI Engineer", "AI Engineer"),
@@ -50,8 +51,16 @@ SKILL_DISPLAY_NAMES: dict[str, str] = {
 
 
 def display_skill_name(name: str) -> str:
-    key = str(name).strip().lower()
-    return SKILL_DISPLAY_NAMES.get(key, str(name).strip())
+    """Format model labels consistently for both v1 and v2 CLI results.
+
+    Prefer legacy CLI-specific spellings where they exist, then use the shared
+    model label formatter for title casing and technology/acronym names.
+    """
+    value = str(name or "").strip()
+    if not value:
+        return value
+    key = value.casefold()
+    return SKILL_DISPLAY_NAMES.get(key, format_model_label(value))
 
 
 class APIKeyScreen(Screen[str]):
