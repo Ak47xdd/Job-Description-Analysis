@@ -167,3 +167,34 @@ def test_high_signal_boost_can_be_disabled_with_zero_boost():
     )
 
     assert updated[0] == pytest.approx(0.62, abs=1e-6)
+
+
+
+def test_unmentioned_programming_languages_are_filtered_but_named_ones_remain():
+    from api.JobAnalyze.v2.token_override import filter_unmentioned_programming_languages
+
+    predictions = [
+        ("java", 0.91),
+        ("python", 0.88),
+        ("go", 0.82),
+        ("apis", 0.79),
+        ("kubernetes", 0.75),
+    ]
+    filtered = filter_unmentioned_programming_languages(
+        predictions,
+        "Required: Java, REST APIs and Kubernetes. Good understanding of SQL.",
+    )
+    assert filtered == [
+        ("java", 0.91),
+        ("apis", 0.79),
+        ("kubernetes", 0.75),
+    ]
+
+
+def test_programming_language_guard_accepts_explicit_go_token():
+    from api.JobAnalyze.v2.token_override import filter_unmentioned_programming_languages
+
+    assert filter_unmentioned_programming_languages(
+        [("go", 0.8), ("python", 0.7)],
+        "Experience developing services in Go.",
+    ) == [("go", 0.8)]
