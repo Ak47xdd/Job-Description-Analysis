@@ -21,6 +21,7 @@ from .token_override import (
     detect_exact_keyword_matches,
     detect_regex_fallback_matches,
     select_regex_fallback_labels,
+    filter_unmentioned_programming_languages,
 )
 
 from model.label_display import display_label
@@ -740,6 +741,9 @@ def JobAnalyze_v2_SBERT_batch(job_descs, role="", job_type="", top_k=50):
             # separate 1.0-confidence output-only labels: that would undo the
             # taxonomy consolidation and misrepresent lexical matches as model
             # probabilities.
+
+            # Do not hallucinate programming languages from role-level context.
+            output = filter_unmentioned_programming_languages(output, raw_text)
 
             results.append(output)
 
