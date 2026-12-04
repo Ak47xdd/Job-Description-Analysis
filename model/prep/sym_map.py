@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v13-coherent-java-aws-backend-taxonomy"
+TAXONOMY_VERSION = "v14-consolidated-java-aws-backend-taxonomy"
 
 SYNONYM_MAP = {
     # docker 
@@ -820,105 +820,135 @@ CANONICAL_LABEL_MAP.update({
 })
 
 
-# v13: collapse duplicate labels that surfaced together in Java/AWS backend JDs.
-# Keep genuinely different technologies (Docker, Kubernetes, Git, Python, Go)
-# separate; only aliases and overlapping umbrella labels are pooled.
+
+# v14: consolidate overlapping output labels while keeping distinct skills distinct.
+# These mappings run before support counting and are reused for inference text.
 CANONICAL_LABEL_MAP.update({
-    # Keep canonical parent labels idempotent during text normalization.\n    "java backend": "java backend",\n    "ci/cd": "ci/cd",\n\n    # Java + Spring are represented as one Java Backend competency.
-    "java": "java backend",
-    "java 8": "java backend",
-    "java 11": "java backend",
-    "java 17": "java backend",
-    "java 21": "java backend",
-    "core java": "java backend",
-    "java programming": "java backend",
-    "spring": "java backend",
-    "spring framework": "java backend",
-    "spring boot": "java backend",
-    "spring mvc": "java backend",
-    "spring web": "java backend",
-    "spring data": "java backend",
-    "spring security": "java backend",
-    "spring cloud": "java backend",
-    "java backend development": "java backend",
+    # Keep Java and Spring as two meaningful, independently named competencies.
+    "java backend": "java",
+    "java backend development": "java",
+    "java 8": "java",
+    "java 11": "java",
+    "java 17": "java",
+    "java 21": "java",
+    "core java": "java",
+    "java programming": "java",
+    "spring framework": "spring",
+    "spring boot": "spring",
+    "spring mvc": "spring",
+    "spring web": "spring",
+    "spring data": "spring",
+    "spring security": "spring",
+    "spring cloud": "spring",
 
-    # REST is a type of API; show one consolidated REST APIs label.
-    "api": "rest apis",
-    "apis": "rest apis",
-    "rest": "rest apis",
-    "rest api": "rest apis",
-    "rest apis": "rest apis",
-    "restful": "rest apis",
-    "restful api": "rest apis",
-    "restful apis": "rest apis",
-    "rest api development": "rest apis",
-    "web services": "rest apis",
+    # REST is a form of API; use one output label for REST/API variants.
+    "api": "apis",
+    "apis": "apis",
+    "rest": "apis",
+    "rest api": "apis",
+    "rest apis": "apis",
+    "restful": "apis",
+    "restful api": "apis",
+    "restful apis": "apis",
+    "rest api development": "apis",
+    "web api": "apis",
+    "web apis": "apis",
+    "web services": "apis",
+    "api design": "apis",
+    "api development": "apis",
+    "api integration": "apis",
+    "api integrations": "apis",
+    "api testing": "apis",
+    "postman": "apis",
 
-    # SQL engines and generic SQL/database labels are one database competency.
-    "sql": "databases",
-    "sql database": "databases",
-    "sql databases": "databases",
-    "mysql": "databases",
-    "postgres": "databases",
-    "postgresql": "databases",
-    "microsoft sql server": "databases",
-    "sql server": "databases",
-    "oracle database": "databases",
-    "nosql": "databases",
-    "mongodb": "databases",
-    "cassandra": "databases",
-    "relational databases": "databases",
-    "database": "databases",
-    "database management": "databases",
+    # Pool SQL dialects and database-engine variants into one database label.
+    "sql": "sql",
+    "sql database": "sql",
+    "sql databases": "sql",
+    "databases": "sql",
+    "database": "sql",
+    "database management": "sql",
+    "mysql": "sql",
+    "postgres": "sql",
+    "postgresql": "sql",
+    "microsoft sql server": "sql",
+    "sql server": "sql",
+    "oracle database": "sql",
+    "nosql": "sql",
+    "mongodb": "sql",
+    "mongo": "sql",
+    "mongo db": "sql",
+    "cassandra": "sql",
+    "relational databases": "sql",
 
-    # CI is shorthand for CI/CD; Jenkins and CI pipeline wording roll up too.
+    # AWS and Azure share the requested cloud-provider output bucket.
+    "aws": "aws/azure",
+    "amazon aws": "aws/azure",
+    "amazon web services": "aws/azure",
+    "aws cloud": "aws/azure",
+    "aws services": "aws/azure",
+    "aws ec2": "aws/azure",
+    "ec2": "aws/azure",
+    "aws s3": "aws/azure",
+    "s3": "aws/azure",
+    "aws lambda": "aws/azure",
+    "lambda": "aws/azure",
+    "aws rds": "aws/azure",
+    "rds": "aws/azure",
+    "cloudwatch": "aws/azure",
+    "aws cloudwatch": "aws/azure",
+    "amazon cloudwatch": "aws/azure",
+    "sns": "aws/azure",
+    "sqs": "aws/azure",
+    "amazon sns": "aws/azure",
+    "amazon sqs": "aws/azure",
+    "aws sns": "aws/azure",
+    "aws sqs": "aws/azure",
+    "api gateway": "aws/azure",
+    "aws api gateway": "aws/azure",
+    "iam": "aws/azure",
+    "aws iam": "aws/azure",
+    "aws identity and access management": "aws/azure",
+    "azure": "aws/azure",
+    "microsoft azure": "aws/azure",
+    "azure openai": "aws/azure",
+    "aws/azure": "aws/azure",
+
+    # CI and CI/CD are the same pipeline competency; keep build tools separate.
     "ci": "ci/cd",
-    "ci pipelines": "ci/cd",
     "ci pipeline": "ci/cd",
+    "ci pipelines": "ci/cd",
     "continuous integration": "ci/cd",
     "continuous delivery": "ci/cd",
     "continuous deployment": "ci/cd",
     "ci/cd pipelines": "ci/cd",
     "jenkins": "ci/cd",
+    "github actions": "ci/cd",
+    "gitlab ci": "ci/cd",
+    "cicd": "ci/cd",
 
-    # AWS service names roll up to AWS Cloud, not an ambiguous AWS/Azure label.
-    "aws": "aws cloud",
-    "amazon aws": "aws cloud",
-    "amazon web services": "aws cloud",
-    "aws cloud": "aws cloud",
-    "aws services": "aws cloud",
-    "aws ec2": "aws cloud",
-    "ec2": "aws cloud",
-    "aws s3": "aws cloud",
-    "s3": "aws cloud",
-    "aws lambda": "aws cloud",
-    "lambda": "aws cloud",
-    "aws rds": "aws cloud",
-    "rds": "aws cloud",
-    "cloudwatch": "aws cloud",
-    "aws cloudwatch": "aws cloud",
-    "amazon cloudwatch": "aws cloud",
-    "sns": "aws cloud",
-    "sqs": "aws cloud",
-    "amazon sns": "aws cloud",
-    "amazon sqs": "aws cloud",
-    "aws sns": "aws cloud",
-    "aws sqs": "aws cloud",
-    "api gateway": "aws cloud",
-    "aws api gateway": "aws cloud",
-    "aws iam": "aws cloud",
-    "aws identity and access management": "aws cloud",
-    "iam": "aws cloud",
-
-    # The old mixed label cannot identify a provider, so retain it only as generic Cloud.\n    "aws/azure": "cloud",\n\n    # Preserve explicit non-AWS providers as their own labels.
-    "microsoft azure": "azure",
-    "google cloud platform": "gcp",
-    "google cloud": "gcp",
-
-    # Agile Development and Agile/Scrum are the same broad delivery practice.
+    # Agile/Scrum wording variants share one methodology label.
     "agile development": "agile",
     "agile methodology": "agile",
     "scrum": "agile",
     "agile/scrum": "agile",
     "scrum methodology": "agile",
+
+    # Git providers and version-control terminology share Git.
+    "version control": "git",
+    "source control": "git",
+    "github": "git",
+    "gitlab": "git",
+    "bitbucket": "git",
+
+    # Preserve Docker and Kubernetes as distinct container/orchestration skills.
+    "k8s": "kubernetes",
+    "helm": "kubernetes",
+    "eks": "kubernetes",
+    "aks": "kubernetes",
+    "gke": "kubernetes",
+    "containerization": "docker",
+    "containerized": "docker",
+    "containerize": "docker",
+    "containeriz": "docker",
 })
