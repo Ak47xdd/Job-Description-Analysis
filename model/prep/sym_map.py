@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v11-broad-skill-buckets-and-title-case"
+TAXONOMY_VERSION = "v12-java-aws-backend-consolidation"
 
 SYNONYM_MAP = {
     # docker 
@@ -704,3 +704,93 @@ def canonicalize_skill_text(text: str) -> str:
         lookup = dict(bucket_items)
         text = pattern.sub(lambda match: lookup[match.group(0)], text)
     return text
+
+
+# v12: consolidate common Java/AWS backend labels into coherent skill families.
+# These aliases are pooled before support counting and are also applied to
+# the source text, so training and inference use the same output taxonomy.
+CANONICAL_LABEL_MAP.update({
+    # Java versions and Java backend ecosystem.
+    "java 8": "java",
+    "java 11": "java",
+    "java 17": "java",
+    "java 21": "java",
+    "core java": "java",
+    "java programming": "java",
+    "spring framework": "spring",
+    "spring boot": "spring",
+    "spring mvc": "spring",
+    "spring web": "spring",
+    "spring data": "spring",
+    "spring security": "spring",
+    "spring cloud": "spring",
+
+    # AWS services roll up to one AWS/cloud-provider competency.
+    "amazon aws": "aws/azure",
+    "aws cloud": "aws/azure",
+    "aws services": "aws/azure",
+    "aws ec2": "aws/azure",
+    "aws s3": "aws/azure",
+    "aws lambda": "aws/azure",
+    "aws rds": "aws/azure",
+    "aws cloudwatch": "aws/azure",
+    "cloudwatch": "aws/azure",
+    "amazon cloudwatch": "aws/azure",
+    "sns": "aws/azure",
+    "sqs": "aws/azure",
+    "amazon sns": "aws/azure",
+    "amazon sqs": "aws/azure",
+    "aws sns": "aws/azure",
+    "aws sqs": "aws/azure",
+    "api gateway": "aws/azure",
+    "aws api gateway": "aws/azure",
+    "aws iam": "aws/azure",
+    "aws identity and access management": "aws/azure",
+
+    # Database engines and database types form one broad database competency.
+    "sql": "databases",
+    "sql database": "databases",
+    "sql databases": "databases",
+    "mysql": "databases",
+    "postgresql": "databases",
+    "postgres": "databases",
+    "microsoft sql server": "databases",
+    "sql server": "databases",
+    "oracle database": "databases",
+    "nosql": "databases",
+    "mongodb": "databases",
+    "cassandra": "databases",
+    "relational databases": "databases",
+    "database management": "databases",
+
+    # API and service architecture wording variants.
+    "rest api": "rest",
+    "rest apis": "rest",
+    "restful api": "rest",
+    "restful apis": "rest",
+    "restful services": "rest",
+    "rest api development": "rest",
+    "microservices architecture": "microservices",
+    "microservice architecture": "microservices",
+    "microservices-based applications": "microservices",
+    "backend development": "backend",
+    "java backend development": "backend",
+
+    # Delivery practices and tools.
+    "agile": "agile",
+    "scrum": "agile",
+    "agile/scrum": "agile",
+    "agile methodology": "agile",
+    "scrum methodology": "agile",
+    "continuous integration": "ci/cd",
+    "continuous delivery": "ci/cd",
+    "continuous deployment": "ci/cd",
+    "ci/cd pipelines": "ci/cd",
+    "jenkins": "ci/cd",
+    "maven": "build tools",
+    "apache maven": "build tools",
+    "terraform": "platform engineering",
+    "cloudformation": "platform engineering",
+    "aws cloudformation": "platform engineering",
+    "infrastructure as code": "platform engineering",
+})
