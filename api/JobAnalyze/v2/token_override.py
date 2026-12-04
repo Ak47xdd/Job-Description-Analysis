@@ -153,6 +153,35 @@ def detect_exact_keyword_matches(
     return sorted(matches, key=str.lower)
 
 
+
+PROGRAMMING_LANGUAGE_LABELS = frozenset({
+    "python", "java", "go", "javascript", "typescript", "c", "c++", "c#",
+    "ruby", "php", "kotlin", "swift", "scala", "rust", "r", "matlab",
+    "perl", "dart", "objective-c", "objective c",
+})
+
+
+def filter_unmentioned_programming_languages(
+    predictions: list[tuple[str, float]],
+    raw_text: str,
+) -> list[tuple[str, float]]:
+    """Remove language predictions unsupported by an explicit JD mention.
+
+    Semantic models can associate a backend role with common languages that
+    the employer never requested. Language names are concrete requirements,
+    so they must be present in the original JD before being returned.
+    """
+    filtered = []
+    for label, score in predictions:
+        normalized = str(label).strip().lower()
+        if normalized in PROGRAMMING_LANGUAGE_LABELS and not skill_is_explicitly_present(
+            normalized, raw_text
+        ):
+            continue
+        filtered.append((label, score))
+    return filtered
+
+
 def apply_token_matching_override(
     probabilities: np.ndarray,
     label_vocab: list[str],
