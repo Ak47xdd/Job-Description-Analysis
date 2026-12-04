@@ -824,7 +824,7 @@ CANONICAL_LABEL_MAP.update({
 # Keep genuinely different technologies (Docker, Kubernetes, Git, Python, Go)
 # separate; only aliases and overlapping umbrella labels are pooled.
 CANONICAL_LABEL_MAP.update({
-    # Java + Spring are represented as one Java Backend competency.
+    # Keep canonical parent labels idempotent during text normalization.\n    "java backend": "java backend",\n    "ci/cd": "ci/cd",\n\n    # Java + Spring are represented as one Java Backend competency.
     "java": "java backend",
     "java 8": "java backend",
     "java 11": "java backend",
