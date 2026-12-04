@@ -709,6 +709,30 @@ def canonicalize_skill_text(text: str) -> str:
 # v12: consolidate common Java/AWS backend labels into coherent skill families.
 # These aliases are pooled before support counting and are also applied to
 # the source text, so training and inference use the same output taxonomy.
+SYNONYM_MAP.update({
+    # Override the former shared cloud-provider bucket so provider identity is
+    # retained for new training data.
+    "microsoft azure": "azure",
+    "azure openai": "azure",
+    "ai foundry": "azure",
+    "google cloud platform": "gcp",
+    "google cloud": "gcp",
+    "gcp": "gcp",
+    "amazon web services": "aws cloud",
+    "aws cloud": "aws cloud",
+    "aws services": "aws cloud",
+    "aws ec2": "aws cloud",
+    "aws s3": "aws cloud",
+    "aws lambda": "aws cloud",
+    "aws rds": "aws cloud",
+    "aws cloudwatch": "aws cloud",
+    "amazon cloudwatch": "aws cloud",
+    "aws sns": "aws cloud",
+    "aws sqs": "aws cloud",
+    "aws api gateway": "aws cloud",
+    "aws iam": "aws cloud",
+})
+
 CANONICAL_LABEL_MAP.update({
     # Java versions and Java backend ecosystem.
     "java 8": "java",
@@ -886,7 +910,7 @@ CANONICAL_LABEL_MAP.update({
     "aws identity and access management": "aws cloud",
     "iam": "aws cloud",
 
-    # Preserve explicit non-AWS providers as their own labels.
+    # The old mixed label cannot identify a provider, so retain it only as generic Cloud.\n    "aws/azure": "cloud",\n\n    # Preserve explicit non-AWS providers as their own labels.
     "microsoft azure": "azure",
     "google cloud platform": "gcp",
     "google cloud": "gcp",
