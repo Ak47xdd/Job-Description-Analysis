@@ -2,7 +2,7 @@ from model.prep.sym_map import CANONICAL_LABEL_MAP, TAXONOMY_VERSION, canonicali
 
 
 def test_taxonomy_version_is_explicit():
-    assert TAXONOMY_VERSION == "v4-parent-buckets"
+    assert TAXONOMY_VERSION == "v14-consolidated-java-aws-backend-taxonomy"
 
 
 def test_aliases_share_canonical_buckets():
@@ -71,3 +71,24 @@ def test_agent_frameworks_remain_distinct_labels():
     # These are different tools, not synonyms for the generic agent category.
     assert "langchain" not in CANONICAL_LABEL_MAP
     assert "langgraph" not in CANONICAL_LABEL_MAP
+
+
+
+def test_java_backend_taxonomy_collapses_overlapping_labels():
+    from model.prep.data_prep import normalizer
+
+    labels = normalizer(
+        "Java, Java 8, Java 11, Spring, Spring Boot, Spring MVC, Spring Framework"
+    )
+    assert labels == ["java", "spring"]
+
+
+def test_api_sql_cloud_and_ci_aliases_share_parent_labels():
+    from model.prep.data_prep import normalizer
+
+    labels = normalizer(
+        "REST, REST APIs, RESTful API, SQL, MySQL, PostgreSQL, "
+        "AWS, EC2, S3, Lambda, RDS, CloudWatch, SNS, SQS, API Gateway, IAM, "
+        "CI, CI/CD, Jenkins, GitHub Actions, Agile, Scrum"
+    )
+    assert labels == ["apis", "sql", "aws/azure", "ci/cd", "agile"]
