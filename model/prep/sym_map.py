@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v12-java-aws-backend-consolidation"
+TAXONOMY_VERSION = "v13-coherent-java-aws-backend-taxonomy"
 
 SYNONYM_MAP = {
     # docker 
@@ -793,4 +793,108 @@ CANONICAL_LABEL_MAP.update({
     "cloudformation": "platform engineering",
     "aws cloudformation": "platform engineering",
     "infrastructure as code": "platform engineering",
+})
+
+
+# v13: collapse duplicate labels that surfaced together in Java/AWS backend JDs.
+# Keep genuinely different technologies (Docker, Kubernetes, Git, Python, Go)
+# separate; only aliases and overlapping umbrella labels are pooled.
+CANONICAL_LABEL_MAP.update({
+    # Java + Spring are represented as one Java Backend competency.
+    "java": "java backend",
+    "java 8": "java backend",
+    "java 11": "java backend",
+    "java 17": "java backend",
+    "java 21": "java backend",
+    "core java": "java backend",
+    "java programming": "java backend",
+    "spring": "java backend",
+    "spring framework": "java backend",
+    "spring boot": "java backend",
+    "spring mvc": "java backend",
+    "spring web": "java backend",
+    "spring data": "java backend",
+    "spring security": "java backend",
+    "spring cloud": "java backend",
+    "java backend development": "java backend",
+
+    # REST is a type of API; show one consolidated REST APIs label.
+    "api": "rest apis",
+    "apis": "rest apis",
+    "rest": "rest apis",
+    "rest api": "rest apis",
+    "rest apis": "rest apis",
+    "restful": "rest apis",
+    "restful api": "rest apis",
+    "restful apis": "rest apis",
+    "rest api development": "rest apis",
+    "web services": "rest apis",
+
+    # SQL engines and generic SQL/database labels are one database competency.
+    "sql": "databases",
+    "sql database": "databases",
+    "sql databases": "databases",
+    "mysql": "databases",
+    "postgres": "databases",
+    "postgresql": "databases",
+    "microsoft sql server": "databases",
+    "sql server": "databases",
+    "oracle database": "databases",
+    "nosql": "databases",
+    "mongodb": "databases",
+    "cassandra": "databases",
+    "relational databases": "databases",
+    "database": "databases",
+    "database management": "databases",
+
+    # CI is shorthand for CI/CD; Jenkins and CI pipeline wording roll up too.
+    "ci": "ci/cd",
+    "ci pipelines": "ci/cd",
+    "ci pipeline": "ci/cd",
+    "continuous integration": "ci/cd",
+    "continuous delivery": "ci/cd",
+    "continuous deployment": "ci/cd",
+    "ci/cd pipelines": "ci/cd",
+    "jenkins": "ci/cd",
+
+    # AWS service names roll up to AWS Cloud, not an ambiguous AWS/Azure label.
+    "aws": "aws cloud",
+    "amazon aws": "aws cloud",
+    "amazon web services": "aws cloud",
+    "aws cloud": "aws cloud",
+    "aws services": "aws cloud",
+    "aws ec2": "aws cloud",
+    "ec2": "aws cloud",
+    "aws s3": "aws cloud",
+    "s3": "aws cloud",
+    "aws lambda": "aws cloud",
+    "lambda": "aws cloud",
+    "aws rds": "aws cloud",
+    "rds": "aws cloud",
+    "cloudwatch": "aws cloud",
+    "aws cloudwatch": "aws cloud",
+    "amazon cloudwatch": "aws cloud",
+    "sns": "aws cloud",
+    "sqs": "aws cloud",
+    "amazon sns": "aws cloud",
+    "amazon sqs": "aws cloud",
+    "aws sns": "aws cloud",
+    "aws sqs": "aws cloud",
+    "api gateway": "aws cloud",
+    "aws api gateway": "aws cloud",
+    "aws iam": "aws cloud",
+    "aws identity and access management": "aws cloud",
+    "iam": "aws cloud",
+
+    # Preserve explicit non-AWS providers as their own labels.
+    "microsoft azure": "azure",
+    "google cloud platform": "gcp",
+    "google cloud": "gcp",
+
+    # Agile Development and Agile/Scrum are the same broad delivery practice.
+    "agile development": "agile",
+    "agile methodology": "agile",
+    "scrum": "agile",
+    "agile/scrum": "agile",
+    "scrum methodology": "agile",
 })
