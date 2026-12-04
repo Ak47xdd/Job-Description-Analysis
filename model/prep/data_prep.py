@@ -48,6 +48,10 @@ GENERIC_LABELS = {
     "web", "programming", "software", "technology", "computer",
     "technical", "tools", "frameworks", "systems",
     "applications", "internet", "digital", "it", "search",
+    # Generic resume/JD phrases that should not become independent skill tags.
+    "teams", "team", "certification", "certifications",
+    "scalability", "performance", "integration", "architecture",
+    "software development", "best practices", "technical skills",
 }
 
 SKILLS_FIX = {
