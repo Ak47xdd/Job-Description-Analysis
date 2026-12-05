@@ -1203,7 +1203,7 @@ CANONICAL_LABEL_MAP.update({
 # v16: compact backend taxonomy for Java/AWS job descriptions.
 # These final overrides ensure aliases are pooled before support counting and
 # that the exact same buckets are used when preprocessing incoming JDs.
-TAXONOMY_VERSION = "v16-compact-java-aws-backend"
+TAXONOMY_VERSION = "v17-software-cloud-label-consolidation"
 
 SYNONYM_MAP.update({
     # Java is the single output for Java and its common backend ecosystem.
@@ -1488,4 +1488,51 @@ CANONICAL_LABEL_MAP.update({
     "scrum": "agile",
     "agile/scrum": "agile",
     "scrum methodology": "agile",
+})
+
+
+# v17: consolidate generic software-engineering labels into existing parent
+# vocabulary entries. Keep concrete languages/frameworks and project practices
+# distinct where they convey independent, useful skills.
+SYNONYM_MAP.update({
+    "tooling": "software tools",
+    "developer tools": "software tools",
+    "development tools": "software tools",
+    "jira": "software tools",
+    "confluence": "software tools",
+    "serverless": "cloud",
+    "serverless computing": "cloud",
+    "serverless architecture": "cloud",
+    "coding": "software engineering",
+    "programming": "software engineering",
+    "software development": "software engineering",
+    "code review": "software engineering",
+    "code reviews": "software engineering",
+    "analysis": "analytical skills",
+    "ui": "frontend",
+    "user interface": "frontend",
+    "user interface development": "frontend",
+    "github": "git",
+})
+
+CANONICAL_LABEL_MAP.update({
+    "tooling": "software tools",
+    "developer tooling": "software tools",
+    "developer tools": "software tools",
+    "development tools": "software tools",
+    "jira": "software tools",
+    "confluence": "software tools",
+    "serverless": "cloud",
+    "serverless computing": "cloud",
+    "serverless architecture": "cloud",
+    "coding": "software engineering",
+    "programming": "software engineering",
+    "software development": "software engineering",
+    "code review": "software engineering",
+    "code reviews": "software engineering",
+    "analysis": "analytical skills",
+    "ui": "frontend",
+    "user interface": "frontend",
+    "user interface development": "frontend",
+    "github": "git",
 })
