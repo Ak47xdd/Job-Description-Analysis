@@ -52,6 +52,8 @@ GENERIC_LABELS = {
     "teams", "team", "certification", "certifications",
     "scalability", "performance", "integration", "architecture",
     "software development", "best practices", "technical skills",
+    # Broad operational nouns are context, not standalone technical skills.
+    "operations",
 }
 
 SKILLS_FIX = {
