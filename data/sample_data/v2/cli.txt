@@ -85,7 +85,7 @@ BE/B.Tech/MCA or equivalent degree in Computer Science or related field.
 
 keys :
 Java, AWS/Azure, APIs, Docker, Kubernetes, Git, CI/CD, SQL, Agile, Microservices
-(9)
+(10)
 
   │  Git                     ████████████████████  100.0%                                                                │                                    
   │  Agile                   ████████████████████  100.0%                                                                │                                    
