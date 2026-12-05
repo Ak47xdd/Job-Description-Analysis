@@ -23,22 +23,26 @@ knowledge of GitHub workflows, code review discipline, and infrastructure-as-cod
   │                                                                                                                      │                                    
   │  Skill confidence                                                                                                    │                                    
   │                                                                                                                      │                                    
-  │  GitHub                  ████████████████████  100.0%                                                                │                                    
-  │  Prompt Engineering      ████████████████████  100.0%                                                                │                                    
-  │  LLMs                    ███████████████████░   95.3%                                                                │                                    
-  │  Agents                  ███████████████████░   95.0%                                                                │                                    
-  │  GenAI                   ███████████████████░   95.0%                                                                │                                    
-  │  Python                  ███████████████████░   95.0%                                                                │                                    
-  │  VectorDB                ███████████████████░   95.0%                                                                │                                    
-  │  AWS/Azure               ███████████████████░   94.8%                                                                │                                    
-  │  Docker                  ███████████████████░   94.7%                                                                │                                    
-  │  RAG                     ███████████████████░   94.3%                                                                │                                    
-  │  MCP                     ███████████████████░   92.6%                                                                │                                    
-  │  CI/CD                   ██████████████████░░   90.7%                                                                │                                    
-  │  Git                     ██████████████████░░   88.3%                                                                │                                    
-  │  APIs                    █████████████████░░░   85.4%                                                                │                                    
-  │  SQL                     █████████████████░░░   85.0%                                                                │                                    
-  │  OpenAI                  ████████████████░░░░   80.9%                                                                │
+  │  GitHub                  ████████████████████  100.0%                                                                │                                ▃▃  
+  │  OpenAI                  ████████████████████  100.0%                                                                │                                    
+  │  AWS/Azure               ██████████████░░░░░░   67.7%                                                                │                                    
+  │  Python                  ████████████░░░░░░░░   61.1%                                                                │                                    
+  │  CI/CD                   ████████████░░░░░░░░   60.6%                                                                │                                    
+  │  Security                ████████████░░░░░░░░   59.0%                                                                │                                    
+  │  Git                     ████████████░░░░░░░░   58.1%                                                                │                                    
+  │  APIs                    ███████████░░░░░░░░░   57.5%                                                                │                                    
+  │  LLMs                    ███████████░░░░░░░░░   55.3%                                                                │                                    
+  │  Docker                  ██████████░░░░░░░░░░   48.1%                                                                │                                    
+  │  MCP                     █████████░░░░░░░░░░░   47.0%                                                                │                                    
+  │  Kubernetes              █████████░░░░░░░░░░░   45.4%                                                                │                                    
+  │  RAG                     █████████░░░░░░░░░░░   45.2%                                                                │                                    
+  │  AI Tooling              █████████░░░░░░░░░░░   44.6%                                                                │                                    
+  │  Prompt Engineering      █████████░░░░░░░░░░░   44.3%                                                                │                                    
+  │  Agents                  █████████░░░░░░░░░░░   43.6%                                                                │                                    
+  │  SQL                     █████████░░░░░░░░░░░   43.0%                                                                │                                    
+  │  Platform Engineering    ████████░░░░░░░░░░░░   39.1%                                                                │                                    
+  │  Vector DB               ███████░░░░░░░░░░░░░   35.3%                                                                │                                    
+  │  GenAI                   ██████░░░░░░░░░░░░░░   30.0%                                                                │
 
 
 Java Backend Developer with AWS CloudExperience: 5+ YearsLocation: Trivandrum (TCS Office)Interview Mode: 
@@ -80,20 +84,24 @@ Educational Qualification
 BE/B.Tech/MCA or equivalent degree in Computer Science or related field.
 
 keys :
-Java, AWS/Azure, APIs, Docker, Kubernetes, Git, CI/CD, SQL, Terraform
+Java, AWS/Azure, APIs, Docker, Kubernetes, Git, CI/CD, SQL, Agile, Microservices
 (9)
 
-  │  AWS/Azure               ███████████████████░   95.0%                                                                │                                    
-  │  CI/CD                   ███████████████████░   95.0%                                                                │                                    
-  │  Docker                  ███████████████████░   95.0%                                                                │                                    
-  │  Git                     ███████████████████░   93.6%                                                                │                                    
-  │  Kubernetes              ███████████████████░   93.5%                                                                │                                    
-  │  terraform               ██████████████████░░   88.2%                                                                │                                    
-  │  Java                    ██████████████████░░   88.1%                                                                │                                    
-  │  SQL                     █████████████████░░░   86.2%                                                                │                                    
-  │  security                ███████████████░░░░░   76.7%                                                                │                                    
-  │  APIs                    █████████████░░░░░░░   67.2%                                                                │                                    
-  │  Python                  █████████████░░░░░░░   62.9%   
+  │  Git                     ████████████████████  100.0%                                                                │                                    
+  │  Agile                   ████████████████████  100.0%                                                                │                                    
+  │  AWS/Azure               ████████████░░░░░░░░   61.2%                                                                │                                    
+  │  Security                ██████████░░░░░░░░░░   51.5%                                                                │                                    
+  │  Kubernetes              █████████░░░░░░░░░░░   46.5%                                                                │                                    
+  │  APIs                    █████████░░░░░░░░░░░   45.9%                                                                │                                    
+  │  Java                    █████████░░░░░░░░░░░   45.4%                                                                │                                    
+  │  CI/CD                   █████████░░░░░░░░░░░   45.1%                                                                │                                    
+  │  SQL                     ████████░░░░░░░░░░░░   38.8%                                                                │                                    
+  │  Docker                  ███████░░░░░░░░░░░░░   37.0%                                                                │                                    
+  │  Microservices           ███████░░░░░░░░░░░░░   36.1%                                                                │                                    
+  │  Platform Engineering    ███████░░░░░░░░░░░░░   36.1%                                                                │                                    
+  │  Networking              ███████░░░░░░░░░░░░░   34.9%                                                                │                                    
+  │  Linux                   ██████░░░░░░░░░░░░░░   30.1%    
 
 predicted :
-Java, AWS/Azure, APIs, Docker, Kubernetes, Git, CI/CD, SQL, Terraform
+Java, AWS/Azure, APIs, Docker, Kubernetes, Git, CI/CD, SQL, Agile, Microservices
+
