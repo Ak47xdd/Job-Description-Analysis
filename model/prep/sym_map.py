@@ -263,9 +263,9 @@ CANONICAL_LABEL_MAP = {
     # Version-control aliases
     "version control": "git",
     "source control": "git",
-    "gitlab": "git",
-    "github": "git",
-    "bitbucket": "git",
+    "gitlab": "github",
+    "github": "github",
+    "bitbucket": "github",
     # Containers
     "containerization": "docker",
     "containerized": "docker",
