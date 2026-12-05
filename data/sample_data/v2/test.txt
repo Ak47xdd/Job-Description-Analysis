@@ -38,12 +38,12 @@ Keys to be predicted :
     (15) 
 
 keys predicted :
-    Python, LLMs, MCP, GenAI, OpenAI, VectorDB, SQL, APIs, Docker, Agents, Github, CI/CD, Git, AWS/Azure, Prompt Engineering             
+    Python, LLMs, MCP, GenAI, OpenAI, VectorDB, SQL, APIs, Docker, Agents, Github, CI/CD, Git, AWS/Azure, Prompt Engineering           
     (15/15)
 
 keys predicted extra :
-    RAG
-    (1)   
+    Security, Kubernetes, RAG, AI Tooling, PLatform Engineering
+    (5)   
 
 keys hallucinated extra :
     NULL
@@ -55,4 +55,4 @@ Keys not predicted :
 
 Accuracy (recall):
     (15/15) * 100 = 100.00% [Predicted Recall]
-    (16/16) * 100 = 100.00% [Generalization Recall]
+    (20/20) * 100 = 100.00% [Generalization Recall]
