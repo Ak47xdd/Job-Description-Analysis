@@ -105,3 +105,156 @@ Java, AWS/Azure, APIs, Docker, Kubernetes, Git, CI/CD, SQL, Agile, Microservices
 predicted :
 Java, AWS/Azure, APIs, Docker, Kubernetes, Git, CI/CD, SQL, Agile, Microservices
 
+
+As a .NET Lead Developer, you will be a key contributor to our team, driving the design, development, and maintenance of high-performance, scalable applications. You will leverage your deep expertise in .NET technologies and cloud platforms (GCP preferred) to lead and mentor a team, ensuring the delivery of robust and efficient solutions. You will play a pivotal role in shaping our technical direction, promoting best practices, and fostering a culture of continuous improvement.
+
+What you will do
+
+Lead a team of .NET developers, providing technical guidance, mentorship, and code reviews.
+Establish and enforce coding standards, design patterns, and best practices.
+Foster a collaborative and innovative team environment.
+Design and develop complex, scalable, and secure applications using .NET Core, .NET Framework, MVC, Web API, and Entity Framework.
+Architect and implement microservices and serverless solutions on GCP.
+Ensure applications meet performance, security, and scalability requirements.
+Drive the adoption of modern software development practices, including CI/CD and Infrastructure as Code.
+Leverage GCP services to design, deploy, and manage cloud-based applications.
+Implement and maintain CI/CD pipelines for automated deployments.
+Utilize Infrastructure as Code tools to manage and automate infrastructure provisioning.
+Lead the resolution of complex technical issues, performing root cause analysis and implementing effective solutions.
+Triage product or system issues and debug/track/resolve by analyzing the sources of issues and the impact on network, or service operations and quality.
+Actively participate in project planning, estimation, user story grooming, sprint reviews, and retrospectives.
+Drive continuous improvement initiatives to enhance development processes and efficiency.
+Document code and processes to enable knowledge transfer and team efficiency.
+Contribute to the technical roadmap and architectural vision.
+Evaluate and recommend new technologies and tools to improve development efficiency and application performance.
+What experience you need
+
+Bachelor’s or Master’s degree in Computer Science, Software Engineering, or a related field.
+10+ years of hands-on experience with C#, .NET Core, .NET Framework, MVC, Web API, Entity Framework, and SQL Server.
+3+ years of experience with cloud platforms (GCP preferred), including designing and deploying cloud-native applications.
+3+ years of experience with source code management (Git), CI/CD pipelines, and Infrastructure as Code.
+Strong experience with Javascript and a modern Javascript framework.
+Proven ability to lead and mentor development teams.
+Strong understanding of microservices architecture and serverless computing.
+Experience with relational databases (SQL Server, PostgreSQL).
+Excellent problem-solving, analytical, and communication skills.
+Experience working in Agile/Scrum environments.
+What could set you apart
+
+GCP Cloud Certification.
+UI development experience (e.g., HTML, JavaScript, Angular, Bootstrap)
+Experience in Agile environments (e.g., Scrum, XP)
+Relational database experience (e.g., SQL Server, PostgreSQL)
+Experience with Atlassian tooling (e.g., JIRA, Confluence, and Github)
+Working knowledge of Python, APIGEE and Kubernetes deployment
+Excellent problem-solving and analytical skills and the ability to work well in a team
+
+Keys :
+  .NET, Agile, JavaScript, Angular, SQL, GitHub, Git, Kubernetes, Python, CI/CD, AWS/Azure, Microservices, C#, Software Engineering
+  (14)
+
+  │  GitHub                  ████████████████████  100.0%                                                                │                                ▃▃  
+  │  Root Cause Analysis     ████████████████████  100.0%                                                                │                                    
+  │  Project Planning        ████████████████████  100.0%                                                                │                                    
+  │  C                       ████████████████████  100.0%                                                                │                                    
+  │  Angular                 ████████████████████  100.0%                                                                │                                    
+  │  Analytical Skills       ████████████████████  100.0%                                                                │                                    
+  │  Agile                   ████████████████████  100.0%                                                                │                                    
+  │  .NET                    ████████████████████  100.0%                                                                │                                    
+  │  Python                  █████████████░░░░░░░   62.7%                                                                │                                    
+  │  SQL                     ██████████░░░░░░░░░░   47.7%                                                                │                                    
+  │  JavaScript              █████████░░░░░░░░░░░   45.7%                                                                │                                    
+  │  Microservices           █████████░░░░░░░░░░░   45.3%                                                                │                                    
+  │  AWS/Azure               █████████░░░░░░░░░░░   44.7%                                                                │                                    
+  │  Git                     █████████░░░░░░░░░░░   44.6%                                                                │                                    
+  │  AI/ML                   █████████░░░░░░░░░░░   43.7%                                                                │                                    
+  │  Software Engineering    █████████░░░░░░░░░░░   42.8%                                                                │                                    
+  │  C#                      ████████░░░░░░░░░░░░   42.1%                                                                │                                    
+  │  CI/CD                   ████████░░░░░░░░░░░░   41.3%                                                                │                                    
+  │  Security                ████████░░░░░░░░░░░░   41.1%                                                                │                                    
+  │  APIs                    ████████░░░░░░░░░░░░   38.3%                                                                │
+
+predicted :
+  .NET, Agile, JavaScript, Angular, SQL, GitHub, Git, Python, CI/CD, AWS/Azure, Microservices, C#, Software Engineering
+  (13/14)
+
+
+We are seeking a highly skilled Senior Cloud Engineer with extensive experience in software development and DevOps to lead our efforts in automating Cloud infrastructure. The ideal candidate will focus on building automation for Cloud Landing Zones and collaborate with cross-functional teams to ensure the successful implementation and maintenance of cloud solutions.
+
+Responsibilities:
+
+Design, implement, and maintain scalable and efficient cloud-based solutions on Azure.
+Lead initiatives to automate cloud infrastructure.
+Collaborate with teams to integrate best practices in development, code quality, and automation.
+Guide and mentor development teams, providing expertise in DevOps and automation practices.
+Contribute to the design and implementation of cloud applications using serverless architectures, Kubernetes, and event-driven patterns.
+Develop and maintain CI/CD pipelines to streamline deployments, utilizing GitOps methodologies.
+Apply security best practices to design and implement secure authentication and authorization mechanisms.
+Monitor and optimize the performance, scalability, and reliability of cloud applications.
+Stay updated with the latest cloud technologies and development trends, applying new tools and frameworks as needed.
+Ensure software systems meet functional and non-functional requirements while adhering to best practices in software design, testing, and security.
+Foster continuous improvement by sharing knowledge, conducting team reviews, and mentoring junior developers.
+Requirements:
+
+Proven experience as a Cloud engineer or similar role, with a strong focus on Azure (AWS is a plus).
+Solid experience in software development and DevOps practices.
+Expertise in Azure infrastructure automation.
+Proficiency in programming languages such as Python, Golang, or JavaScript.
+Experience with serverless architectures, Kubernetes, and event-driven patterns.
+Knowledge of CI/CD pipelines and GitOps methodologies.
+Strong understanding of cloud security best practices.
+Excellent problem-solving skills and ability to work collaboratively in a team environment.
+Strong communication skills and the ability to convey complex technical concepts to non-technical stakeholders.
+Preferred Qualifications:
+
+Experience in designing and working with No-SQL databases such as DynamoDB.
+Experience in leading and mentoring development teams.
+Expertise in software architecture, development, and systems testing with a strong focus on cloud technologies.
+Strong technical guidance and decision-making abilities to shape solutions and enforce development best practices.
+Proficient in applying quality gates, including code reviews, pair programming, and team review meetings.
+Experience in code management and release processes, with familiarity in Monorepo and Multirepo strategies.
+Solid understanding of functional programming principles, including list/map/reduce/compose techniques and familiarity with monads.
+Knowledge of SDLC, and adherence to DRY, KISS, and SOLID design principles.
+Proficient in managing security protocols such as ABAC, RBAC, JWT, SAML, AAD, and OIDC for authentication and authorization.
+Expertise in event-driven architecture, including queues, streams, batches, and pub/sub systems.
+Strong understanding of scalability, concurrency, and distributed systems.
+Experience with cloud networking and proxies.
+Expertise in CI/CD pipelines, GitFlow, and GitOps frameworks like Flux and ArgoCD.
+Polyglot programmer with expert-level proficiency in at least two languages (e.g., Python, TypeScript, GoLang).
+Experience in operating Kubernetes clusters from a developer’s perspective, including custom CRDs, operators, and controllers.
+Experience in building serverless cloud applications.
+Strong team player with the ability to communicate and collaborate well in a fast-paced, collaborative environment.
+Proficient in using GitHub for version control, code reviews, and collaborative development.
+Experience working in agile teams, participating in sprints, and collaborating effectively in cross-functional teams.
+Fluency in UI development using React, Hooks, and TypeScript is a plus.
+Deep knowledge of Azure cloud services, with a basic understanding of AWS as a plus.
+Experience in developing and managing cloud infrastructures using Crossplane.io is a plus.
+
+Keys :
+ AWS/Azure, Kubernetes, CI/CD, Python, JavaScript, TypeScript, GitHub, Git, SQL, Security, DevOps, Testing, Event-Driven Engineering, Cloud
+ (13)
+
+  │  GitHub                  ████████████████████  100.0%                                                                │                                ▃▃  
+  │  JavaScript              ████████████████████  100.0%                                                                │                                    
+  │  DevOps                  ████████████████████  100.0%                                                                │                                    
+  │  Agile                   ████████████████████  100.0%                                                                │                                    
+  │  AWS/Azure               ██████████████░░░░░░   72.4%                                                                │                                    
+  │  Security                █████████████░░░░░░░   64.2%                                                                │                                    
+  │  Kubernetes              █████████████░░░░░░░   64.1%                                                                │                                    
+  │  Distributed Systems     ████████████░░░░░░░░   61.9%                                                                │                                    
+  │  Git                     ███████████░░░░░░░░░   56.6%                                                                │                                    
+  │  Event-Driven Architect  ███████████░░░░░░░░░   56.5%                                                                │                                    
+  │  Platform Engineering    ███████████░░░░░░░░░   56.3%                                                                │                                    
+  │  Python                  ███████████░░░░░░░░░   56.1%                                                                │                                    
+  │  CI/CD                   ███████████░░░░░░░░░   55.9%                                                                │                                    
+  │  TypeScript              ███████████░░░░░░░░░   53.0%                                                                │                                    
+  │  Networking              █████████░░░░░░░░░░░   45.7%                                                                │                                    
+  │  APIs                    █████████░░░░░░░░░░░   45.0%                                                                │                                    
+  │  Linux                   █████████░░░░░░░░░░░   44.5%                                                                │                                    
+  │  React                   █████████░░░░░░░░░░░   43.0%                                                                │                                    
+  │  Cloud                   ████████░░░░░░░░░░░░   42.5%                                                                │                                    
+  │  Testing                 ████████░░░░░░░░░░░░   40.6%
+
+Predicted :
+  AWS/Azure, Kubernetes, CI/CD, Python, JavaScript, TypeScript, GitHub, Git, Security, DevOps, Testing, Event-Driven Engineering, Cloud
+ (12/13)
