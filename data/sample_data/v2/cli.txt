@@ -234,27 +234,27 @@ Keys :
  AWS/Azure, Kubernetes, CI/CD, Python, JavaScript, TypeScript, GitHub, Git, SQL, Security, DevOps, Testing, Event-Driven Engineering, Cloud
  (13)
 
-  │  GitHub                  ████████████████████  100.0%                                                                │                                ▃▃  
-  │  JavaScript              ████████████████████  100.0%                                                                │                                    
-  │  DevOps                  ████████████████████  100.0%                                                                │                                    
-  │  Agile                   ████████████████████  100.0%                                                                │                                    
-  │  AWS/Azure               ██████████████░░░░░░   72.4%                                                                │                                    
-  │  Security                █████████████░░░░░░░   64.2%                                                                │                                    
-  │  Kubernetes              █████████████░░░░░░░   64.1%                                                                │                                    
-  │  Distributed Systems     ████████████░░░░░░░░   61.9%                                                                │                                    
-  │  Git                     ███████████░░░░░░░░░   56.6%                                                                │                                    
-  │  Event-Driven Architect  ███████████░░░░░░░░░   56.5%                                                                │                                    
-  │  Platform Engineering    ███████████░░░░░░░░░   56.3%                                                                │                                    
-  │  Python                  ███████████░░░░░░░░░   56.1%                                                                │                                    
-  │  CI/CD                   ███████████░░░░░░░░░   55.9%                                                                │                                    
-  │  TypeScript              ███████████░░░░░░░░░   53.0%                                                                │                                    
-  │  Networking              █████████░░░░░░░░░░░   45.7%                                                                │                                    
-  │  APIs                    █████████░░░░░░░░░░░   45.0%                                                                │                                    
-  │  Linux                   █████████░░░░░░░░░░░   44.5%                                                                │                                    
-  │  React                   █████████░░░░░░░░░░░   43.0%                                                                │                                    
-  │  Cloud                   ████████░░░░░░░░░░░░   42.5%                                                                │                                    
-  │  Testing                 ████████░░░░░░░░░░░░   40.6%
+  │  GitHub                  ████████████████████  100.0%                                                                │                                    
+  │  Kubernetes              ████████████████████  100.0%                                                                │                                    
+  │  Automation              ████████████████████  100.0%                                                                │                                ▅▅  
+  │  AWS/Azure               ███████████████░░░░░   76.0%                                                                │                                    
+  │  Containers              ██████████████░░░░░░   71.9%                                                                │                                    
+  │  Security                ██████████████░░░░░░   67.7%                                                                │                                    
+  │  Platform Engineering    ██████████████░░░░░░   67.7%                                                                │                                    
+  │  Git                     █████████████░░░░░░░   64.3%                                                                │                                    
+  │  DevOps                  █████████████░░░░░░░   64.0%                                                                │                                    
+  │  Python                  ████████████░░░░░░░░   58.7%                                                                │                                    
+  │  Linux                   ███████████░░░░░░░░░   53.9%                                                                │                                    
+  │  React                   ██████████░░░░░░░░░░   51.8%                                                                │                                    
+  │  Networking              ██████████░░░░░░░░░░   49.9%                                                                │                                    
+  │  Observability           ██████████░░░░░░░░░░   49.5%                                                                │                                    
+  │  Cloud                   ██████████░░░░░░░░░░   48.7%                                                                │                                    
+  │  SQL                     █████████░░░░░░░░░░░   47.4%                                                                │                                    
+  │  Agile                   █████████░░░░░░░░░░░   46.5%                                                                │                                    
+  │  CI/CD                   █████████░░░░░░░░░░░   46.5%                                                                │                                    
+  │  JavaScript              █████████░░░░░░░░░░░   46.1%                                                                │                                    
+  │  Distributed Systems     █████████░░░░░░░░░░░   45.8% 
 
 Predicted :
-  AWS/Azure, Kubernetes, CI/CD, Python, JavaScript, TypeScript, GitHub, Git, Security, DevOps, Testing, Event-Driven Engineering, Cloud
- (12/13)
+  AWS/Azure, Kubernetes, CI/CD, Python, JavaScript, TypeScript, GitHub, Git, SQL, Security, DevOps, Testing, Event-Driven Engineering, Cloud
+ (13/13)
