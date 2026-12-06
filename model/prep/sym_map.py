@@ -239,9 +239,9 @@ CANONICAL_LABEL_MAP = {
     "snowflake": "sql",
     "databricks": "sql",
     "trino": "sql",
-    "nosql": "databases",
-    "mongo": "mongodb",
-    "mongo db": "mongodb",
+    "nosql": "sql",
+    "mongo": "sql",
+    "mongo db": "sql",
     # Spark ecosystem
     "apache spark": "spark",
     # Kubernetes ecosystem
