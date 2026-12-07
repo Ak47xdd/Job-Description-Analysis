@@ -120,6 +120,21 @@ def main() -> None:
 
     df["skill_list"] = df["tech_skills"].apply(normalizer)
 
+    # Different internal spellings can collapse to the same user-facing label
+    # (for example, capitalization/acronym variants). Merge those aliases
+    # before counting support and constructing the target matrix so the
+    # persisted display vocabulary cannot contain duplicate columns.
+    display_owner: dict[str, str] = {}
+    display_aliases: dict[str, str] = {}
+    for label in sorted({skill for skills in df["skill_list"] for skill in skills}):
+        display_key = display_label(label).casefold()
+        canonical_label = display_owner.setdefault(display_key, label)
+        display_aliases[label] = canonical_label
+
+    df["skill_list"] = df["skill_list"].apply(
+        lambda skills: list(dict.fromkeys(display_aliases.get(skill, skill) for skill in skills))
+    )
+
     freq = Counter(s for lst in df["skill_list"] for s in lst)
     internal_vocab = sorted([
         s for s, count in freq.items()
@@ -131,6 +146,12 @@ def main() -> None:
     # Keep lowercase keys for matching; persist readable display labels while
     # preserving the exact same output-column order.
     vocab = [display_label(label) for label in internal_vocab]
+    normalized_display_vocab = [label.casefold() for label in vocab]
+    if len(normalized_display_vocab) != len(set(normalized_display_vocab)):
+        raise RuntimeError(
+            "Display-label collision remains after canonicalization. "
+            "Check model/label_display.py and model/prep/sym_map.py."
+        )
     vocab_index = {label: i for i, label in enumerate(internal_vocab)}
     y = np.zeros((len(df), len(internal_vocab)), dtype=np.float32)
     for row_idx, skill_list in enumerate(df["skill_list"]):
