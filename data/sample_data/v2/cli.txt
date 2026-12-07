@@ -258,3 +258,104 @@ Keys :
 Predicted :
   AWS/Azure, Kubernetes, CI/CD, Python, JavaScript, TypeScript, GitHub, Git, SQL, Security, DevOps, Testing, Event-Driven Engineering, Cloud
  (13/13)
+
+Job Title - Cloud Architect - Associate Manager - ACS SONG 
+
+Management Level: Level 8- Associate Manager
+
+Location: Kochi
+
+Must have skills: Cloud Technologies
+
+Good to have skills: Web Applications
+
+Experience: 8-12 years of experience is required
+
+Educational Qualification: Graduation
+
+Job Summary
+
+Work with client and internal teams to design and deliver secure, reliable, and cost-effective cloud and hybrid infrastructure solutions. Lead technical discovery, architecture decisions, estimation, delivery planning, and quality assurance from concept through implementation.
+
+Roles And Responsibilities
+
+Lead client and supplier workshops to understand the current environment, requirements, constraints, dependencies, and integration interfaces.
+Design and document production-ready infrastructure solutions for on-premises, cloud, and hybrid environments.
+Create proofs of concept where needed to validate designs, reduce technical risk, and improve estimate accuracy.
+Prepare infrastructure cost and effort estimates, including cloud pricing calculations and resource or skill requirements.
+Break solution designs into clear work packages with prerequisites, dependencies, acceptance criteria, and delivery estimates.
+Define infrastructure security concepts and work with client security teams to meet security and compliance requirements.
+Design monitoring, logging, and alerting for cloud, on-premises, monolithic, and microservices-based environments.
+Lead technicians, developers, operations, and DevOps teams; delegate tasks, resolve technical issues, and act as the quality gate for deliverables.
+Track infrastructure risks, assumptions, issues, and dependencies, and provide updates to the project RAID log.
+Support internal initiatives and represent the company at relevant industry events.
+
+Keys :
+  AWS/Azure, Web Applications, Microservices, Security, DevOps
+  (5)
+
+  │  Web Applications        ████████████████████  100.0%                                                                │                                    
+  │  SQL                     ███████████░░░░░░░░░   53.5%                                                                │                                    
+  │  Microservices           ██████████░░░░░░░░░░   50.2%                                                                │                                    
+  │  Security                █████████░░░░░░░░░░░   46.2%                                                                │                                    
+  │  AI/ML                   █████████░░░░░░░░░░░   45.9%                                                                │                                    
+  │  DevOps                  ███████░░░░░░░░░░░░░   34.3%
+
+Predicted :
+  Web Applications, Microservices, Security, Devops
+
+We are seeking a hands-on and results-driven Data Science Specialist with 5-10 years of experience in designing and implementing advanced analytical solutions. The ideal candidate will have strong statistical foundations, demonstrated expertise in solving real-world business problems using Machine Learning, Data Science, and a track record of building and deploying data products. Exposure to NLP and Generative AI will be considered an advantage.
+
+Key Responsibilities
+
+Collaborate with cross-functional teams to translate business problems into data science use cases.
+Design, develop, and deploy data science models - including classification, regression, and ideally survival analysis techniques.
+Build and productionize data products that deliver measurable business impact.
+Perform exploratory data analysis, feature engineering, model validation, and performance tuning.
+Apply statistical methods to uncover trends, anomalies, and actionable insights.
+Implement scalable solutions using Python (or R/Scala), SQL, and modern data science libraries.
+Stay up to date with advancements in NLP and Generative AI and evaluate their applicability to internal use cases.
+Communicate findings and recommendations clearly to both technical and non-technical stakeholders.
+Qualifications : :
+Bachelors degree in a quantitative field such as Statistics, Computer Science, Mathematics, Engineering, or a related discipline is required.
+Masters degree or certifications in Data Science, Machine Learning, or Applied Statistics is a strong plus.
+Experience
+5+ years of hands-on experience in data science projects, preferably across different domains.
+Demonstrated experience in end-to-end ML model development, from problem framing to deployment.
+Prior experience working with cross-functional business teams is highly desirable.
+Must-Have Skills
+Statistical Expertise : Strong understanding of hypothesis testing, linear/non-linear regression, classification techniques, and distributions.
+Business Problem Solving : Experience translating ambiguous business challenges into data science use cases.
+Model Development : Hands-on experience in building and validating machine learning models (classification, regression, survival analysis).
+Programming Proficiency : Strong skills in Python (Pandas, NumPy, Scikit-learn, Matplotlib/Seaborn), and SQL.
+Data Manipulation : Experience handling structured/unstructured datasets, performing EDA, and data cleaning.
+Communication : Ability to articulate complex technical concepts to non-technical audiences.
+Version Control & Collaboration : Familiarity with Git/GitHub and collaborative development practices.
+Deployment Mindset : Understanding of how to build data products that are usable, scalable, and maintainable.
+Nice-to-Have Skills
+Experience with survival analysis or time-to-event modelling techniques.
+Exposure to Natural Language Processing (NLP) methods (e.g., tokenization, embeddings, sentiment analysis).
+Familiarity with Generative AI technologies (e.g., LLMs, transformers, prompt engineering).
+Experience with MLOps tools, pipeline orchestration (e.g., MLflow, Airflow), or cloud platforms (AWS, GCP, Azure).
+
+Keys :
+  Python, SQL, R, Scala, NLP, GenAI, AI/ML, Git, GitHub, MLOps, AWS/Azure, LLMs
+  (11)
+
+  │  GitHub                  ████████████████████  100.0%                                                                │                                    
+  │  Testing                 ████████████████████  100.0%                                                                │                                    
+  │  Scala                   ████████████████████  100.0%                                                                │                                    
+  │  R                       ████████████████████  100.0%                                                                │                                    
+  │  Performance Tuning      ████████████████████  100.0%                                                                │                                    
+  │  Data Science            ████████████████████  100.0%                                                                │                                    
+  │  NLP                     ████████████████████  100.0%                                                                │                                    
+  │  Python                  █████████████░░░░░░░   64.2%                                                                │                                    
+  │  Prompt Engineering      ████████████░░░░░░░░   59.0%                                                                │                                    
+  │  SQL                     ███████████░░░░░░░░░   53.1%                                                                │                                    
+  │  AI/ML                   ██████████░░░░░░░░░░   49.5%                                                                │                                    
+  │  MLOps                   █████████░░░░░░░░░░░   43.9%                                                                │                                    
+  │  LLMs                    ████████░░░░░░░░░░░░   40.3%                                                                │                                    
+  │  Git                     ████████░░░░░░░░░░░░   38.4%
+
+Predicted :
+  Python, SQL, R, Scala, NLP, AI/ML, Git, GitHub, MLOps, LLMs
