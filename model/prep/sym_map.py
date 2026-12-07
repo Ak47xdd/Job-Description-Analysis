@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v19-data-science-parent-taxonomy"
+TAXONOMY_VERSION = "v20-data-science-git-separation"
 
 SYNONYM_MAP = {
     # docker 
@@ -2224,12 +2224,6 @@ CANONICAL_LABEL_MAP.update({
     "hypothesis testing": "statistical analysis",
     "probability distributions": "statistical analysis",
     "statistical distributions": "statistical analysis",
-
-    # GitHub is the collaboration platform for Git; use the existing Git label.
-    "github": "git",
-    "git hub": "git",
-    "github repositories": "git",
-    "github actions": "git",
 
     # Generic collaboration phrasing -> existing Cross-Functional Collaboration label.
     "collaboration": "cross-functional collaboration",
