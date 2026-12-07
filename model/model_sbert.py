@@ -223,9 +223,29 @@ def load_data():
     with LABEL_FILE.open(encoding="utf-8") as file:
         vocab = json.load(file)
 
-    if not isinstance(vocab, list) or not vocab or len(vocab) != len(set(vocab)):
+    if (
+        not isinstance(vocab, list)
+        or not vocab
+        or any(not isinstance(label, str) or not label.strip() for label in vocab)
+    ):
         raise ValueError(
-            f"Invalid or duplicate SBERT label vocabulary: {LABEL_FILE}"
+            f"Invalid SBERT label vocabulary (expected a non-empty list of strings): "
+            f"{LABEL_FILE}. Regenerate it with model/prep/data_prep.py."
+        )
+
+    normalized_vocab = [label.strip().casefold() for label in vocab]
+    if len(normalized_vocab) != len(set(normalized_vocab)):
+        seen = set()
+        duplicates = []
+        for label in vocab:
+            key = label.strip().casefold()
+            if key in seen and label not in duplicates:
+                duplicates.append(label)
+            seen.add(key)
+        raise ValueError(
+            "Duplicate SBERT labels remain in the generated vocabulary: "
+            f"{duplicates[:20]}. Run model/prep/data_prep.py to rebuild "
+            f"{LABEL_FILE}; the data-preparation step now merges display-label collisions."
         )
 
     num_labels = len(vocab)
