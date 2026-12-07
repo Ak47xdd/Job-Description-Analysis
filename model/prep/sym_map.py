@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v18-cloud-engineering-parent-taxonomy"
+TAXONOMY_VERSION = "v19-data-science-parent-taxonomy"
 
 SYNONYM_MAP = {
     # docker 
@@ -2184,3 +2184,60 @@ _CLOUD_ARCHITECTURE_ALIASES = {
 }
 SYNONYM_MAP.update(_CLOUD_ARCHITECTURE_ALIASES)
 CANONICAL_LABEL_MAP.update(_CLOUD_ARCHITECTURE_ALIASES)
+
+# v19: consolidate Data Science tool names and generic wording into existing
+# parent labels already present in label_vocab_v2.json. These aliases are
+# applied before support counting so their examples are pooled into one class.
+CANONICAL_LABEL_MAP.update({
+    # Python data-science ecosystem -> existing Python label.
+    "scikit-learn": "python",
+    "scikit learn": "python",
+    "sklearn": "python",
+    "pandas": "python",
+    "numpy": "python",
+    "numpy arrays": "python",
+    "python pandas": "python",
+    "python numpy": "python",
+    "python libraries": "python",
+
+    # Experiment tracking and workflow orchestration -> existing MLOps label.
+    "mlflow": "mlops",
+    "ml flow": "mlops",
+    "mlflow tracking": "mlops",
+    "apache airflow": "mlops",
+    "airflow": "mlops",
+    "workflow orchestration": "mlops",
+    "pipeline orchestration": "mlops",
+    "ml pipeline orchestration": "mlops",
+    "experiment tracking": "mlops",
+    "model tracking": "mlops",
+
+    # Statistical methods / regression terminology -> existing Statistical Analysis label.
+    "statistics": "statistical analysis",
+    "statistical methods": "statistical analysis",
+    "statistical modelling": "statistical analysis",
+    "statistical modeling": "statistical analysis",
+    "linear": "statistical analysis",
+    "linear regression": "statistical analysis",
+    "nonlinear regression": "statistical analysis",
+    "non-linear regression": "statistical analysis",
+    "hypothesis testing": "statistical analysis",
+    "probability distributions": "statistical analysis",
+    "statistical distributions": "statistical analysis",
+
+    # GitHub is the collaboration platform for Git; use the existing Git label.
+    "github": "git",
+    "git hub": "git",
+    "github repositories": "git",
+    "github actions": "git",
+
+    # Generic collaboration phrasing -> existing Cross-Functional Collaboration label.
+    "collaboration": "cross-functional collaboration",
+    "team collaboration": "cross-functional collaboration",
+    "cross functional collaboration": "cross-functional collaboration",
+    "cross-team collaboration": "cross-functional collaboration",
+    "cross team collaboration": "cross-functional collaboration",
+    "collaborative development": "cross-functional collaboration",
+    "collaborative practices": "cross-functional collaboration",
+})
+
