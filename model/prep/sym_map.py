@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v22-database-jd-noise-consolidation"
+TAXONOMY_VERSION = "v23-devops-observability-consolidation"
 
 SYNONYM_MAP = {
     # docker 
