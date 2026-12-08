@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v21-analytics-soft-skill-consolidation"
+TAXONOMY_VERSION = "v22-database-jd-noise-consolidation"
 
 SYNONYM_MAP = {
     # docker 
@@ -2309,4 +2309,45 @@ CANONICAL_LABEL_MAP.update({
     "advanced sql": "sql",
     "sql querying": "sql",
     "python programming": "python",
+})
+
+
+# v22: collapse noisy / misplaced JD labels into semantically appropriate
+# parent labels that already exist in label_vocab_v2.json. This runs before
+# support counting, so the aliases share one output neuron.
+CANONICAL_LABEL_MAP.update({
+    # LinkedIn is a social platform; product-specific variants map to their
+    # closest existing competency rather than becoming separate outputs.
+    "linkedin": "social media",
+    "linkedin ads": "digital marketing",
+    "linkedin recruiter": "recruitment software",
+
+    # English fluency is represented by the existing communication competency
+    # because this vocabulary has no dedicated language-proficiency parent.
+    "english": "communication",
+    "english language": "communication",
+    "spoken english": "communication",
+    "written english": "communication",
+    "fluent english": "communication",
+
+    # Standalone controls in this dataset are most often data/control-quality
+    # wording; preserve specific labels such as Internal Controls and
+    # Control Testing, but pool the vague generic label into Data Quality.
+    "controls": "data quality",
+    "data controls": "data quality",
+    "data quality controls": "data quality",
+
+    # Database-engineering terms should reinforce the existing SQL output.
+    "oracle": "sql",
+    "oracle database": "sql",
+    "pl/sql": "sql",
+    "pl sql": "sql",
+    "plsql": "sql",
+    "stored procedure": "sql",
+    "stored procedures": "sql",
+    "database development": "sql",
+    "database engineering": "sql",
+    "relational database": "sql",
+    "relational databases": "sql",
+    "snowflake": "sql",
 })
