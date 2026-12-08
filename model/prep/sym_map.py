@@ -675,6 +675,52 @@ CANONICAL_LABEL_MAP = {
     "embedding database": "vectordb",
     "embedding databases": "vectordb",
 
+
+    # DevOps / SRE consolidation: fold tool- and implementation-level terms
+    # into existing parent labels so the classifier emits a compact taxonomy.
+    # Splunk is an observability platform, not a separate competency bucket.
+    "splunk": "observability",
+    "splunk enterprise": "observability",
+    "splunk cloud": "observability",
+    "log analysis": "observability",
+    "log monitoring": "observability",
+    "metrics monitoring": "observability",
+    "monitoring and alerting": "observability",
+    "distributed tracing": "observability",
+
+    # Container technologies are grouped under the existing platform bucket;
+    # Kubernetes remains a separate, explicit orchestration skill.
+    "container": "platform engineering",
+    "containers": "platform engineering",
+    "container platform": "platform engineering",
+    "container platforms": "platform engineering",
+    "containerization": "platform engineering",
+    "containerized": "platform engineering",
+    "docker": "platform engineering",
+    "docker containers": "platform engineering",
+    "container orchestration platform": "platform engineering",
+
+    # Shell implementation variants use the existing Shell label.
+    "bash": "shell",
+    "bash scripting": "shell",
+    "shell scripting": "shell",
+    "unix shell": "shell",
+
+    # SRE is a DevOps/reliability discipline in this compact taxonomy.
+    "sre": "devops",
+    "site reliability engineering": "devops",
+    "site reliability": "devops",
+    "reliability engineering": "devops",
+
+    # Production support and incident-handling wording share one operational
+    # competency rather than producing several near-duplicate labels.
+    "production support": "production operations",
+    "production incident management": "production operations",
+    "incident management": "production operations",
+    "incident triage": "production operations",
+    "incident response": "production operations",
+    "operational support": "production operations",
+
 }
  
  
