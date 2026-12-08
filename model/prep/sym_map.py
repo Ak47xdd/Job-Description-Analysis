@@ -14,7 +14,7 @@ SYNONYM_MAP = {
     'source control':           'git',
 
     # github 
-    'gitlab':                   'github',
+    'gitlab':                   'ci/cd',
     'bitbucket':                'github',
     'pull request':             'github',
 
@@ -26,7 +26,6 @@ SYNONYM_MAP = {
     'github actions':           'ci/cd',
     'gitlab ci':                'ci/cd',
     'jenkins':                  'ci/cd',
-    'devops':                   'ci/cd',
     'cicd':                     'ci/cd',
 
     # genai
