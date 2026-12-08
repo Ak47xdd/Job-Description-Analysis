@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v20-data-science-git-separation"
+TAXONOMY_VERSION = "v21-analytics-soft-skill-consolidation"
 
 SYNONYM_MAP = {
     # docker 
@@ -2235,3 +2235,78 @@ CANONICAL_LABEL_MAP.update({
     "collaborative practices": "cross-functional collaboration",
 })
 
+# v21: consolidate fragmented analytics-role labels into existing vocabulary
+# parents. These mappings run before support counting and are also applied to
+# inference text, so training targets and prediction text stay aligned.
+CANONICAL_LABEL_MAP.update({
+    # Broad communication parent: pool stakeholder communication/management,
+    # storytelling and presentation phrasing into the existing Communication
+    # label instead of training several near-duplicate soft-skill outputs.
+    "storytelling": "communication",
+    "data storytelling": "communication",
+    "business storytelling": "communication",
+    "insight storytelling": "communication",
+    "stakeholder management": "communication",
+    "stakeholder communication": "communication",
+    "stakeholder communications": "communication",
+    "stakeholder comms": "communication",
+    "stakeholder engagement": "communication",
+    "stakeholder relations": "communication",
+    "stakeholder updates": "communication",
+    "executive communication": "communication",
+    "business communication": "communication",
+    "communication skills": "communication",
+    "presentation": "communication",
+    "presentation skills": "communication",
+    "data presentation": "communication",
+    "presenting insights": "communication",
+
+    # Mentoring and coaching remain a leadership competency, not a
+    # communication synonym.
+    "mentoring": "leadership",
+    "mentor junior analysts": "leadership",
+    "mentoring junior analysts": "leadership",
+    "coaching": "leadership",
+    "coaching junior analysts": "leadership",
+    "team mentoring": "leadership",
+
+    # Analytics metric/KPI terminology -> existing Data Analytics label.
+    "metric design": "data analytics",
+    "metrics design": "data analytics",
+    "metric definition": "data analytics",
+    "metric definitions": "data analytics",
+    "metrics definition": "data analytics",
+    "kpi design": "data analytics",
+    "kpi definition": "data analytics",
+    "kpi definitions": "data analytics",
+    "business intelligence": "data analytics",
+    "business analytics": "data analytics",
+    "analytics reporting": "data analytics",
+    "reporting analytics": "data analytics",
+
+    # Dashboard and BI presentation variants -> existing Data Visualization.
+    "dashboard": "data visualization",
+    "dashboards": "data visualization",
+    "dashboarding": "data visualization",
+    "data dashboards": "data visualization",
+    "dashboard development": "data visualization",
+    "dashboard design": "data visualization",
+    "data visualization dashboards": "data visualization",
+
+    # ETL/data pipeline language -> existing Data Engineering label.
+    "etl concepts": "data engineering",
+    "etl processes": "data engineering",
+    "etl pipelines": "data engineering",
+    "extract transform load": "data engineering",
+    "data pipeline": "data engineering",
+    "data pipelines": "data engineering",
+    "data ingestion": "data engineering",
+
+    # Normalize British spelling and common wording to existing labels.
+    "data modelling": "data modeling",
+    "data model": "data modeling",
+    "data models": "data modeling",
+    "advanced sql": "sql",
+    "sql querying": "sql",
+    "python programming": "python",
+})
