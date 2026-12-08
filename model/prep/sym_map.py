@@ -263,14 +263,14 @@ CANONICAL_LABEL_MAP = {
     # Version-control aliases
     "version control": "git",
     "source control": "git",
-    "gitlab": "github",
+    "gitlab": "ci/cd",
     "github": "github",
     "bitbucket": "github",
     # Containers
-    "containerization": "docker",
-    "containerized": "docker",
-    "containerize": "docker",
-    "containeriz": "docker",
+    "containerization": "platform engineering",
+    "containerized": "platform engineering",
+    "containerize": "platform engineering",
+    "containeriz": "platform engineering",
     # API / service terminology
     "api": "apis",
     "rest": "apis",
@@ -298,8 +298,8 @@ CANONICAL_LABEL_MAP = {
     "csharp": "c#",
     "dotnet": ".net",
     # Shell aliases
-    "shell scripting": "bash",
-    "bash scripting": "bash",
+    "shell scripting": "shell",
+    "bash scripting": "shell",
     "powershell scripting": "powershell",
     # ML-specific child concepts remain separate; their parent is ai/ml.
     "machine-learning": "ai/ml",
