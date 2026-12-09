@@ -2552,3 +2552,64 @@ CANONICAL_LABEL_MAP.update({
     "test reports": "documentation",
     "test reporting": "documentation",
 })
+
+# v27: consolidate Business Analyst artefacts and delivery-process labels into
+# existing vocabulary parents. These aliases are applied before support
+# counting, so they share the parent label's output neuron.
+CANONICAL_LABEL_MAP.update({
+    # Requirements artefacts and backlog activities belong to the existing
+    # Requirements Management competency, not independent skill classes.
+    "user stories": "requirements management",
+    "user story": "requirements management",
+    "use cases": "requirements management",
+    "use case": "requirements management",
+    "acceptance criteria": "requirements management",
+    "functional requirements": "requirements management",
+    "requirement documentation": "requirements management",
+    "requirements documentation": "requirements management",
+    "requirements analysis": "requirements management",
+    "requirements elicitation": "requirements management",
+    "requirement elicitation": "requirements management",
+    "requirements gathering": "requirements management",
+    "requirement gathering": "requirements management",
+    "backlog management": "requirements management",
+    "product backlog": "requirements management",
+    "backlog prioritization": "requirements management",
+    "backlog prioritisation": "requirements management",
+    "brd": "requirements management",
+    "brds": "requirements management",
+    "frd": "requirements management",
+    "frds": "requirements management",
+
+    # Business-process discovery and functional translation map to the
+    # existing Business Requirements Gathering parent.
+    "business analysis": "business requirements gathering",
+    "business analyst": "business requirements gathering",
+    "business analysts": "business requirements gathering",
+    "functional analysis": "business requirements gathering",
+    "business process analysis": "business requirements gathering",
+    "process mapping": "business requirements gathering",
+    "requirement workshops": "business requirements gathering",
+    "requirements workshops": "business requirements gathering",
+    "stakeholder requirements": "business requirements gathering",
+
+    # UAT and its common variants are test/validation activities.
+    "uat": "testing",
+    "user acceptance testing": "testing",
+    "user acceptance test": "testing",
+    "uat coordination": "testing",
+    "uat testing": "testing",
+
+    # In this JD context, generic project/product management detections are
+    # driven by agile backlog and sprint coordination language. Consolidate
+    # them into the existing Agile competency rather than retaining broad
+    # management labels for a Business Analyst role.
+    "project management": "agile",
+    "product management": "agile",
+    "sprint management": "agile",
+    "sprint planning": "agile",
+    "backlog refinement": "agile",
+    "sprint discussions": "agile",
+    "scrum": "agile",
+})
+
