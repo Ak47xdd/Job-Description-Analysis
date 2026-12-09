@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v24-fullstack-noise-consolidation"
+TAXONOMY_VERSION = "v25-frontend-framework-consolidation"
 
 SYNONYM_MAP = {
     # docker 
@@ -2440,4 +2440,34 @@ CANONICAL_LABEL_MAP.update({
     "helm": "platform engineering",
     "container scaling": "platform engineering",
     "orchestration platforms": "platform engineering",
+
+    # Frontend framework family: pool framework names into the existing
+    # "Frontend Development" vocabulary label. Keep languages and web
+    # standards (JavaScript, TypeScript, CSS, HTML/CSS) as separate skills.
+    "frontend": "frontend development",
+    "front end": "frontend development",
+    "front-end": "frontend development",
+    "angular": "frontend development",
+    "angularjs": "frontend development",
+    "angular.js": "frontend development",
+    "react": "frontend development",
+    "react.js": "frontend development",
+    "vue": "frontend development",
+    "vue.js": "frontend development",
+    "svelte": "frontend development",
+    "ember": "frontend development",
+    "ember.js": "frontend development",
+    "next.js": "frontend development",
+    "nextjs": "frontend development",
+    "nuxt": "frontend development",
+    "nuxt.js": "frontend development",
+    "gatsby": "frontend development",
+    "remix": "frontend development",
+    "backbone.js": "frontend development",
+    "jquery": "frontend development",
+    "knockout.js": "frontend development",
+    "aurelia": "frontend development",
+    "frontend frameworks": "frontend development",
+    "front-end frameworks": "frontend development",
+
 })
