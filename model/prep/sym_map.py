@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v25-frontend-framework-consolidation"
+TAXONOMY_VERSION = "v26-qa-salesforce-cpq-consolidation"
 
 SYNONYM_MAP = {
     # docker 
@@ -2470,4 +2470,85 @@ CANONICAL_LABEL_MAP.update({
     "frontend frameworks": "frontend development",
     "front-end frameworks": "frontend development",
 
+})
+
+
+# v26: consolidate Salesforce CPQ and QA-specific phrasing into existing
+# vocabulary labels. These mappings run before label counting and inference.
+CANONICAL_LABEL_MAP.update({
+    # CPQ is a Salesforce domain competency in JDs that explicitly name
+    # Salesforce CPQ. Keep the general CRM label distinct from Salesforce.
+    "cpq": "salesforce",
+    "salesforce cpq": "salesforce",
+    "salesforce.com": "salesforce",
+    "salesforce platform": "salesforce",
+    "salesforce crm": "crm",
+
+    # QA methods and test phases share the existing Testing output.
+    "functional testing": "testing",
+    "functional test": "testing",
+    "regression testing": "testing",
+    "regression test": "testing",
+    "end-to-end testing": "testing",
+    "end to end testing": "testing",
+    "e2e testing": "testing",
+    "end-to-end tests": "testing",
+    "integration testing": "testing",
+    "manual testing": "testing",
+    "automated testing": "testing",
+    "automation testing": "testing",
+    "test automation": "testing",
+    "software testing": "testing",
+    "qa testing": "testing",
+    "quality assurance": "testing",
+    "test scenario": "testing",
+    "test scenarios": "testing",
+    "test case": "testing",
+    "test cases": "testing",
+    "test execution": "testing",
+    "test planning": "testing",
+    "test design": "testing",
+
+    # Test automation frameworks and scripts are represented by the existing
+    # Testing label; keep named tools such as Playwright as separate skills.
+    "playwright automation": "playwright",
+    "playwright testing": "playwright",
+    "automated test scripts": "testing",
+    "test scripts": "testing",
+    "test automation scripts": "testing",
+
+    # API test terminology rolls up to the existing APIs competency.
+    "api testing": "apis",
+    "api validation": "apis",
+    "api integration testing": "apis",
+    "rest api testing": "apis",
+
+    # Defect lifecycle terminology maps to the existing Quality Engineering
+    # parent rather than producing separate low-frequency labels.
+    "defect tracking": "quality engineering",
+    "defect management": "quality engineering",
+    "defect reporting": "quality engineering",
+    "bug tracking": "quality engineering",
+    "bug reporting": "quality engineering",
+    "bug management": "quality engineering",
+
+    # CPQ workflow terminology is grouped under the existing Salesforce
+    # platform label when it is expressed as a domain-specific subskill.
+    "product configuration": "salesforce",
+    "cpq configuration": "salesforce",
+    "product rules": "salesforce",
+    "pricing rules": "salesforce",
+    "discounting rules": "salesforce",
+    "quote generation": "salesforce",
+    "quote-to-order": "salesforce",
+    "quote to order": "salesforce",
+    "quote-to-order process": "salesforce",
+    "salesforce approvals": "salesforce",
+    "approval workflows": "salesforce",
+
+    # QA artefacts are covered by existing Documentation.
+    "test documentation": "documentation",
+    "test execution reports": "documentation",
+    "test reports": "documentation",
+    "test reporting": "documentation",
 })
