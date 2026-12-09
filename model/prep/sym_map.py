@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v26-qa-salesforce-cpq-consolidation"
+TAXONOMY_VERSION = "v27-business-analyst-label-consolidation"
 
 SYNONYM_MAP = {
     # docker 
