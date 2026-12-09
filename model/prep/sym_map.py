@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v23-devops-observability-consolidation"
+TAXONOMY_VERSION = "v24-fullstack-noise-consolidation"
 
 SYNONYM_MAP = {
     # docker 
@@ -2395,4 +2395,49 @@ CANONICAL_LABEL_MAP.update({
     "relational database": "sql",
     "relational databases": "sql",
     "snowflake": "sql",
+})
+
+
+# v24: collapse generic/noisy labels into existing parent labels.
+# These aliases are applied before vocabulary construction so their support
+# is pooled into the canonical class rather than creating duplicate outputs.
+CANONICAL_LABEL_MAP.update({
+    # A bare "writing" extraction is usually a generic verb (e.g. "writing
+    # optimized queries"), not a distinct writing competency.
+    "writing": "documentation",
+    "written documentation": "documentation",
+    "technical writing": "technical documentation",
+    "technical writing tools": "technical documentation",
+
+    # Container tooling is grouped under the existing Platform Engineering
+    # parent for this compact taxonomy.
+    "container": "platform engineering",
+    "containers": "platform engineering",
+    "container platform": "platform engineering",
+    "container platforms": "platform engineering",
+    "container orchestration": "platform engineering",
+    "container orchestrator": "platform engineering",
+    "containerization": "platform engineering",
+    "containerisation": "platform engineering",
+    "containerized": "platform engineering",
+    "containerised": "platform engineering",
+    "containerized workloads": "platform engineering",
+    "containerised workloads": "platform engineering",
+    "docker": "platform engineering",
+    "docker containers": "platform engineering",
+    "kubernetes": "platform engineering",
+    "k8s": "platform engineering",
+    "aks": "platform engineering",
+    "azure kubernetes service": "platform engineering",
+    "azure container apps": "platform engineering",
+    "container apps": "platform engineering",
+    "container images": "platform engineering",
+    "container image management": "platform engineering",
+    "container deployment": "platform engineering",
+    "container workloads": "platform engineering",
+    "container networking": "platform engineering",
+    "cluster networking": "platform engineering",
+    "helm": "platform engineering",
+    "container scaling": "platform engineering",
+    "orchestration platforms": "platform engineering",
 })
