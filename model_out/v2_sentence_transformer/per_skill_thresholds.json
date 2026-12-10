@@ -15,13 +15,13 @@
     {
       "label": "MCP",
       "threshold": 0.3,
-      "measured_precision": 0.0,
+      "measured_precision": 0.043478260869565216,
       "configured_min_precision": 0.25
     },
     {
       "label": "Vector DB",
       "threshold": 0.3,
-      "measured_precision": 0.24561403508771928,
+      "measured_precision": 0.20634920634920634,
       "configured_min_precision": 0.25
     }
   ],
@@ -186,7 +186,6 @@
     "Cost Optimization": 0.3,
     "Coupa": 0.3,
     "Cpa": 0.3,
-    "Crash Analytics": 0.3,
     "Crashlytics": 0.3,
     "Crawlability": 0.3,
     "Creo": 0.3,
@@ -277,7 +276,6 @@
     "Fea": 0.3,
     "Fedramp": 0.3,
     "Field Studies": 0.3,
-    "Figma": 0.3,
     "Financial Analysis": 0.3,
     "Financial Modeling": 0.3,
     "Financial Reporting": 0.3,
@@ -542,7 +540,6 @@
     "Protopie": 0.3,
     "Prototype Development": 0.3,
     "Prototyping": 0.3,
-    "Push Notifications": 0.3,
     "Pypi": 0.3,
     "Pyspark": 0.3,
     "Python": 0.3,
@@ -653,7 +650,6 @@
     "Staad": 0.3,
     "Statistical Analysis": 0.3,
     "Statistical Tools": 0.3,
-    "Storage": 0.3,
     "Strategic Planning": 0.3,
     "Structural Analysis": 0.3,
     "Structural Design": 0.3,
@@ -923,7 +919,6 @@
     "Cost Optimization": 41,
     "Coupa": 13,
     "Cpa": 7,
-    "Crash Analytics": 6,
     "Crashlytics": 7,
     "Crawlability": 6,
     "Creo": 12,
@@ -953,7 +948,7 @@
     "Data Integration": 9,
     "Data Loss Prevention": 8,
     "Data Modeling": 45,
-    "Data Protection": 10,
+    "Data Protection": 34,
     "Data Quality": 13,
     "Data Science": 19,
     "Data Transformation": 7,
@@ -1014,7 +1009,6 @@
     "Fea": 20,
     "Fedramp": 16,
     "Field Studies": 9,
-    "Figma": 118,
     "Financial Analysis": 17,
     "Financial Modeling": 28,
     "Financial Reporting": 9,
@@ -1191,7 +1185,7 @@
     "Mitre Att&ck": 7,
     "Mixpanel": 11,
     "MLOps": 153,
-    "Mobile Development": 28,
+    "Mobile Development": 43,
     "Mobile Testing": 8,
     "MongoDB Atlas": 52,
     "Motion Graphics": 16,
@@ -1212,7 +1206,7 @@
     "Nps": 8,
     "Nx": 13,
     "Objective-C": 12,
-    "Observability": 276,
+    "Observability": 277,
     "Oci": 9,
     "Off-Page Optimization": 21,
     "Office Productivity": 380,
@@ -1279,7 +1273,6 @@
     "Protopie": 6,
     "Prototype Development": 7,
     "Prototyping": 23,
-    "Push Notifications": 10,
     "Pypi": 9,
     "Pyspark": 11,
     "Python": 2712,
@@ -1390,7 +1383,6 @@
     "Staad": 19,
     "Statistical Analysis": 1726,
     "Statistical Tools": 6,
-    "Storage": 23,
     "Strategic Planning": 6,
     "Structural Analysis": 22,
     "Structural Design": 7,
@@ -1454,7 +1446,7 @@
     "Usertesting": 8,
     "UX": 11,
     "UX Audits": 6,
-    "UX Design": 7,
+    "UX Design": 123,
     "UX Research": 8,
     "Vba": 18,
     "Vector DB": 85,
@@ -1504,6 +1496,7 @@
     "3d Modeling",
     "3d Printing",
     "8d",
+    "A/B Testing",
     "Accessibility",
     "Accounting",
     "Accounting Principles",
@@ -1513,6 +1506,7 @@
     "Adobe Lightroom",
     "Aeo",
     "Agentic AI",
+    "Agile",
     "AI Governance",
     "AI-Assisted Development",
     "AI-Assisted Workflows",
@@ -1522,7 +1516,12 @@
     "Amplitude",
     "Analytical Skills",
     "Analytics Platforms",
+    "Android Jetpack",
+    "Android SDK",
+    "Android Studio",
+    "Ansys",
     "Anthropic",
+    "Apache Kafka",
     "Appium",
     "Applicant Tracking System",
     "Applicant Tracking Systems",
@@ -1540,60 +1539,60 @@
     "Audit Methodologies",
     "Audit Processes",
     "Audit Reporting",
-    "Audit Software",
     "Audit Trails",
     "Aurora",
     "Auth",
-    "Automation",
     "Automation Scripts",
+    "Backend",
     "Backlink Acquisition",
-    "Backlink Building",
     "Backlink Strategy",
     "Backup",
     "Bazel",
     "Bdd",
     "Benchmarking",
     "Big Data",
+    "Bigquery",
     "Billing",
     "Billing Systems",
     "Bim",
+    "Bitrise",
     "Ble",
     "Blender",
     "Blockchain",
     "Bloomberg",
     "Bom",
-    "Branding",
     "Budget Management",
     "Budget Tracking",
     "Budgeting",
+    "Build Systems",
     "Business Requirements Gathering",
     "C",
     "Cad Software",
+    "Canonical Tags",
     "Capcut",
-    "Catia",
     "Cdn",
     "Cfd",
     "Change Management",
     "Chat",
     "Chatgpt",
-    "CI/CD",
     "Cia",
     "Clari",
+    "Clean Architecture",
     "Clickhouse",
     "Clickup",
     "Client Communication",
     "Client Libraries",
-    "Cloud",
     "Cloud Functions",
+    "Cloud Messaging",
     "Cloud Migration",
     "Cloud-Native Platform",
     "Cloudflare",
     "Cloudfront",
     "Cobit",
     "Command Line",
+    "Communication",
     "Competition Analysis",
     "Competitive Analysis",
-    "Competitor Analysis",
     "Compute",
     "Computer Vision",
     "Conditional Access",
@@ -1603,16 +1602,16 @@
     "Content Creation",
     "Content Management Systems",
     "Content Marketing",
-    "Content Writing",
     "Contextual Inquiries",
     "Conversational AI",
     "Conversion Optimization",
     "Copywriting",
+    "Coroutines",
     "Cost Optimization",
     "Coupa",
     "Cpa",
+    "Crashlytics",
     "Crawlability",
-    "Creo",
     "CRM",
     "Cro",
     "Cross-Functional Collaboration",
@@ -1620,16 +1619,17 @@
     "Crypto",
     "Cryptography",
     "Csat",
-    "CSS",
     "Cucumber",
     "Cuda",
     "Customer Service",
+    "Customer Success",
     "Customer Support",
     "Cypress",
+    "Dagger",
+    "Dart",
     "Dast",
     "Data",
     "Data Analysis Tools",
-    "Data Engineering",
     "Data Governance",
     "Data Integration",
     "Data Loss Prevention",
@@ -1638,22 +1638,21 @@
     "Data Quality",
     "Data Science",
     "Data Transformation",
+    "Data Visualization",
     "Databricks Data Intelligence Platform",
-    "Datadog",
     "Dbt",
     "Debugging",
     "Delta Lake",
     "Design For Manufacturability",
     "Design Reviews",
+    "Design System",
     "Design Systems",
     "Design Thinking",
-    "Detection Engineering",
     "DevOps Transformation",
     "Dfm",
     "Dfx",
     "Dhcp",
     "Diary Studies",
-    "Digital Forensics",
     "Digital Marketing",
     "Digital Operations",
     "Digital Transformation",
@@ -1661,26 +1660,25 @@
     "Documentation",
     "Documentation Tools",
     "Doe",
-    "Domain Monitoring",
+    "Domain Driven Development",
     "Ecs",
     "Edge Functions",
     "Editing",
-    "Edr",
     "Ehr",
     "Elasticsearch",
+    "Elixir",
     "Email",
     "Email Marketing",
-    "Email Protection Tooling",
     "Embedded Linux",
     "Encryption",
-    "Endpoint Tooling",
     "Erp",
     "Erp Systems",
+    "Espresso",
     "Etabs",
     "Ethernet",
+    "Experimentation",
     "Facebook",
     "Facebook Ads",
-    "Fea",
     "Fedramp",
     "Field Studies",
     "Financial Analysis",
@@ -1689,41 +1687,46 @@
     "Financial Statement Analysis",
     "Fine-Tuning",
     "Fintech",
+    "Firebase",
+    "Firestore",
     "Firmware",
     "Flink",
     "Fluid Dynamics",
-    "Forecasting",
+    "Flutter",
     "Fraud Detection",
     "Fraud Detection Tools",
     "Freight Management",
     "Frontend",
+    "Frontend Development",
     "Full-Stack",
-    "Gd&t",
     "Gem",
+    "Generative Engine Optimization",
     "Geo",
+    "Geolocation",
     "Gint",
     "Gis",
     "GitHub",
     "Gmail",
-    "Google Ads",
     "Google Business Profile",
     "Google Gemini",
-    "Google Tag Manager",
+    "Google My Business",
+    "Google Play",
     "Google Trends",
     "Gps",
     "Gpu",
     "Grading",
+    "Gradle",
     "Grafana",
-    "Graphic Design",
-    "Grc",
     "Greenhouse",
     "Groovy",
     "Gst",
     "Hadoop",
     "Hardware",
     "Hardware Integration",
+    "Headings",
     "Heat Exchangers",
     "Hex",
+    "Hexagonal Architecture",
     "Hipaa",
     "Hotjar",
     "Hris",
@@ -1736,8 +1739,9 @@
     "IaaS",
     "Idea",
     "Identity",
-    "Identity And Access Management",
     "Ids",
+    "Image Optimization",
+    "In-App Messaging",
     "Indexing",
     "Inference",
     "Infiniband",
@@ -1757,9 +1761,10 @@
     "Ips",
     "Ironclad",
     "Istio",
-    "It Audit",
     "It Audit Methodologies",
+    "It Governance",
     "Itil",
+    "Jetpack Compose",
     "Jmeter",
     "Journey Maps",
     "JSON",
@@ -1767,11 +1772,13 @@
     "Kanban",
     "Kernel",
     "Kibana",
+    "Kotlin",
     "Kubeflow",
     "Kubernetes",
     "Kyc",
     "Lakehouse",
     "Landing Page Optimization",
+    "Leadership",
     "Linkerd",
     "Load Balancing",
     "Logistics",
@@ -1782,6 +1789,7 @@
     "Lpile",
     "Lucidchart",
     "Machining",
+    "Macos",
     "Magento",
     "Mailchimp",
     "Manufacturing Processes",
@@ -1791,13 +1799,11 @@
     "Marketing Automation",
     "Marketo",
     "Mat 3d",
-    "Material Selection",
     "Matlab",
     "Maze",
     "Mechatronics",
     "Medallia",
     "Meta",
-    "Meta Ads",
     "Meta Descriptions",
     "Metadata",
     "Mfa",
@@ -1805,15 +1811,17 @@
     "Microsoft Copilot",
     "Microsoft Defender",
     "Microsoft Outlook",
-    "Microsoft Sentinel",
     "Microsoft Teams",
     "Migration",
     "Miro",
     "Mitre Att&ck",
     "Mixpanel",
     "MLOps",
+    "Mobile Development",
     "Mobile Testing",
     "Ms Project",
+    "MVP",
+    "Mvvm",
     "N8n",
     "Nccl",
     "Nessus",
@@ -1824,13 +1832,16 @@
     "Notion",
     "Npm",
     "Nps",
+    "Objective-C",
     "Oci",
     "Okta",
     "On-Call Rotation",
     "On-Premise Infrastructure",
     "Onboarding",
     "Onshape",
+    "Oop",
     "Open Source",
+    "OpenAI",
     "Opensearch",
     "Openshift",
     "Openstack",
@@ -1843,10 +1854,13 @@
     "Pagerduty",
     "Partner Integrations",
     "Patch Management",
+    "Payment Processing",
+    "Payments",
     "Payroll",
     "Penetration Testing",
     "Performance Marketing",
     "Performance Tuning",
+    "Perplexity",
     "Persona Creation",
     "Personas",
     "Pfmea",
@@ -1854,7 +1868,6 @@
     "Pivot Tables",
     "Plaxis",
     "Playwright",
-    "Plm",
     "Policy Design",
     "Policy Development",
     "Power Apps",
@@ -1875,7 +1888,6 @@
     "Product Strategy",
     "Production Operations",
     "Project Planning",
-    "Prometheus",
     "Proofreading",
     "Protopie",
     "Prototype Development",
@@ -1889,11 +1901,11 @@
     "Qualtrics",
     "Quantitative Research",
     "Query Optimization",
-    "Quickbooks",
     "Rank Math",
     "Rapid Prototyping",
     "Rcc",
     "Rcdc",
+    "React",
     "Real-Time Systems",
     "Realtime",
     "Record Keeping",
@@ -1908,18 +1920,17 @@
     "Responsive Design",
     "REST Assured",
     "Retool",
+    "Retrofit",
     "Revit",
     "Risk Analysis",
     "Rls",
     "Robotics",
     "Robots.txt",
+    "Room",
     "Root Cause Analysis",
     "Route Optimization",
-    "Ruby",
     "Ruby On Rails",
-    "Runbooks",
     "Rust",
-    "SaaS",
     "Safe",
     "Sap",
     "Sap Ariba",
@@ -1928,10 +1939,13 @@
     "Sast",
     "Scala",
     "Scalable Architecture",
+    "Scalable Services",
     "Scheduling",
     "Schema",
     "Scim",
+    "SDK",
     "Secrets Management",
+    "Secure Coding",
     "Secure Coding Practices",
     "Security+",
     "Segmentation",
@@ -1944,43 +1958,39 @@
     "Servicenow",
     "Sharepoint",
     "Sheet Metal",
-    "Sheet Metal Design",
-    "Shell",
     "Shipping",
     "Shipping Documentation",
     "Shopify",
     "Siemens Nx",
     "Site Speed Optimization",
     "Six Sigma",
-    "Sketch",
     "Slack",
     "Slope/W",
     "Snmp",
-    "Soar",
     "Social Media",
     "Social Media Marketing",
     "Social Media Platforms",
-    "Sox",
+    "Software Engineering",
     "Spark",
     "Sprinklr",
     "Spss",
-    "Staad",
     "Statistical Tools",
-    "Storage",
     "Strategic Planning",
     "Structural Analysis",
     "Structural Design",
-    "Structured Data",
     "Subscription Management",
     "Supplier Management",
     "Supply Chain",
     "Supply Chain Management",
     "Surveys",
+    "Swift",
+    "Swiftui",
     "Switching",
     "System Architecture",
     "System Design",
     "Tally",
     "TCP/IP",
+    "Tdd",
     "Teamcenter",
     "Technical Documentation",
     "Technical Support",
@@ -1989,27 +1999,25 @@
     "Temporal",
     "TensorFlow",
     "Test Automation Frameworks",
+    "Testing",
     "Testrail",
     "Thermal Analysis",
     "Thermal Design",
     "Thermal Management",
     "Thermodynamics",
     "Threat Detection",
-    "Threat Hunting",
-    "Threat Intelligence",
     "Threat Modeling",
     "Tiktok",
     "Time Series",
-    "Tolerance Analysis",
     "Training",
     "Transaction Monitoring",
     "Transportation",
     "Twitter",
-    "TypeScript",
     "Uart",
     "Ubuntu",
     "UI Testing",
     "UI/UX",
+    "Uikit",
     "Uml",
     "Unity",
     "Unity Catalog",
@@ -2020,24 +2028,24 @@
     "User Manuals",
     "User Research",
     "Usertesting",
+    "UX",
     "UX Audits",
-    "UX Design",
     "UX Research",
     "Vba",
     "Vendor Coordination",
     "Vendor Management",
     "Vessel Operations",
-    "Virtualization",
     "Vllm",
     "Vlookup",
     "Vmware",
     "Vpc",
     "Vulnerability Assessment",
-    "Vulnerability Management",
     "Waf",
     "Wcag",
+    "Web Analytics",
     "Web Applications",
     "Web Development",
+    "Webflow",
     "Webpack",
     "Welding",
     "Windows",
@@ -2047,6 +2055,9 @@
     "Workday",
     "Workflow Automation",
     "X",
+    "Xamarin",
+    "Xcode",
+    "Xctest",
     "Xdr",
     "XML",
     "Youtube",
@@ -2094,10 +2105,10 @@
       "status": "disabled"
     },
     "A/B Testing": {
-      "threshold": 0.43074122,
-      "best_f1": 0.13333333,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Accessibility": {
       "threshold": 1.0,
@@ -2130,9 +2141,9 @@
       "status": "disabled"
     },
     "Adobe After Effects": {
-      "threshold": 0.55228472,
-      "best_f1": 0.2,
-      "precision_at_threshold": 0.5,
+      "threshold": 0.61329049,
+      "best_f1": 0.18181818,
+      "precision_at_threshold": 0.33333333,
       "status": "active"
     },
     "Adobe Analytics": {
@@ -2142,20 +2153,20 @@
       "status": "disabled"
     },
     "Adobe Creative Suite": {
-      "threshold": 0.45,
-      "best_f1": 0.25,
-      "precision_at_threshold": 0.5,
-      "status": "active"
-    },
-    "Adobe Illustrator": {
-      "threshold": 0.5478608,
-      "best_f1": 0.66666667,
+      "threshold": 0.5,
+      "best_f1": 0.44444444,
       "precision_at_threshold": 0.66666667,
       "status": "active"
     },
+    "Adobe Illustrator": {
+      "threshold": 0.57638419,
+      "best_f1": 0.70967742,
+      "precision_at_threshold": 0.6875,
+      "status": "active"
+    },
     "Adobe Indesign": {
-      "threshold": 0.55007607,
-      "best_f1": 0.5,
+      "threshold": 0.5,
+      "best_f1": 0.25,
       "precision_at_threshold": 1.0,
       "status": "active"
     },
@@ -2166,19 +2177,19 @@
       "status": "disabled"
     },
     "Adobe Photoshop": {
-      "threshold": 0.54022336,
-      "best_f1": 0.54545455,
-      "precision_at_threshold": 0.69230769,
+      "threshold": 0.47683373,
+      "best_f1": 0.62222222,
+      "precision_at_threshold": 0.58333333,
       "status": "active"
     },
     "Adobe Premiere Pro": {
       "threshold": 0.5,
-      "best_f1": 0.33333333,
-      "precision_at_threshold": 0.5,
+      "best_f1": 0.28571429,
+      "precision_at_threshold": 0.33333333,
       "status": "active"
     },
     "Adobe Xd": {
-      "threshold": 0.25619301,
+      "threshold": 0.35075876,
       "best_f1": 0.33333333,
       "precision_at_threshold": 0.33333333,
       "status": "active"
@@ -2196,16 +2207,16 @@
       "status": "disabled"
     },
     "Agents": {
-      "threshold": 0.25583109,
-      "best_f1": 0.44736842,
-      "precision_at_threshold": 0.32692308,
+      "threshold": 0.49212366,
+      "best_f1": 0.46808511,
+      "precision_at_threshold": 0.44,
       "status": "active"
     },
     "Agile": {
-      "threshold": 0.41862863,
-      "best_f1": 0.06896552,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "AI Governance": {
       "threshold": 1.0,
@@ -2214,9 +2225,9 @@
       "status": "disabled"
     },
     "AI Tooling": {
-      "threshold": 0.36043864,
-      "best_f1": 0.47826087,
-      "precision_at_threshold": 0.39285714,
+      "threshold": 0.34987351,
+      "best_f1": 0.46153846,
+      "precision_at_threshold": 0.36206897,
       "status": "active"
     },
     "AI-Assisted Development": {
@@ -2238,9 +2249,9 @@
       "status": "disabled"
     },
     "AI/ML": {
-      "threshold": 0.34479418,
-      "best_f1": 0.7078853,
-      "precision_at_threshold": 0.58259587,
+      "threshold": 0.46533588,
+      "best_f1": 0.68542714,
+      "precision_at_threshold": 0.61887477,
       "status": "active"
     },
     "Air Export": {
@@ -2274,40 +2285,40 @@
       "status": "disabled"
     },
     "Anaplan": {
-      "threshold": 0.30642861,
+      "threshold": 0.30286101,
       "best_f1": 0.66666667,
       "precision_at_threshold": 1.0,
       "status": "active"
     },
     "Android": {
-      "threshold": 0.41740489,
-      "best_f1": 0.24,
-      "precision_at_threshold": 0.42857143,
+      "threshold": 0.30631065,
+      "best_f1": 0.33962264,
+      "precision_at_threshold": 0.31034483,
       "status": "active"
     },
     "Android Jetpack": {
-      "threshold": 0.29377139,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Android SDK": {
-      "threshold": 0.39582348,
-      "best_f1": 0.5,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Android Studio": {
-      "threshold": 0.30306274,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Ansys": {
-      "threshold": 0.5,
-      "best_f1": 0.33333333,
-      "precision_at_threshold": 0.5,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Anthropic": {
       "threshold": 1.0,
@@ -2316,15 +2327,15 @@
       "status": "disabled"
     },
     "Apache Kafka": {
-      "threshold": 0.27386588,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "APIs": {
-      "threshold": 0.38796237,
-      "best_f1": 0.44736842,
-      "precision_at_threshold": 0.36956522,
+      "threshold": 0.39381835,
+      "best_f1": 0.4488189,
+      "precision_at_threshold": 0.42537313,
       "status": "active"
     },
     "Appium": {
@@ -2430,10 +2441,10 @@
       "status": "disabled"
     },
     "Audit Software": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.44012028,
+      "best_f1": 0.33333333,
+      "precision_at_threshold": 0.33333333,
+      "status": "active"
     },
     "Audit Trails": {
       "threshold": 1.0,
@@ -2454,16 +2465,16 @@
       "status": "disabled"
     },
     "Autocad": {
-      "threshold": 0.46223238,
-      "best_f1": 0.4,
-      "precision_at_threshold": 0.3,
+      "threshold": 0.61861724,
+      "best_f1": 0.63157895,
+      "precision_at_threshold": 0.66666667,
       "status": "active"
     },
     "Automation": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.43428391,
+      "best_f1": 0.10810811,
+      "precision_at_threshold": 0.5,
+      "status": "active"
     },
     "Automation Scripts": {
       "threshold": 1.0,
@@ -2472,16 +2483,16 @@
       "status": "disabled"
     },
     "AWS/Azure": {
-      "threshold": 0.44330439,
-      "best_f1": 0.61809045,
-      "precision_at_threshold": 0.57746479,
+      "threshold": 0.38473386,
+      "best_f1": 0.60907127,
+      "precision_at_threshold": 0.5261194,
       "status": "active"
     },
     "Backend": {
-      "threshold": 0.4,
-      "best_f1": 0.2,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Backlink Acquisition": {
       "threshold": 1.0,
@@ -2490,10 +2501,10 @@
       "status": "disabled"
     },
     "Backlink Building": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.37364206,
+      "best_f1": 0.5,
+      "precision_at_threshold": 0.5,
+      "status": "active"
     },
     "Backlink Strategy": {
       "threshold": 1.0,
@@ -2532,10 +2543,10 @@
       "status": "disabled"
     },
     "Bigquery": {
-      "threshold": 0.4036102,
-      "best_f1": 0.15384615,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Billing": {
       "threshold": 1.0,
@@ -2556,10 +2567,10 @@
       "status": "disabled"
     },
     "Bitrise": {
-      "threshold": 0.34108159,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Ble": {
       "threshold": 1.0,
@@ -2592,10 +2603,10 @@
       "status": "disabled"
     },
     "Branding": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.4,
+      "best_f1": 0.4,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Budget Management": {
       "threshold": 1.0,
@@ -2616,10 +2627,10 @@
       "status": "disabled"
     },
     "Build Systems": {
-      "threshold": 0.31671572,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Business Requirements Gathering": {
       "threshold": 1.0,
@@ -2634,27 +2645,27 @@
       "status": "disabled"
     },
     "C#": {
-      "threshold": 0.41388419,
-      "best_f1": 0.35714286,
-      "precision_at_threshold": 0.5,
+      "threshold": 0.43767917,
+      "best_f1": 0.4,
+      "precision_at_threshold": 0.71428571,
       "status": "active"
     },
     "C++": {
-      "threshold": 0.43341684,
-      "best_f1": 0.19047619,
-      "precision_at_threshold": 0.44444444,
+      "threshold": 0.37746644,
+      "best_f1": 0.28,
+      "precision_at_threshold": 0.41176471,
       "status": "active"
     },
     "C/C++": {
-      "threshold": 0.56181127,
-      "best_f1": 0.5,
+      "threshold": 0.5,
+      "best_f1": 0.66666667,
       "precision_at_threshold": 1.0,
       "status": "active"
     },
     "Cad": {
-      "threshold": 0.51636493,
-      "best_f1": 0.57142857,
-      "precision_at_threshold": 0.57142857,
+      "threshold": 0.44157565,
+      "best_f1": 0.62068966,
+      "precision_at_threshold": 0.5,
       "status": "active"
     },
     "Cad Software": {
@@ -2664,15 +2675,15 @@
       "status": "disabled"
     },
     "Canonical Tags": {
-      "threshold": 0.27144244,
-      "best_f1": 0.4,
-      "precision_at_threshold": 0.33333333,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Canva": {
-      "threshold": 0.55451941,
-      "best_f1": 0.375,
-      "precision_at_threshold": 0.75,
+      "threshold": 0.43436033,
+      "best_f1": 0.34782609,
+      "precision_at_threshold": 0.36363636,
       "status": "active"
     },
     "Capcut": {
@@ -2682,10 +2693,10 @@
       "status": "disabled"
     },
     "Catia": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.4,
+      "best_f1": 0.4,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Cdn": {
       "threshold": 1.0,
@@ -2718,10 +2729,10 @@
       "status": "disabled"
     },
     "CI/CD": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.52188325,
+      "best_f1": 0.07272727,
+      "precision_at_threshold": 0.5,
+      "status": "active"
     },
     "Cia": {
       "threshold": 1.0,
@@ -2731,18 +2742,18 @@
     },
     "Cisa": {
       "threshold": 0.5,
-      "best_f1": 0.33333333,
+      "best_f1": 0.66666667,
       "precision_at_threshold": 1.0,
       "status": "active"
     },
     "Cism": {
-      "threshold": 0.34396964,
-      "best_f1": 0.8,
-      "precision_at_threshold": 0.66666667,
+      "threshold": 0.37337545,
+      "best_f1": 1.0,
+      "precision_at_threshold": 1.0,
       "status": "active"
     },
     "Cissp": {
-      "threshold": 0.37584198,
+      "threshold": 0.41584539,
       "best_f1": 0.8,
       "precision_at_threshold": 1.0,
       "status": "active"
@@ -2754,10 +2765,10 @@
       "status": "disabled"
     },
     "Clean Architecture": {
-      "threshold": 0.3512665,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Clickhouse": {
       "threshold": 1.0,
@@ -2784,10 +2795,10 @@
       "status": "disabled"
     },
     "Cloud": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.50114441,
+      "best_f1": 0.26804124,
+      "precision_at_threshold": 0.31707317,
+      "status": "active"
     },
     "Cloud Functions": {
       "threshold": 1.0,
@@ -2796,10 +2807,10 @@
       "status": "disabled"
     },
     "Cloud Messaging": {
-      "threshold": 0.37987107,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Cloud Migration": {
       "threshold": 1.0,
@@ -2826,9 +2837,9 @@
       "status": "disabled"
     },
     "Cms": {
-      "threshold": 0.40857425,
-      "best_f1": 0.28571429,
-      "precision_at_threshold": 0.5,
+      "threshold": 0.39267516,
+      "best_f1": 0.33333333,
+      "precision_at_threshold": 0.33333333,
       "status": "active"
     },
     "Cobit": {
@@ -2838,9 +2849,9 @@
       "status": "disabled"
     },
     "Color Theory": {
-      "threshold": 0.30788171,
-      "best_f1": 0.5,
-      "precision_at_threshold": 0.5,
+      "threshold": 0.44166273,
+      "best_f1": 0.66666667,
+      "precision_at_threshold": 1.0,
       "status": "active"
     },
     "Command Line": {
@@ -2850,10 +2861,10 @@
       "status": "disabled"
     },
     "Communication": {
-      "threshold": 0.34809801,
-      "best_f1": 0.12121212,
-      "precision_at_threshold": 0.4,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Competition Analysis": {
       "threshold": 1.0,
@@ -2868,10 +2879,10 @@
       "status": "disabled"
     },
     "Competitor Analysis": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.52245945,
+      "best_f1": 0.33333333,
+      "precision_at_threshold": 0.5,
+      "status": "active"
     },
     "Compute": {
       "threshold": 1.0,
@@ -2929,21 +2940,21 @@
     },
     "Content Optimization": {
       "threshold": 0.5,
-      "best_f1": 0.5,
-      "precision_at_threshold": 0.5,
+      "best_f1": 0.44444444,
+      "precision_at_threshold": 0.4,
       "status": "active"
     },
     "Content Strategy": {
-      "threshold": 0.41599387,
-      "best_f1": 0.33333333,
+      "threshold": 0.44584417,
+      "best_f1": 0.44444444,
       "precision_at_threshold": 0.33333333,
       "status": "active"
     },
     "Content Writing": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.33056459,
+      "best_f1": 0.4,
+      "precision_at_threshold": 0.5,
+      "status": "active"
     },
     "Contextual Inquiries": {
       "threshold": 1.0,
@@ -2952,7 +2963,7 @@
       "status": "disabled"
     },
     "Control Testing": {
-      "threshold": 0.27206481,
+      "threshold": 0.31327373,
       "best_f1": 1.0,
       "precision_at_threshold": 1.0,
       "status": "active"
@@ -2976,22 +2987,22 @@
       "status": "disabled"
     },
     "Core Web Vitals": {
-      "threshold": 0.60116565,
-      "best_f1": 0.25,
-      "precision_at_threshold": 0.33333333,
-      "status": "active"
-    },
-    "Coreldraw": {
-      "threshold": 0.58844256,
-      "best_f1": 0.25,
+      "threshold": 0.62100726,
+      "best_f1": 0.33333333,
       "precision_at_threshold": 0.5,
       "status": "active"
     },
-    "Coroutines": {
-      "threshold": 0.3282415,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
+    "Coreldraw": {
+      "threshold": 0.58352977,
+      "best_f1": 0.22222222,
+      "precision_at_threshold": 0.33333333,
       "status": "active"
+    },
+    "Coroutines": {
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Cost Optimization": {
       "threshold": 1.0,
@@ -3011,17 +3022,11 @@
       "precision_at_threshold": 0.0,
       "status": "disabled"
     },
-    "Crash Analytics": {
-      "threshold": 0.32668769,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
-    },
     "Crashlytics": {
-      "threshold": 0.3476423,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Crawlability": {
       "threshold": 1.0,
@@ -3030,13 +3035,13 @@
       "status": "disabled"
     },
     "Creo": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.45,
+      "best_f1": 0.4,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Crisc": {
-      "threshold": 0.43848261,
+      "threshold": 0.46695244,
       "best_f1": 0.8,
       "precision_at_threshold": 1.0,
       "status": "active"
@@ -3084,10 +3089,10 @@
       "status": "disabled"
     },
     "CSS": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.40558451,
+      "best_f1": 0.31578947,
+      "precision_at_threshold": 0.31578947,
+      "status": "active"
     },
     "Cucumber": {
       "threshold": 1.0,
@@ -3108,10 +3113,10 @@
       "status": "disabled"
     },
     "Customer Success": {
-      "threshold": 0.26340252,
-      "best_f1": 0.5,
-      "precision_at_threshold": 0.5,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Customer Support": {
       "threshold": 1.0,
@@ -3126,16 +3131,16 @@
       "status": "disabled"
     },
     "Dagger": {
-      "threshold": 0.29692826,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Dart": {
-      "threshold": 0.30545089,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Dast": {
       "threshold": 1.0,
@@ -3156,16 +3161,16 @@
       "status": "disabled"
     },
     "Data Analytics": {
-      "threshold": 0.40422577,
-      "best_f1": 0.1509434,
-      "precision_at_threshold": 0.4,
+      "threshold": 0.54604262,
+      "best_f1": 0.04545455,
+      "precision_at_threshold": 1.0,
       "status": "active"
     },
     "Data Engineering": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.41494051,
+      "best_f1": 0.11111111,
+      "precision_at_threshold": 0.66666667,
+      "status": "active"
     },
     "Data Governance": {
       "threshold": 1.0,
@@ -3216,10 +3221,10 @@
       "status": "disabled"
     },
     "Data Visualization": {
-      "threshold": 0.42535672,
-      "best_f1": 0.125,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Databricks Data Intelligence Platform": {
       "threshold": 1.0,
@@ -3228,10 +3233,10 @@
       "status": "disabled"
     },
     "Datadog": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.52657992,
+      "best_f1": 0.03846154,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Dbt": {
       "threshold": 1.0,
@@ -3246,9 +3251,9 @@
       "status": "disabled"
     },
     "Deep Learning": {
-      "threshold": 0.47122213,
-      "best_f1": 0.34285714,
-      "precision_at_threshold": 0.31578947,
+      "threshold": 0.50897449,
+      "best_f1": 0.3125,
+      "precision_at_threshold": 0.3125,
       "status": "active"
     },
     "Delta Lake": {
@@ -3270,10 +3275,10 @@
       "status": "disabled"
     },
     "Design System": {
-      "threshold": 0.3271324,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Design Systems": {
       "threshold": 1.0,
@@ -3288,15 +3293,15 @@
       "status": "disabled"
     },
     "Detection Engineering": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.28668272,
+      "best_f1": 0.66666667,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "DevOps": {
-      "threshold": 0.38605517,
-      "best_f1": 0.48695652,
-      "precision_at_threshold": 0.41176471,
+      "threshold": 0.29667908,
+      "best_f1": 0.45473684,
+      "precision_at_threshold": 0.32826748,
       "status": "active"
     },
     "DevOps Transformation": {
@@ -3306,9 +3311,9 @@
       "status": "disabled"
     },
     "Devsecops": {
-      "threshold": 0.33371359,
-      "best_f1": 0.38709677,
-      "precision_at_threshold": 0.3,
+      "threshold": 0.36725584,
+      "best_f1": 0.4047619,
+      "precision_at_threshold": 0.33333333,
       "status": "active"
     },
     "Dfm": {
@@ -3336,10 +3341,10 @@
       "status": "disabled"
     },
     "Digital Forensics": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.45,
+      "best_f1": 0.4,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Digital Marketing": {
       "threshold": 1.0,
@@ -3360,9 +3365,9 @@
       "status": "disabled"
     },
     "Distributed Systems": {
-      "threshold": 0.41169164,
-      "best_f1": 0.32,
-      "precision_at_threshold": 0.44444444,
+      "threshold": 0.43493605,
+      "best_f1": 0.34782609,
+      "precision_at_threshold": 0.57142857,
       "status": "active"
     },
     "Docs": {
@@ -3390,16 +3395,16 @@
       "status": "disabled"
     },
     "Domain Driven Development": {
-      "threshold": 0.30037907,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
-    },
-    "Domain Monitoring": {
       "threshold": 1.0,
       "best_f1": 0.0,
       "precision_at_threshold": 0.0,
       "status": "disabled"
+    },
+    "Domain Monitoring": {
+      "threshold": 0.29912969,
+      "best_f1": 0.66666667,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Ecs": {
       "threshold": 1.0,
@@ -3420,10 +3425,10 @@
       "status": "disabled"
     },
     "Edr": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.45,
+      "best_f1": 0.25,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Ehr": {
       "threshold": 1.0,
@@ -3438,10 +3443,10 @@
       "status": "disabled"
     },
     "Elixir": {
-      "threshold": 0.30037904,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Email": {
       "threshold": 1.0,
@@ -3456,10 +3461,10 @@
       "status": "disabled"
     },
     "Email Protection Tooling": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.29912966,
+      "best_f1": 0.66666667,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Embedded Linux": {
       "threshold": 1.0,
@@ -3474,15 +3479,15 @@
       "status": "disabled"
     },
     "Endpoint Tooling": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.29912969,
+      "best_f1": 0.66666667,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Engineering Drawings": {
-      "threshold": 0.45771486,
-      "best_f1": 0.8,
-      "precision_at_threshold": 0.66666667,
+      "threshold": 0.34833461,
+      "best_f1": 0.85714286,
+      "precision_at_threshold": 0.75,
       "status": "active"
     },
     "Erp": {
@@ -3498,10 +3503,10 @@
       "status": "disabled"
     },
     "Espresso": {
-      "threshold": 0.39873683,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Etabs": {
       "threshold": 1.0,
@@ -3516,16 +3521,16 @@
       "status": "disabled"
     },
     "Event-Driven Architecture": {
-      "threshold": 0.56519252,
-      "best_f1": 0.16666667,
-      "precision_at_threshold": 0.6,
+      "threshold": 0.43757296,
+      "best_f1": 0.24,
+      "precision_at_threshold": 0.35294118,
       "status": "active"
     },
     "Experimentation": {
-      "threshold": 0.32177162,
-      "best_f1": 0.3,
-      "precision_at_threshold": 0.375,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Facebook": {
       "threshold": 1.0,
@@ -3540,10 +3545,10 @@
       "status": "disabled"
     },
     "Fea": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.5,
+      "best_f1": 0.33333333,
+      "precision_at_threshold": 0.5,
+      "status": "active"
     },
     "Fedramp": {
       "threshold": 1.0,
@@ -3556,12 +3561,6 @@
       "best_f1": 0.0,
       "precision_at_threshold": 0.0,
       "status": "disabled"
-    },
-    "Figma": {
-      "threshold": 0.40002608,
-      "best_f1": 0.40677966,
-      "precision_at_threshold": 0.34285714,
-      "status": "active"
     },
     "Financial Analysis": {
       "threshold": 1.0,
@@ -3600,16 +3599,16 @@
       "status": "disabled"
     },
     "Firebase": {
-      "threshold": 0.2516506,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 0.66666667,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Firestore": {
-      "threshold": 0.36516753,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Firmware": {
       "threshold": 1.0,
@@ -3630,16 +3629,16 @@
       "status": "disabled"
     },
     "Flutter": {
-      "threshold": 0.39057043,
-      "best_f1": 0.5,
-      "precision_at_threshold": 1.0,
-      "status": "active"
-    },
-    "Forecasting": {
       "threshold": 1.0,
       "best_f1": 0.0,
       "precision_at_threshold": 0.0,
       "status": "disabled"
+    },
+    "Forecasting": {
+      "threshold": 0.28498721,
+      "best_f1": 0.5,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Fraud Detection": {
       "threshold": 1.0,
@@ -3666,10 +3665,10 @@
       "status": "disabled"
     },
     "Frontend Development": {
-      "threshold": 0.34963158,
-      "best_f1": 0.17021277,
-      "precision_at_threshold": 0.30769231,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Full-Stack": {
       "threshold": 1.0,
@@ -3678,15 +3677,15 @@
       "status": "disabled"
     },
     "Gd&t": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.55401742,
+      "best_f1": 0.33333333,
+      "precision_at_threshold": 0.4,
+      "status": "active"
     },
     "Gdpr": {
-      "threshold": 0.34223655,
-      "best_f1": 0.20689655,
-      "precision_at_threshold": 0.75,
+      "threshold": 0.42713681,
+      "best_f1": 0.07692308,
+      "precision_at_threshold": 1.0,
       "status": "active"
     },
     "Gem": {
@@ -3696,16 +3695,16 @@
       "status": "disabled"
     },
     "GenAI": {
-      "threshold": 0.36289978,
-      "best_f1": 0.53846154,
-      "precision_at_threshold": 0.51851852,
+      "threshold": 0.35190374,
+      "best_f1": 0.57391304,
+      "precision_at_threshold": 0.5,
       "status": "active"
     },
     "Generative Engine Optimization": {
-      "threshold": 0.26494661,
-      "best_f1": 0.5,
-      "precision_at_threshold": 0.33333333,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Geo": {
       "threshold": 1.0,
@@ -3714,10 +3713,10 @@
       "status": "disabled"
     },
     "Geolocation": {
-      "threshold": 0.29030764,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Gint": {
       "threshold": 1.0,
@@ -3732,9 +3731,9 @@
       "status": "disabled"
     },
     "Git": {
-      "threshold": 0.37525666,
-      "best_f1": 0.43986254,
-      "precision_at_threshold": 0.37647059,
+      "threshold": 0.33374041,
+      "best_f1": 0.43410853,
+      "precision_at_threshold": 0.31578947,
       "status": "active"
     },
     "GitHub": {
@@ -3750,21 +3749,21 @@
       "status": "disabled"
     },
     "Go": {
-      "threshold": 0.40243408,
-      "best_f1": 0.44565217,
-      "precision_at_threshold": 0.40196078,
+      "threshold": 0.3558993,
+      "best_f1": 0.38325991,
+      "precision_at_threshold": 0.3,
       "status": "active"
     },
     "Google Ads": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.53398424,
+      "best_f1": 0.2,
+      "precision_at_threshold": 0.33333333,
+      "status": "active"
     },
     "Google Analytics": {
-      "threshold": 0.62577343,
-      "best_f1": 0.71698113,
-      "precision_at_threshold": 0.82608696,
+      "threshold": 0.62882853,
+      "best_f1": 0.70588235,
+      "precision_at_threshold": 0.81818182,
       "status": "active"
     },
     "Google Business Profile": {
@@ -3780,28 +3779,28 @@
       "status": "disabled"
     },
     "Google Keyword Planner": {
-      "threshold": 0.45961964,
-      "best_f1": 0.33333333,
-      "precision_at_threshold": 0.33333333,
+      "threshold": 0.44053096,
+      "best_f1": 0.4,
+      "precision_at_threshold": 0.5,
       "status": "active"
     },
     "Google My Business": {
-      "threshold": 0.29620275,
-      "best_f1": 0.4,
-      "precision_at_threshold": 0.33333333,
-      "status": "active"
-    },
-    "Google Play": {
-      "threshold": 0.31808999,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
-    },
-    "Google Tag Manager": {
       "threshold": 1.0,
       "best_f1": 0.0,
       "precision_at_threshold": 0.0,
       "status": "disabled"
+    },
+    "Google Play": {
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
+    },
+    "Google Tag Manager": {
+      "threshold": 0.45,
+      "best_f1": 0.28571429,
+      "precision_at_threshold": 0.33333333,
+      "status": "active"
     },
     "Google Trends": {
       "threshold": 1.0,
@@ -3810,9 +3809,9 @@
       "status": "disabled"
     },
     "Governance": {
-      "threshold": 0.27936545,
-      "best_f1": 0.37837838,
-      "precision_at_threshold": 0.33333333,
+      "threshold": 0.41696364,
+      "best_f1": 0.36065574,
+      "precision_at_threshold": 0.64705882,
       "status": "active"
     },
     "Gps": {
@@ -3834,10 +3833,10 @@
       "status": "disabled"
     },
     "Gradle": {
-      "threshold": 0.41449636,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Grafana": {
       "threshold": 1.0,
@@ -3846,16 +3845,16 @@
       "status": "disabled"
     },
     "Graphic Design": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.36083451,
+      "best_f1": 0.5,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Grc": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.49934593,
+      "best_f1": 0.15384615,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Greenhouse": {
       "threshold": 1.0,
@@ -3894,10 +3893,10 @@
       "status": "disabled"
     },
     "Headings": {
-      "threshold": 0.25681025,
-      "best_f1": 0.5,
-      "precision_at_threshold": 0.33333333,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Heat Exchangers": {
       "threshold": 1.0,
@@ -3912,15 +3911,15 @@
       "status": "disabled"
     },
     "Hexagonal Architecture": {
-      "threshold": 0.30037901,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Highly Available Systems": {
-      "threshold": 0.26749235,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
+      "threshold": 0.28370097,
+      "best_f1": 0.8,
+      "precision_at_threshold": 0.66666667,
       "status": "active"
     },
     "Hipaa": {
@@ -3948,9 +3947,9 @@
       "status": "disabled"
     },
     "HTML": {
-      "threshold": 0.4684467,
-      "best_f1": 0.29268293,
-      "precision_at_threshold": 0.31578947,
+      "threshold": 0.41754103,
+      "best_f1": 0.41509434,
+      "precision_at_threshold": 0.36666667,
       "status": "active"
     },
     "HTML/CSS": {
@@ -3966,9 +3965,9 @@
       "status": "disabled"
     },
     "Hugging Face": {
-      "threshold": 0.27489629,
-      "best_f1": 0.8,
-      "precision_at_threshold": 1.0,
+      "threshold": 0.26630822,
+      "best_f1": 0.66666667,
+      "precision_at_threshold": 0.66666667,
       "status": "active"
     },
     "Hvac": {
@@ -4008,10 +4007,10 @@
       "status": "disabled"
     },
     "Identity And Access Management": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.46459019,
+      "best_f1": 0.09090909,
+      "precision_at_threshold": 0.5,
+      "status": "active"
     },
     "Ids": {
       "threshold": 1.0,
@@ -4020,27 +4019,27 @@
       "status": "disabled"
     },
     "Illustrator": {
-      "threshold": 0.45,
+      "threshold": 0.5,
       "best_f1": 0.22222222,
-      "precision_at_threshold": 0.5,
-      "status": "active"
-    },
-    "Image Optimization": {
-      "threshold": 0.29017305,
-      "best_f1": 0.4,
       "precision_at_threshold": 0.33333333,
       "status": "active"
     },
+    "Image Optimization": {
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
+    },
     "In-App Messaging": {
-      "threshold": 0.36830834,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Indesign": {
-      "threshold": 0.5575673,
-      "best_f1": 0.25,
-      "precision_at_threshold": 0.5,
+      "threshold": 0.60984218,
+      "best_f1": 0.33333333,
+      "precision_at_threshold": 1.0,
       "status": "active"
     },
     "Indexing": {
@@ -4092,7 +4091,7 @@
       "status": "disabled"
     },
     "Internal Audit": {
-      "threshold": 0.33448312,
+      "threshold": 0.3490454,
       "best_f1": 0.4,
       "precision_at_threshold": 0.33333333,
       "status": "active"
@@ -4104,9 +4103,9 @@
       "status": "disabled"
     },
     "Internal Linking": {
-      "threshold": 0.49618506,
-      "best_f1": 0.28571429,
-      "precision_at_threshold": 0.33333333,
+      "threshold": 0.5,
+      "best_f1": 0.33333333,
+      "precision_at_threshold": 0.5,
       "status": "active"
     },
     "Interviews": {
@@ -4146,9 +4145,9 @@
       "status": "disabled"
     },
     "Ios": {
-      "threshold": 0.61271828,
-      "best_f1": 0.14285714,
-      "precision_at_threshold": 1.0,
+      "threshold": 0.54194367,
+      "best_f1": 0.22222222,
+      "precision_at_threshold": 0.4,
       "status": "active"
     },
     "Iot": {
@@ -4176,10 +4175,10 @@
       "status": "disabled"
     },
     "It Audit": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.32480761,
+      "best_f1": 0.4,
+      "precision_at_threshold": 0.33333333,
+      "status": "active"
     },
     "It Audit Methodologies": {
       "threshold": 1.0,
@@ -4188,15 +4187,15 @@
       "status": "disabled"
     },
     "It Governance": {
-      "threshold": 0.32471994,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 0.5,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Itgc": {
-      "threshold": 0.45481953,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
+      "threshold": 0.444206,
+      "best_f1": 0.8,
+      "precision_at_threshold": 0.66666667,
       "status": "active"
     },
     "Itil": {
@@ -4206,22 +4205,22 @@
       "status": "disabled"
     },
     "Java": {
-      "threshold": 0.43825969,
-      "best_f1": 0.2020202,
-      "precision_at_threshold": 0.32258065,
+      "threshold": 0.3805418,
+      "best_f1": 0.35220126,
+      "precision_at_threshold": 0.30769231,
       "status": "active"
     },
     "JavaScript": {
-      "threshold": 0.48045513,
-      "best_f1": 0.03278689,
-      "precision_at_threshold": 1.0,
+      "threshold": 0.45791176,
+      "best_f1": 0.03333333,
+      "precision_at_threshold": 0.5,
       "status": "active"
     },
     "Jetpack Compose": {
-      "threshold": 0.33165765,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Jmeter": {
       "threshold": 1.0,
@@ -4260,9 +4259,9 @@
       "status": "disabled"
     },
     "Keyword Research": {
-      "threshold": 0.65205997,
-      "best_f1": 0.6875,
-      "precision_at_threshold": 0.64705882,
+      "threshold": 0.58472919,
+      "best_f1": 0.77419355,
+      "precision_at_threshold": 0.75,
       "status": "active"
     },
     "Kibana": {
@@ -4272,10 +4271,10 @@
       "status": "disabled"
     },
     "Kotlin": {
-      "threshold": 0.43697885,
-      "best_f1": 0.31578947,
-      "precision_at_threshold": 0.75,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Kubeflow": {
       "threshold": 1.0,
@@ -4308,21 +4307,21 @@
       "status": "disabled"
     },
     "Layout Design": {
-      "threshold": 0.29817611,
-      "best_f1": 0.5,
-      "precision_at_threshold": 0.5,
-      "status": "active"
-    },
-    "Leadership": {
-      "threshold": 0.25750232,
-      "best_f1": 0.5,
+      "threshold": 0.3921507,
+      "best_f1": 0.66666667,
       "precision_at_threshold": 1.0,
       "status": "active"
     },
+    "Leadership": {
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
+    },
     "Link Building": {
-      "threshold": 0.63509297,
-      "best_f1": 0.33333333,
-      "precision_at_threshold": 0.4,
+      "threshold": 0.63140225,
+      "best_f1": 0.57142857,
+      "precision_at_threshold": 0.57142857,
       "status": "active"
     },
     "Linkerd": {
@@ -4332,15 +4331,15 @@
       "status": "disabled"
     },
     "Linux": {
-      "threshold": 0.32552311,
-      "best_f1": 0.41201717,
-      "precision_at_threshold": 0.28915663,
+      "threshold": 0.27692294,
+      "best_f1": 0.37004405,
+      "precision_at_threshold": 0.26582278,
       "status": "active"
     },
     "LLMs": {
-      "threshold": 0.41205773,
-      "best_f1": 0.61052632,
-      "precision_at_threshold": 0.54716981,
+      "threshold": 0.39221933,
+      "best_f1": 0.55445545,
+      "precision_at_threshold": 0.47457627,
       "status": "active"
     },
     "Load Balancing": {
@@ -4374,14 +4373,14 @@
       "status": "disabled"
     },
     "Looker": {
-      "threshold": 0.32795528,
-      "best_f1": 0.32258065,
-      "precision_at_threshold": 0.45454545,
+      "threshold": 0.37544805,
+      "best_f1": 0.27586207,
+      "precision_at_threshold": 0.44444444,
       "status": "active"
     },
     "Looker Studio": {
-      "threshold": 0.47848359,
-      "best_f1": 0.28571429,
+      "threshold": 0.46677315,
+      "best_f1": 0.44444444,
       "precision_at_threshold": 0.33333333,
       "status": "active"
     },
@@ -4410,10 +4409,10 @@
       "status": "disabled"
     },
     "Macos": {
-      "threshold": 0.4,
-      "best_f1": 0.28571429,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Magento": {
       "threshold": 1.0,
@@ -4470,10 +4469,10 @@
       "status": "disabled"
     },
     "Material Selection": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.32463098,
+      "best_f1": 0.5,
+      "precision_at_threshold": 0.33333333,
+      "status": "active"
     },
     "Matlab": {
       "threshold": 1.0,
@@ -4489,14 +4488,14 @@
     },
     "MCP": {
       "threshold": 0.3,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
+      "best_f1": 0.07142857,
+      "precision_at_threshold": 0.04347826,
       "status": "active"
     },
     "Mechanical Design": {
-      "threshold": 0.61843979,
-      "best_f1": 0.54545455,
-      "precision_at_threshold": 1.0,
+      "threshold": 0.5,
+      "best_f1": 0.44444444,
+      "precision_at_threshold": 0.5,
       "status": "active"
     },
     "Mechatronics": {
@@ -4518,10 +4517,10 @@
       "status": "disabled"
     },
     "Meta Ads": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.42291284,
+      "best_f1": 0.28571429,
+      "precision_at_threshold": 0.33333333,
+      "status": "active"
     },
     "Meta Descriptions": {
       "threshold": 1.0,
@@ -4530,9 +4529,9 @@
       "status": "disabled"
     },
     "Meta Tags": {
-      "threshold": 0.47408944,
-      "best_f1": 0.4,
-      "precision_at_threshold": 0.5,
+      "threshold": 0.4117882,
+      "best_f1": 0.44444444,
+      "precision_at_threshold": 0.33333333,
       "status": "active"
     },
     "Metadata": {
@@ -4548,9 +4547,9 @@
       "status": "disabled"
     },
     "Microservices": {
-      "threshold": 0.48592445,
-      "best_f1": 0.14634146,
-      "precision_at_threshold": 0.75,
+      "threshold": 0.45414636,
+      "best_f1": 0.20408163,
+      "precision_at_threshold": 0.41666667,
       "status": "active"
     },
     "Microsoft Clarity": {
@@ -4578,10 +4577,10 @@
       "status": "disabled"
     },
     "Microsoft Sentinel": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.26472613,
+      "best_f1": 0.66666667,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Microsoft Teams": {
       "threshold": 1.0,
@@ -4620,10 +4619,10 @@
       "status": "disabled"
     },
     "Mobile Development": {
-      "threshold": 0.45,
-      "best_f1": 0.28571429,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Mobile Testing": {
       "threshold": 1.0,
@@ -4632,13 +4631,13 @@
       "status": "disabled"
     },
     "MongoDB Atlas": {
-      "threshold": 0.43812904,
-      "best_f1": 0.28571429,
-      "precision_at_threshold": 0.5,
+      "threshold": 0.40833235,
+      "best_f1": 0.4,
+      "precision_at_threshold": 0.33333333,
       "status": "active"
     },
     "Motion Graphics": {
-      "threshold": 0.25668365,
+      "threshold": 0.36725873,
       "best_f1": 0.4,
       "precision_at_threshold": 0.5,
       "status": "active"
@@ -4650,16 +4649,16 @@
       "status": "disabled"
     },
     "MVP": {
-      "threshold": 0.33056721,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Mvvm": {
-      "threshold": 0.42550179,
-      "best_f1": 0.5,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "N8n": {
       "threshold": 1.0,
@@ -4686,9 +4685,9 @@
       "status": "disabled"
     },
     "Networking": {
-      "threshold": 0.40298209,
-      "best_f1": 0.30769231,
-      "precision_at_threshold": 0.36363636,
+      "threshold": 0.45149022,
+      "best_f1": 0.2625,
+      "precision_at_threshold": 0.3,
       "status": "active"
     },
     "New Relic": {
@@ -4710,9 +4709,9 @@
       "status": "disabled"
     },
     "Node.js": {
-      "threshold": 0.4550097,
-      "best_f1": 0.33333333,
-      "precision_at_threshold": 0.8,
+      "threshold": 0.41295198,
+      "best_f1": 0.4,
+      "precision_at_threshold": 0.83333333,
       "status": "active"
     },
     "Notion": {
@@ -4734,21 +4733,21 @@
       "status": "disabled"
     },
     "Nx": {
-      "threshold": 0.47321168,
-      "best_f1": 0.4,
-      "precision_at_threshold": 0.5,
+      "threshold": 0.34331188,
+      "best_f1": 0.75,
+      "precision_at_threshold": 0.6,
       "status": "active"
     },
     "Objective-C": {
-      "threshold": 0.3970623,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Observability": {
-      "threshold": 0.4011043,
-      "best_f1": 0.28282828,
-      "precision_at_threshold": 0.31818182,
+      "threshold": 0.4201169,
+      "best_f1": 0.37209302,
+      "precision_at_threshold": 0.32432432,
       "status": "active"
     },
     "Oci": {
@@ -4758,15 +4757,15 @@
       "status": "disabled"
     },
     "Off-Page Optimization": {
-      "threshold": 0.58793104,
-      "best_f1": 0.33333333,
-      "precision_at_threshold": 0.5,
+      "threshold": 0.5,
+      "best_f1": 0.4,
+      "precision_at_threshold": 0.33333333,
       "status": "active"
     },
     "Office Productivity": {
-      "threshold": 0.58309907,
-      "best_f1": 0.07228916,
-      "precision_at_threshold": 0.42857143,
+      "threshold": 0.39581782,
+      "best_f1": 0.25396825,
+      "precision_at_threshold": 0.32,
       "status": "active"
     },
     "Okta": {
@@ -4782,9 +4781,9 @@
       "status": "disabled"
     },
     "On-Page Optimization": {
-      "threshold": 0.59808898,
-      "best_f1": 0.33333333,
-      "precision_at_threshold": 0.5,
+      "threshold": 0.5,
+      "best_f1": 0.57142857,
+      "precision_at_threshold": 0.66666667,
       "status": "active"
     },
     "On-Premise Infrastructure": {
@@ -4806,10 +4805,10 @@
       "status": "disabled"
     },
     "Oop": {
-      "threshold": 0.34762323,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Open Source": {
       "threshold": 1.0,
@@ -4818,10 +4817,10 @@
       "status": "disabled"
     },
     "OpenAI": {
-      "threshold": 0.41788077,
-      "best_f1": 0.25,
-      "precision_at_threshold": 0.33333333,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Opensearch": {
       "threshold": 1.0,
@@ -4896,16 +4895,16 @@
       "status": "disabled"
     },
     "Payment Processing": {
-      "threshold": 0.3770386,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Payments": {
-      "threshold": 0.5,
-      "best_f1": 0.33333333,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Payroll": {
       "threshold": 1.0,
@@ -4932,10 +4931,10 @@
       "status": "disabled"
     },
     "Perplexity": {
-      "threshold": 0.4289507,
-      "best_f1": 0.33333333,
-      "precision_at_threshold": 0.33333333,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Persona Creation": {
       "threshold": 1.0,
@@ -4968,9 +4967,9 @@
       "status": "disabled"
     },
     "Platform Engineering": {
-      "threshold": 0.32134753,
-      "best_f1": 0.51724138,
-      "precision_at_threshold": 0.37769784,
+      "threshold": 0.44006547,
+      "best_f1": 0.49342105,
+      "precision_at_threshold": 0.42613636,
       "status": "active"
     },
     "Plaxis": {
@@ -4986,10 +4985,10 @@
       "status": "disabled"
     },
     "Plm": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.260335,
+      "best_f1": 0.66666667,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Policy Design": {
       "threshold": 1.0,
@@ -5112,15 +5111,15 @@
       "status": "disabled"
     },
     "Prometheus": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.40111578,
+      "best_f1": 0.16216216,
+      "precision_at_threshold": 0.33333333,
+      "status": "active"
     },
     "Prompt Engineering": {
-      "threshold": 0.40159786,
-      "best_f1": 0.23529412,
-      "precision_at_threshold": 0.5,
+      "threshold": 0.44217974,
+      "best_f1": 0.4137931,
+      "precision_at_threshold": 0.375,
       "status": "active"
     },
     "Proofreading": {
@@ -5147,12 +5146,6 @@
       "precision_at_threshold": 0.0,
       "status": "disabled"
     },
-    "Push Notifications": {
-      "threshold": 0.42207283,
-      "best_f1": 0.5,
-      "precision_at_threshold": 1.0,
-      "status": "active"
-    },
     "Pypi": {
       "threshold": 1.0,
       "best_f1": 0.0,
@@ -5166,9 +5159,9 @@
       "status": "disabled"
     },
     "Python": {
-      "threshold": 0.45714256,
-      "best_f1": 0.78134111,
-      "precision_at_threshold": 0.65525672,
+      "threshold": 0.46044034,
+      "best_f1": 0.7586695,
+      "precision_at_threshold": 0.61609195,
       "status": "active"
     },
     "PyTorch": {
@@ -5214,21 +5207,21 @@
       "status": "disabled"
     },
     "Quickbooks": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.27038014,
+      "best_f1": 0.66666667,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "R": {
-      "threshold": 0.33198392,
-      "best_f1": 0.17241379,
-      "precision_at_threshold": 0.45454545,
+      "threshold": 0.40520182,
+      "best_f1": 0.04166667,
+      "precision_at_threshold": 1.0,
       "status": "active"
     },
     "RAG": {
-      "threshold": 0.48617166,
-      "best_f1": 0.3255814,
-      "precision_at_threshold": 0.30434783,
+      "threshold": 0.56722575,
+      "best_f1": 0.3902439,
+      "precision_at_threshold": 0.38095238,
       "status": "active"
     },
     "Rank Math": {
@@ -5256,10 +5249,10 @@
       "status": "disabled"
     },
     "React": {
-      "threshold": 0.45,
-      "best_f1": 0.33333333,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Real-Time Systems": {
       "threshold": 1.0,
@@ -5346,10 +5339,10 @@
       "status": "disabled"
     },
     "Retrofit": {
-      "threshold": 0.29145357,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Revit": {
       "threshold": 1.0,
@@ -5364,13 +5357,13 @@
       "status": "disabled"
     },
     "Risk Assessment": {
-      "threshold": 0.43999603,
-      "best_f1": 0.27272727,
-      "precision_at_threshold": 0.5,
+      "threshold": 0.40697753,
+      "best_f1": 0.24,
+      "precision_at_threshold": 0.33333333,
       "status": "active"
     },
     "Risk Management": {
-      "threshold": 0.4,
+      "threshold": 0.45,
       "best_f1": 0.36363636,
       "precision_at_threshold": 1.0,
       "status": "active"
@@ -5394,10 +5387,10 @@
       "status": "disabled"
     },
     "Room": {
-      "threshold": 0.30978552,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Root Cause Analysis": {
       "threshold": 1.0,
@@ -5412,10 +5405,10 @@
       "status": "disabled"
     },
     "Ruby": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.45,
+      "best_f1": 0.22222222,
+      "precision_at_threshold": 0.5,
+      "status": "active"
     },
     "Ruby On Rails": {
       "threshold": 1.0,
@@ -5424,10 +5417,10 @@
       "status": "disabled"
     },
     "Runbooks": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.33633354,
+      "best_f1": 0.66666667,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Rust": {
       "threshold": 1.0,
@@ -5436,10 +5429,10 @@
       "status": "disabled"
     },
     "SaaS": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.48573712,
+      "best_f1": 0.13333333,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Safe": {
       "threshold": 1.0,
@@ -5448,8 +5441,8 @@
       "status": "disabled"
     },
     "Salesforce": {
-      "threshold": 0.40567008,
-      "best_f1": 0.22222222,
+      "threshold": 0.46547252,
+      "best_f1": 0.07407407,
       "precision_at_threshold": 0.33333333,
       "status": "active"
     },
@@ -5496,14 +5489,14 @@
       "status": "disabled"
     },
     "Scalable Services": {
-      "threshold": 0.25204393,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Scalable Systems": {
-      "threshold": 0.45,
-      "best_f1": 0.57142857,
+      "threshold": 0.4,
+      "best_f1": 0.85714286,
       "precision_at_threshold": 1.0,
       "status": "active"
     },
@@ -5520,9 +5513,9 @@
       "status": "disabled"
     },
     "Schema Markup": {
-      "threshold": 0.58672017,
-      "best_f1": 0.33333333,
-      "precision_at_threshold": 0.5,
+      "threshold": 0.5486241,
+      "best_f1": 0.28571429,
+      "precision_at_threshold": 0.33333333,
       "status": "active"
     },
     "Scim": {
@@ -5532,10 +5525,10 @@
       "status": "disabled"
     },
     "SDK": {
-      "threshold": 0.28140119,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Secrets Management": {
       "threshold": 1.0,
@@ -5544,10 +5537,10 @@
       "status": "disabled"
     },
     "Secure Coding": {
-      "threshold": 0.28055406,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Secure Coding Practices": {
       "threshold": 1.0,
@@ -5556,9 +5549,9 @@
       "status": "disabled"
     },
     "Security": {
-      "threshold": 0.43371391,
-      "best_f1": 0.64642082,
-      "precision_at_threshold": 0.63135593,
+      "threshold": 0.4514685,
+      "best_f1": 0.63636364,
+      "precision_at_threshold": 0.62288136,
       "status": "active"
     },
     "Security+": {
@@ -5598,9 +5591,9 @@
       "status": "disabled"
     },
     "SEO": {
-      "threshold": 0.60214299,
-      "best_f1": 0.79365079,
-      "precision_at_threshold": 0.89285714,
+      "threshold": 0.57436198,
+      "best_f1": 0.78688525,
+      "precision_at_threshold": 0.92307692,
       "status": "active"
     },
     "Service Mesh": {
@@ -5634,16 +5627,16 @@
       "status": "disabled"
     },
     "Sheet Metal Design": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.31474775,
+      "best_f1": 0.5,
+      "precision_at_threshold": 0.33333333,
+      "status": "active"
     },
     "Shell": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.43568435,
+      "best_f1": 0.14634146,
+      "precision_at_threshold": 0.3,
+      "status": "active"
     },
     "Shipping": {
       "threshold": 1.0,
@@ -5664,9 +5657,9 @@
       "status": "disabled"
     },
     "Siem": {
-      "threshold": 0.33470353,
-      "best_f1": 0.33333333,
-      "precision_at_threshold": 0.30769231,
+      "threshold": 0.4133442,
+      "best_f1": 0.36842105,
+      "precision_at_threshold": 0.41176471,
       "status": "active"
     },
     "Siemens Nx": {
@@ -5676,9 +5669,9 @@
       "status": "disabled"
     },
     "Simulation": {
-      "threshold": 0.45,
-      "best_f1": 0.28571429,
-      "precision_at_threshold": 1.0,
+      "threshold": 0.3148149,
+      "best_f1": 0.5,
+      "precision_at_threshold": 0.4,
       "status": "active"
     },
     "Site Speed Optimization": {
@@ -5694,10 +5687,10 @@
       "status": "disabled"
     },
     "Sketch": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.4,
+      "best_f1": 0.28571429,
+      "precision_at_threshold": 0.33333333,
+      "status": "active"
     },
     "Slack": {
       "threshold": 1.0,
@@ -5712,9 +5705,9 @@
       "status": "disabled"
     },
     "Smo": {
-      "threshold": 0.35862452,
-      "best_f1": 0.8,
-      "precision_at_threshold": 0.66666667,
+      "threshold": 0.38068885,
+      "best_f1": 0.57142857,
+      "precision_at_threshold": 0.4,
       "status": "active"
     },
     "Snmp": {
@@ -5724,10 +5717,10 @@
       "status": "disabled"
     },
     "Soar": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.45,
+      "best_f1": 0.2,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Social Media": {
       "threshold": 1.0,
@@ -5748,28 +5741,28 @@
       "status": "disabled"
     },
     "Software Engineering": {
-      "threshold": 0.46698019,
-      "best_f1": 0.11111111,
-      "precision_at_threshold": 1.0,
-      "status": "active"
-    },
-    "Software Tools": {
-      "threshold": 0.32470852,
-      "best_f1": 0.25641026,
-      "precision_at_threshold": 0.45454545,
-      "status": "active"
-    },
-    "Solidworks": {
-      "threshold": 0.561418,
-      "best_f1": 0.3,
-      "precision_at_threshold": 0.33333333,
-      "status": "active"
-    },
-    "Sox": {
       "threshold": 1.0,
       "best_f1": 0.0,
       "precision_at_threshold": 0.0,
       "status": "disabled"
+    },
+    "Software Tools": {
+      "threshold": 0.41697356,
+      "best_f1": 0.18181818,
+      "precision_at_threshold": 0.36363636,
+      "status": "active"
+    },
+    "Solidworks": {
+      "threshold": 0.49379703,
+      "best_f1": 0.7,
+      "precision_at_threshold": 0.7,
+      "status": "active"
+    },
+    "Sox": {
+      "threshold": 0.4,
+      "best_f1": 0.28571429,
+      "precision_at_threshold": 0.33333333,
+      "status": "active"
     },
     "Spark": {
       "threshold": 1.0,
@@ -5790,30 +5783,24 @@
       "status": "disabled"
     },
     "SQL": {
-      "threshold": 0.39567125,
-      "best_f1": 0.75671277,
-      "precision_at_threshold": 0.63611491,
+      "threshold": 0.36277547,
+      "best_f1": 0.72620791,
+      "precision_at_threshold": 0.57407407,
       "status": "active"
     },
     "Staad": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.4,
+      "best_f1": 0.4,
+      "precision_at_threshold": 0.33333333,
+      "status": "active"
     },
     "Statistical Analysis": {
-      "threshold": 0.45344847,
-      "best_f1": 0.72703063,
-      "precision_at_threshold": 0.67241379,
+      "threshold": 0.44022804,
+      "best_f1": 0.72635561,
+      "precision_at_threshold": 0.64285714,
       "status": "active"
     },
     "Statistical Tools": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
-    },
-    "Storage": {
       "threshold": 1.0,
       "best_f1": 0.0,
       "precision_at_threshold": 0.0,
@@ -5838,10 +5825,10 @@
       "status": "disabled"
     },
     "Structured Data": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.42841074,
+      "best_f1": 0.46153846,
+      "precision_at_threshold": 0.3,
+      "status": "active"
     },
     "Subscription Management": {
       "threshold": 1.0,
@@ -5874,16 +5861,16 @@
       "status": "disabled"
     },
     "Swift": {
-      "threshold": 0.63581663,
-      "best_f1": 0.22222222,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Swiftui": {
-      "threshold": 0.43547648,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Switching": {
       "threshold": 1.0,
@@ -5904,9 +5891,9 @@
       "status": "disabled"
     },
     "Tableau": {
-      "threshold": 0.40911338,
-      "best_f1": 0.22222222,
-      "precision_at_threshold": 0.57142857,
+      "threshold": 0.44881028,
+      "best_f1": 0.15384615,
+      "precision_at_threshold": 0.3,
       "status": "active"
     },
     "Tally": {
@@ -5922,10 +5909,10 @@
       "status": "disabled"
     },
     "Tdd": {
-      "threshold": 0.4540807,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Teamcenter": {
       "threshold": 1.0,
@@ -5976,10 +5963,10 @@
       "status": "disabled"
     },
     "Testing": {
-      "threshold": 0.39469674,
-      "best_f1": 0.14814815,
-      "precision_at_threshold": 0.66666667,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Testrail": {
       "threshold": 1.0,
@@ -6018,16 +6005,16 @@
       "status": "disabled"
     },
     "Threat Hunting": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.45,
+      "best_f1": 0.22222222,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Threat Intelligence": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.34654024,
+      "best_f1": 0.66666667,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Threat Modeling": {
       "threshold": 1.0,
@@ -6048,10 +6035,10 @@
       "status": "disabled"
     },
     "Tolerance Analysis": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.30065724,
+      "best_f1": 0.5,
+      "precision_at_threshold": 0.33333333,
+      "status": "active"
     },
     "Training": {
       "threshold": 1.0,
@@ -6078,15 +6065,15 @@
       "status": "disabled"
     },
     "TypeScript": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.49901333,
+      "best_f1": 0.10526316,
+      "precision_at_threshold": 0.42857143,
+      "status": "active"
     },
     "Typography": {
-      "threshold": 0.27262062,
+      "threshold": 0.49997914,
       "best_f1": 0.5,
-      "precision_at_threshold": 0.4,
+      "precision_at_threshold": 1.0,
       "status": "active"
     },
     "Uart": {
@@ -6096,8 +6083,8 @@
       "status": "disabled"
     },
     "Ubersuggest": {
-      "threshold": 0.40767422,
-      "best_f1": 0.4,
+      "threshold": 0.35508728,
+      "best_f1": 0.5,
       "precision_at_threshold": 0.33333333,
       "status": "active"
     },
@@ -6120,10 +6107,10 @@
       "status": "disabled"
     },
     "Uikit": {
-      "threshold": 0.35417315,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Uml": {
       "threshold": 1.0,
@@ -6186,10 +6173,10 @@
       "status": "disabled"
     },
     "UX": {
-      "threshold": 0.37402937,
-      "best_f1": 0.66666667,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "UX Audits": {
       "threshold": 1.0,
@@ -6198,10 +6185,10 @@
       "status": "disabled"
     },
     "UX Design": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.40449393,
+      "best_f1": 0.4109589,
+      "precision_at_threshold": 0.3125,
+      "status": "active"
     },
     "UX Research": {
       "threshold": 1.0,
@@ -6217,8 +6204,8 @@
     },
     "Vector DB": {
       "threshold": 0.3,
-      "best_f1": 0.36842105,
-      "precision_at_threshold": 0.24561404,
+      "best_f1": 0.31707317,
+      "precision_at_threshold": 0.20634921,
       "status": "active"
     },
     "Vendor Coordination": {
@@ -6240,16 +6227,16 @@
       "status": "disabled"
     },
     "Video Editing": {
-      "threshold": 0.45,
-      "best_f1": 0.22222222,
-      "precision_at_threshold": 0.5,
+      "threshold": 0.5,
+      "best_f1": 0.33333333,
+      "precision_at_threshold": 1.0,
       "status": "active"
     },
     "Virtualization": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.29356918,
+      "best_f1": 0.5,
+      "precision_at_threshold": 1.0,
+      "status": "active"
     },
     "Vllm": {
       "threshold": 1.0,
@@ -6282,10 +6269,10 @@
       "status": "disabled"
     },
     "Vulnerability Management": {
-      "threshold": 1.0,
-      "best_f1": 0.0,
-      "precision_at_threshold": 0.0,
-      "status": "disabled"
+      "threshold": 0.43218327,
+      "best_f1": 0.23529412,
+      "precision_at_threshold": 0.4,
+      "status": "active"
     },
     "Waf": {
       "threshold": 1.0,
@@ -6300,10 +6287,10 @@
       "status": "disabled"
     },
     "Web Analytics": {
-      "threshold": 0.37654272,
-      "best_f1": 0.4,
-      "precision_at_threshold": 0.33333333,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Web Applications": {
       "threshold": 1.0,
@@ -6318,10 +6305,10 @@
       "status": "disabled"
     },
     "Webflow": {
-      "threshold": 0.26976672,
-      "best_f1": 0.5,
-      "precision_at_threshold": 0.33333333,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Webpack": {
       "threshold": 1.0,
@@ -6360,8 +6347,8 @@
       "status": "disabled"
     },
     "WordPress": {
-      "threshold": 0.57275349,
-      "best_f1": 0.3,
+      "threshold": 0.46454784,
+      "best_f1": 0.38461538,
       "precision_at_threshold": 0.33333333,
       "status": "active"
     },
@@ -6384,22 +6371,22 @@
       "status": "disabled"
     },
     "Xamarin": {
-      "threshold": 0.27410603,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Xcode": {
-      "threshold": 0.33945787,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Xctest": {
-      "threshold": 0.31315207,
-      "best_f1": 1.0,
-      "precision_at_threshold": 1.0,
-      "status": "active"
+      "threshold": 1.0,
+      "best_f1": 0.0,
+      "precision_at_threshold": 0.0,
+      "status": "disabled"
     },
     "Xdr": {
       "threshold": 1.0,

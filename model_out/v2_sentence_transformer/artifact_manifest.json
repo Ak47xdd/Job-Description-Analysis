@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "classifier_pt_sha256": "9213f5f3588ab36c7304aa13b16a36f244e5a60edd4b8baf9766a0c3c0ed0ac5",
-  "classifier_npz_sha256": "8f367cf7489f60f84b0503ec167a1b582c8211fe85e23c16de148cd7e759c2fc",
-  "thresholds_sha256": "ff4a46c746c9c632802ec257b59db4e544cbb97112f9b301896fc4dd8be9bad4",
-  "label_vocab_sha256": "e1be1a48360a55397baeb7e16d214b26b2394e75781da507a99f16b973ba34d0"
+  "classifier_pt_sha256": "da2bf9bb49ed5d213f160c68a5424f6315056dfb27056a867244790f8106db67",
+  "classifier_npz_sha256": "a7136842e95eca5213d67c1de2d67a77753f8eb723237a8eb916b1b7e2e32860",
+  "thresholds_sha256": "07763adf3d56267abfb9734309836dd3266326f61f2a8e37b66ba36c3615fe4a",
+  "label_vocab_sha256": "0f2dc7384a5b351f4ca06cbe00d194dee2846d09ef84d1da68f3af5b832f7aea"
 }
