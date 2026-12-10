@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v27-business-analyst-label-consolidation"
+TAXONOMY_VERSION = "v28-mobile-compliance-label-consolidation"
 
 SYNONYM_MAP = {
     # docker 
@@ -2613,3 +2613,51 @@ CANONICAL_LABEL_MAP.update({
     "scrum": "agile",
 })
 
+# v28: pool compliance-framework fragments and generic mobile wording into
+# existing vocabulary labels. SOC 2 / ISO references in job descriptions are
+# compliance expectations, not separate technical skills.
+CANONICAL_LABEL_MAP.update({
+    # Compliance standards and their common spelling/tokenization variants.
+    "soc": "governance",
+    "soc 2": "governance",
+    "soc2": "governance",
+    "service organization control": "governance",
+    "service organization controls": "governance",
+    "iso": "governance",
+    "iso 27001": "governance",
+    "iso27001": "governance",
+    "iso/iec 27001": "governance",
+    "iso 9001": "governance",
+    "iso9001": "governance",
+    "pci dss": "governance",
+    "payment card industry data security standard": "governance",
+    "nist": "governance",
+    "compliance framework": "governance",
+    "compliance frameworks": "governance",
+    "security standards": "governance",
+    "security certification": "governance",
+    "security certifications": "governance",
+
+    # SOC as a named security-operations function remains a Security skill
+    # when the full phrase is available in the source labels.
+    "security operations center": "security",
+    "security operations centre": "security",
+
+    # Collapse the generic Mobile fragment into the existing competency.
+    "mobile": "mobile development",
+    "mobile app development": "mobile development",
+    "mobile application development": "mobile development",
+    "mobile application": "mobile development",
+
+    # Mobile implementation details that are specifically security controls.
+    "https": "security",
+    "ssl": "security",
+    "tls": "security",
+    "certificate handling": "security",
+    "certificate pinning": "security",
+    "secure storage": "security",
+    "secure local storage": "security",
+    "local secure storage": "security",
+    "android keystore": "security",
+    "ios keychain": "security",
+})
