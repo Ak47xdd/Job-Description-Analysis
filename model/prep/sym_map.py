@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v28-mobile-compliance-label-consolidation"
+TAXONOMY_VERSION = "v29-mobile-skill-family-consolidation"
 
 SYNONYM_MAP = {
     # docker 
@@ -2660,4 +2660,80 @@ CANONICAL_LABEL_MAP.update({
     "local secure storage": "security",
     "android keystore": "security",
     "ios keychain": "security",
+})
+
+
+# v29: mobile-development competency consolidation.
+# Map mobile implementation subskills to existing vocabulary parents so a
+# single JD does not emit a fragmented set of narrow labels.
+CANONICAL_LABEL_MAP.update({
+    # Mobile app lifecycle and implementation details.
+    "mobile app": "mobile development",
+    "mobile apps": "mobile development",
+    "mobile application": "mobile development",
+    "mobile applications": "mobile development",
+    "mobile app development": "mobile development",
+    "mobile application development": "mobile development",
+    "cross platform mobile development": "mobile development",
+    "cross-platform mobile development": "mobile development",
+    "offline behaviour": "mobile development",
+    "offline behavior": "mobile development",
+    "offline mode": "mobile development",
+    "offline support": "mobile development",
+    "offline functionality": "mobile development",
+    "poor connectivity handling": "mobile development",
+    "connectivity handling": "mobile development",
+    "mobile state management": "mobile development",
+    "state management": "mobile development",
+    "mobile caching": "mobile development",
+    "caching": "mobile development",
+    "deep linking": "mobile development",
+    "device features": "mobile development",
+    "device capabilities": "mobile development",
+    "push notification": "mobile development",
+    "push notifications": "mobile development",
+    "local notifications": "mobile development",
+    "remote notifications": "mobile development",
+    "firebase cloud messaging": "mobile development",
+
+    # Storage and identity controls are represented by existing security /
+    # data-protection / IAM parent labels, not isolated generic tags.
+    "storage": "data protection",
+    "local storage": "data protection",
+    "secure storage": "security",
+    "secure local storage": "security",
+    "authentication": "identity and access management",
+    "user authentication": "identity and access management",
+    "biometric authentication": "identity and access management",
+    "authorization": "identity and access management",
+    "access control": "identity and access management",
+    "oauth": "identity and access management",
+    "oauth 2.0": "identity and access management",
+
+    # API work and store release activities.
+    "api integration": "apis",
+    "api integrations": "apis",
+    "backend api integration": "apis",
+    "app store submission": "ci/cd",
+    "play store submission": "ci/cd",
+    "google play store submission": "ci/cd",
+    "store submission": "ci/cd",
+    "staged rollout": "ci/cd",
+    "mobile release management": "ci/cd",
+    "mobile ci/cd": "ci/cd",
+
+    # Reliability and resource optimization.
+    "app performance": "performance tuning",
+    "mobile performance": "performance tuning",
+    "battery optimization": "performance tuning",
+    "memory optimization": "performance tuning",
+    "crash monitoring": "observability",
+    "crash reporting": "observability",
+    "crash analytics": "observability",
+    "mobile crash monitoring": "observability",
+
+    # Figma is a design/prototyping tool; consolidate it under the existing
+    # UX competency rather than treating it as a core mobile engineering skill.
+    "figma": "ux design",
+    "figma prototyping": "ux design",
 })
