@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v30-cybersecurity-ot-consolidation"
+TAXONOMY_VERSION = "v31-product-management-consolidation"
 
 SYNONYM_MAP = {
     # docker 
@@ -2910,3 +2910,94 @@ CANONICAL_LABEL_MAP.update({
     "risk reporting": "reporting tools",
     "vulnerability reporting": "reporting tools",
 })
+
+
+// v31: product-management / nutraceutical lifecycle consolidation.
+// Every destination below was checked against model/prep/v2/label_vocab_v2.json.
+// Pool synonymous or tightly related phrases into existing output labels;
+// do not force unrelated language/tool predictions (for example R or Go)
+// into a product-management category.
+CANONICAL_LABEL_MAP.update({
+    # Manufacturing execution belongs to the existing Production Operations
+    # label, rather than a separate "Manufacturing Processes" output.
+    "manufacturing processes": "production operations",
+    "manufacturing process": "production operations",
+    "manufacturing operations": "production operations",
+    "manufacturing execution": "production operations",
+    "commercial scale-up": "production operations",
+    "production scale-up": "production operations",
+    "scale-up": "production operations",
+
+    # Supplier, sourcing, procurement and logistics work is one supply-chain
+    # competency for this role.
+    "supply chain management": "supply chain",
+    "vendor coordination": "supply chain",
+    "vendor management": "supply chain",
+    "supplier management": "supply chain",
+    "supplier coordination": "supply chain",
+    "ingredient sourcing": "supply chain",
+    "raw material sourcing": "supply chain",
+    "contract manufacturer management": "supply chain",
+    "contract manufacturing": "supply chain",
+    "procurement": "supply chain",
+    "logistics": "supply chain",
+    "logistics coordination": "supply chain",
+
+    # Product lifecycle, formulation and NPD phrases share the existing
+    # Product Development output.
+    "new product development": "product development",
+    "npd": "product development",
+    "product lifecycle": "product development",
+    "product life cycle": "product development",
+    "lifecycle management": "product development",
+    "product lifecycle management": "product development",
+    "formulation development": "product development",
+    "product formulation": "product development",
+    "product scale-up": "product development",
+    "stability testing": "product development",
+    "packaging development": "product development",
+
+    # Roadmaps, positioning and go-to-market planning belong to Product
+    # Strategy, which is already a vocabulary label.
+    "product roadmap": "product strategy",
+    "product roadmapping": "product strategy",
+    "product vision": "product strategy",
+    "go-to-market": "product strategy",
+    "go to market": "product strategy",
+    "gtm": "product strategy",
+    "product positioning": "product strategy",
+    "value proposition": "product strategy",
+    "product portfolio strategy": "product strategy",
+
+    # Research variants pool into the existing Market Research label.
+    "research": "market research",
+    "research synthesis": "market research",
+    "qualitative research": "market research",
+    "quantitative research": "market research",
+    "market analysis": "market research",
+    "market trend analysis": "market research",
+
+    # Commercial cost / margin terminology belongs to Cost Optimization.
+    "cogs": "cost optimization",
+    "cost of goods sold": "cost optimization",
+    "margin optimization": "cost optimization",
+    "margin management": "cost optimization",
+    "unit economics": "cost optimization",
+    "cost reduction": "cost optimization",
+
+    # Regulatory and product-quality terms use existing Governance and
+    # Quality Engineering labels rather than creating narrow output tags.
+    "fssai": "governance",
+    "fssai regulations": "governance",
+    "gmp": "governance",
+    "good manufacturing practices": "governance",
+    "iso standards": "governance",
+    "usfda": "governance",
+    "regulatory affairs": "governance",
+    "regulatory requirements": "governance",
+    "regulatory standards": "governance",
+    "quality audits": "quality engineering",
+    "vendor quality audits": "quality engineering",
+    "quality control": "quality engineering",
+    "quality assurance": "quality engineering",
+});
