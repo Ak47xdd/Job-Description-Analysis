@@ -2912,11 +2912,11 @@ CANONICAL_LABEL_MAP.update({
 })
 
 
-// v31: product-management / nutraceutical lifecycle consolidation.
-// Every destination below was checked against model/prep/v2/label_vocab_v2.json.
-// Pool synonymous or tightly related phrases into existing output labels;
-// do not force unrelated language/tool predictions (for example R or Go)
-// into a product-management category.
+# v31: product-management / nutraceutical lifecycle consolidation.
+# Every destination below was checked against model/prep/v2/label_vocab_v2.json.
+# Pool synonymous or tightly related phrases into existing output labels;
+# do not force unrelated language/tool predictions (for example R or Go)
+# into a product-management category.
 CANONICAL_LABEL_MAP.update({
     # Manufacturing execution belongs to the existing Production Operations
     # label, rather than a separate "Manufacturing Processes" output.
