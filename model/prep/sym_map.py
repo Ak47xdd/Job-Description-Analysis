@@ -2951,6 +2951,8 @@ CANONICAL_LABEL_MAP.update({
     "product life cycle": "product development",
     "lifecycle management": "product development",
     "product lifecycle management": "product development",
+    "research and development": "product development",
+    "r&d": "product development",
     "formulation development": "product development",
     "product formulation": "product development",
     "product scale-up": "product development",
@@ -2970,10 +2972,6 @@ CANONICAL_LABEL_MAP.update({
     "product portfolio strategy": "product strategy",
 
     # Research variants pool into the existing Market Research label.
-    "research": "market research",
-    "research synthesis": "market research",
-    "qualitative research": "market research",
-    "quantitative research": "market research",
     "market analysis": "market research",
     "market trend analysis": "market research",
 
