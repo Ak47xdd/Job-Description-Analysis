@@ -16,6 +16,7 @@ from model.prep.embedding_text import (
 import onnxruntime as ort
 from huggingface_hub import hf_hub_download
 from tokenizers import Tokenizer
+from .role_output_policy import apply_uiux_role_output_policy
 from .token_override import (
     apply_token_matching_override,
     detect_exact_keyword_matches,
@@ -734,6 +735,18 @@ def JobAnalyze_v2_SBERT_batch(job_descs, role="", job_type="", top_k=50):
                         output = [item for item in output if item[0].lower() != "nlp"][: top_k - 1] + [
                             item for item in output if item[0].lower() == "nlp"
                         ]
+
+            # Apply role-aware cleanup only for UI/UX Designer predictions.
+            # This consolidates broad Research/AI labels into existing design
+            # competencies and removes unrelated technical false positives
+            # unless the JD explicitly names them.
+            output = apply_uiux_role_output_policy(
+                output,
+                role=role,
+                job_desc=raw_text,
+                label_vocab=label_vocab,
+                thresholds=thresholds,
+            )
 
             # FastAPI and Pydantic are canonicalized into their parent skill
             # buckets during data preparation and input normalization
