@@ -2,7 +2,7 @@
 sym_map.py - All synonyms for the TF-IDF Vectorizer
 """
 
-TAXONOMY_VERSION = "v31-product-management-consolidation"
+TAXONOMY_VERSION = "v32-uiux-parent-consolidation"
 
 SYNONYM_MAP = {
     # docker 
@@ -2998,4 +2998,33 @@ CANONICAL_LABEL_MAP.update({
     "vendor quality audits": "quality engineering",
     "quality control": "quality engineering",
     "quality assurance": "quality engineering",
+
+    # UI/UX parent bucket: fold UX process stages and artifacts into the
+    # existing UI/UX label. Accessibility remains a distinct competency.
+    "ux": "ui/ux",
+    "ux design": "ui/ux",
+    "user experience": "ui/ux",
+    "user experience design": "ui/ux",
+    "ux research": "ui/ux",
+    "user research": "ui/ux",
+    "user experience research": "ui/ux",
+    "research": "ui/ux",
+    "research synthesis": "ui/ux",
+    "wireframes": "ui/ux",
+    "wireframe": "ui/ux",
+    "wireframing": "ui/ux",
+    "low-fidelity wireframes": "ui/ux",
+    "high-fidelity wireframes": "ui/ux",
+    "prototyping": "ui/ux",
+    "interactive prototyping": "ui/ux",
+    "design system": "ui/ux",
+    "design systems": "ui/ux",
+    "design reviews": "ui/ux",
+    "wcag": "accessibility",
+    "web content accessibility guidelines": "accessibility",
+
+    # Named AI assistants/providers are tool usage, not separate design skills.
+    "chatgpt": "ai tooling",
+    "openai": "ai tooling",
+
 });
