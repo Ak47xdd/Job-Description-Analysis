@@ -3008,7 +3008,6 @@ CANONICAL_LABEL_MAP.update({
     "ux research": "ui/ux",
     "user research": "ui/ux",
     "user experience research": "ui/ux",
-    "research": "ui/ux",
     "research synthesis": "ui/ux",
     "wireframes": "ui/ux",
     "wireframe": "ui/ux",
