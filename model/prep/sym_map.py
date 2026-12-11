@@ -3027,3 +3027,60 @@ CANONICAL_LABEL_MAP.update({
     "openai": "ai tooling",
 
 });
+
+# Senior UI/UX design competency consolidation.
+# These are design disciplines, artifacts, methods and tools that should
+# contribute to the existing UI/UX output instead of separate classifier tags.
+# Keep cross-functional collaboration, documentation, copywriting and
+# accessibility as distinct labels: they are independent competencies and
+# are explicitly required by many non-design roles as well.
+CANONICAL_LABEL_MAP.update({
+    "typography": "ui/ux",
+    "color theory": "ui/ux",
+    "visual design": "ui/ux",
+    "visual hierarchy": "ui/ux",
+    "graphic design": "ui/ux",
+    "layout design": "ui/ux",
+    "design thinking": "ui/ux",
+    "journey maps": "ui/ux",
+    "journey mapping": "ui/ux",
+    "persona creation": "ui/ux",
+    "personas": "ui/ux",
+    "user interviews": "ui/ux",
+    "contextual inquiries": "ui/ux",
+    "usability testing": "ui/ux",
+    "ux audits": "ui/ux",
+    "responsive design": "ui/ux",
+    "prototype development": "ui/ux",
+    "rapid prototyping": "ui/ux",
+    "figma": "ui/ux",
+    "figma ai": "ui/ux",
+    "auto layout": "ui/ux",
+    "design tokens": "ui/ux",
+    "component architecture": "ui/ux",
+    "micro-interactions": "ui/ux",
+    "information architecture": "ui/ux",
+    "task flows": "ui/ux",
+    "user flows": "ui/ux",
+    "interaction design": "ui/ux",
+    "visual interface design": "ui/ux",
+    "high-fidelity interfaces": "ui/ux",
+    "high fidelity interfaces": "ui/ux",
+    "wireframes": "ui/ux",
+    "wireframe": "ui/ux",
+    "wireframing": "ui/ux",
+    "interactive prototyping": "ui/ux",
+    "design system": "ui/ux",
+    "design systems": "ui/ux",
+    "design reviews": "ui/ux",
+    "ux": "ui/ux",
+    "ux design": "ui/ux",
+    "user experience": "ui/ux",
+    "user experience design": "ui/ux",
+    "ux research": "ui/ux",
+    "user research": "ui/ux",
+    "user experience research": "ui/ux",
+    "research synthesis": "ui/ux",
+})
+
+TAXONOMY_VERSION = "v33-uiux-visual-design-consolidation"
