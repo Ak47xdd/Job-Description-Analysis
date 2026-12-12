@@ -3292,4 +3292,21 @@ CANONICAL_LABEL_MAP.update({
     "campaign content": "digital marketing",
 })
 
-TAXONOMY_VERSION = "v36-content-writer-parent-consolidation"
+# v37: Service Desk / IT support label consolidation.
+# Destinations were verified against model/prep/v2/label_vocab_v2.json.
+# Merge operating-system and support-channel wording into existing parent labels.
+CANONICAL_LABEL_MAP.update({
+    "windows": "operating systems",
+    "microsoft windows": "operating systems",
+    "windows os": "operating systems",
+    "windows 10": "operating systems",
+    "windows 11": "operating systems",
+    "windows 10/11": "operating systems",
+    "operating system": "operating systems",
+    "chat": "communication",
+    "live chat": "communication",
+    "chat support": "communication",
+    "instant messaging": "communication",
+})
+
+TAXONOMY_VERSION = "v37-service-desk-parent-consolidation"
