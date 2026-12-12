@@ -101,3 +101,71 @@ def apply_uiux_role_output_policy(
         ],
         key=lambda item: -item[1],
     )
+
+
+_SERVICE_DESK_ROLE_RE = re.compile(
+    r"\\b(?:service[ -]?desk|help[ -]?desk|it support|desktop support)\\b",
+    re.IGNORECASE,
+)
+_SQL_EVIDENCE = re.compile(
+    r"\\b(?:sql|mysql|postgres(?:ql)?|sqlite|sql server|mssql|nosql)\\b",
+    re.IGNORECASE,
+)
+_WINDOWS_EVIDENCE = re.compile(
+    r"\\b(?:windows(?:\\s+(?:10|11))?|microsoft windows|windows os|operating systems?)\\b",
+    re.IGNORECASE,
+)
+_CHAT_EVIDENCE = re.compile(
+    r"\\b(?:chat|live chat|chat support|instant messaging)\\b",
+    re.IGNORECASE,
+)
+
+
+def apply_service_desk_role_output_policy(
+    output: list[tuple[str, float]],
+    *,
+    role: str,
+    job_desc: str,
+    label_vocab: list[str],
+    thresholds,
+) -> list[tuple[str, float]]:
+    """Consolidate Service Desk predictions without changing shared labels.
+
+    Windows variants roll into the existing Operating Systems label and chat
+    channels roll into Communication, but only when the JD contains evidence.
+    SQL is removed unless the JD explicitly names a SQL technology.
+    """
+    if not _SERVICE_DESK_ROLE_RE.search(str(role or "")):
+        return output
+
+    text = str(job_desc or "")
+    scores = {str(label).casefold(): float(score) for label, score in output}
+    display_names = {str(label).casefold(): str(label) for label in label_vocab}
+    label_indices = {str(label).casefold(): index for index, label in enumerate(label_vocab)}
+
+    def consolidate(source: str, target: str, evidence: re.Pattern) -> None:
+        source_key = source.casefold()
+        target_key = target.casefold()
+        if source_key not in scores or not evidence.search(text):
+            return
+        target_index = label_indices.get(target_key)
+        if target_index is None:
+            return
+        target_threshold = float(thresholds[target_index])
+        if target_threshold > 1.0:
+            return
+        evidence_score = min(1.0, target_threshold + 0.01)
+        scores[target_key] = max(scores.get(target_key, 0.0), evidence_score)
+        scores.pop(source_key, None)
+
+    consolidate("Windows", "Operating Systems", _WINDOWS_EVIDENCE)
+    consolidate("Chat", "Communication", _CHAT_EVIDENCE)
+
+    # Suppress unrelated SQL noise only when no SQL-family term is present.
+    if "sql" in scores and not _SQL_EVIDENCE.search(text):
+        scores.pop("sql", None)
+
+    return sorted(
+        [(display_names.get(label, label), score) for label, score in scores.items()],
+        key=lambda item: -item[1],
+    )
