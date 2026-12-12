@@ -104,19 +104,19 @@ def apply_uiux_role_output_policy(
 
 
 _SERVICE_DESK_ROLE_RE = re.compile(
-    r"\\b(?:service[ -]?desk|help[ -]?desk|it support|desktop support)\\b",
+    r"\b(?:service[ -]?desk|help[ -]?desk|it support|desktop support)\b",
     re.IGNORECASE,
 )
 _SQL_EVIDENCE = re.compile(
-    r"\\b(?:sql|mysql|postgres(?:ql)?|sqlite|sql server|mssql|nosql)\\b",
+    r"\b(?:sql|mysql|postgres(?:ql)?|sqlite|sql server|mssql|nosql)\b",
     re.IGNORECASE,
 )
 _WINDOWS_EVIDENCE = re.compile(
-    r"\\b(?:windows(?:\\s+(?:10|11))?|microsoft windows|windows os|operating systems?)\\b",
+    r"\b(?:windows(?:\s+(?:10|11))?|microsoft windows|windows os|operating systems?)\b",
     re.IGNORECASE,
 )
 _CHAT_EVIDENCE = re.compile(
-    r"\\b(?:chat|live chat|chat support|instant messaging)\\b",
+    r"\b(?:chat|live chat|chat support|instant messaging)\b",
     re.IGNORECASE,
 )
 
