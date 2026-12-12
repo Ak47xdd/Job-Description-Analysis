@@ -3217,4 +3217,79 @@ CANONICAL_LABEL_MAP.update({
     "answer engine optimisation": "aeo",
 })
 
-TAXONOMY_VERSION = "v35-digital-marketing-parent-consolidation"
+
+# v36: content-writer role taxonomy consolidation.
+# Every destination below was checked against the current v2 label vocabulary.
+# Pool writing/editing variants, CMS platform aliases, and on-page SEO
+# components into existing parent labels before support counting.
+CANONICAL_LABEL_MAP.update({
+    # Writing, editing and proofreading are one core content-writing family.
+    "writing": "content writing",
+    "content writer": "content writing",
+    "content writers": "content writing",
+    "academic writing": "content writing",
+    "academic content": "content writing",
+    "educational content": "content writing",
+    "web content": "content writing",
+    "web copy": "content writing",
+    "website copy": "content writing",
+    "copywriting": "content writing",
+    "copywriter": "content writing",
+    "article writing": "content writing",
+    "blog writing": "content writing",
+    "scriptwriting": "content writing",
+    "script writing": "content writing",
+    "video scripts": "content writing",
+    "e-learning content": "content writing",
+    "learning content": "content writing",
+    "study guides": "content writing",
+    "editing": "content writing",
+    "proofreading": "content writing",
+    "content creation": "content writing",
+    "content development": "content writing",
+    "content production": "content writing",
+    "content strategy": "content writing",
+    "content optimization": "content writing",
+    "content localisation": "content writing",
+    "content localization": "content writing",
+    "translation": "content writing",
+    "localization": "content writing",
+    "localisation": "content writing",
+
+    # CMS names and generic CMS wording use the existing CMS parent label.
+    "cms": "content management systems",
+    "content management system": "content management systems",
+    "content management sys": "content management systems",
+    "wordpress": "content management systems",
+    "lms": "content management systems",
+    "learning management system": "content management systems",
+    "learning management systems": "content management systems",
+    "lms management": "content management systems",
+
+    # On-page SEO elements and keyword discovery are one SEO competency.
+    "keyword research": "seo",
+    "keyword optimization": "seo",
+    "meta descriptions": "seo",
+    "meta description": "seo",
+    "meta tags": "seo",
+    "headings": "seo",
+    "heading structure": "seo",
+    "on-page optimization": "seo",
+    "on page optimization": "seo",
+    "search engine optimization": "seo",
+    "seo content": "seo",
+    "seo writing": "seo",
+    "seo copywriting": "seo",
+    "seo-friendly content": "seo",
+    "seo friendly content": "seo",
+
+    # Outreach copy/campaign activity is grouped with the existing broad
+    # Digital Marketing label rather than emitted as a separate skill.
+    "outreach": "digital marketing",
+    "student outreach": "digital marketing",
+    "outreach campaigns": "digital marketing",
+    "campaign copy": "digital marketing",
+    "campaign content": "digital marketing",
+})
+
+TAXONOMY_VERSION = "v36-content-writer-parent-consolidation"
