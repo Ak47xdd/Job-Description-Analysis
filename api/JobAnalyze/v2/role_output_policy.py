@@ -135,7 +135,7 @@ def apply_service_desk_role_output_policy(
     channels roll into Communication, but only when the JD contains evidence.
     SQL is removed unless the JD explicitly names a SQL technology.
     """
-    if not _SERVICE_DESK_ROLE_RE.search(str(role or "")):
+    if not _SERVICE_DESK_ROLE_RE.search(f"{role or ''} {job_desc or ''}"):
         return output
 
     text = str(job_desc or "")
