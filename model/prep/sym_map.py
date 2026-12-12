@@ -3166,4 +3166,55 @@ CANONICAL_LABEL_MAP.update({
     "analytical and numerical skills": "analytical skills",
 })
 
-TAXONOMY_VERSION = "v34-accounting-parent-consolidation"
+# v35: digital-marketing parent-label consolidation.
+# Destinations were verified against model/prep/v2/label_vocab_v2.json.
+# Platform names and generic channel terms pool into existing competency labels.
+CANONICAL_LABEL_MAP.update({
+    # Social networks/platforms are channels, not separate marketing skills.
+    "x": "social media marketing",
+    "twitter": "social media marketing",
+    "social media": "social media marketing",
+    "social media platforms": "social media marketing",
+    "facebook": "social media marketing",
+    "instagram": "social media marketing",
+    "linkedin": "social media marketing",
+    "tiktok": "social media marketing",
+    "youtube": "social media marketing",
+    "social networking": "social media marketing",
+    "social media management": "social media marketing",
+    "social media campaigns": "social media marketing",
+    "social media strategy": "social media marketing",
+
+    # Paid Meta properties consolidate under the existing Meta Ads label.
+    "meta": "meta ads",
+    "facebook ads": "meta ads",
+    "instagram ads": "meta ads",
+
+    # Generic email/channel wording is not a separate skill from email marketing.
+    "email": "email marketing",
+    "email campaigns": "email marketing",
+    "email campaign management": "email marketing",
+    "email strategy": "email marketing",
+    "email communications": "email marketing",
+    "email marketing campaigns": "email marketing",
+
+    # Bare research is too broad for a standalone prediction in this role;
+    # use the existing Market Research label already in the vocabulary.
+    "research": "market research",
+    "market analysis": "market research",
+    "market trend analysis": "market research",
+    "industry research": "market research",
+    "industry analysis": "market research",
+    "audience research": "market research",
+    "customer research": "market research",
+
+    # GEO is the acronym for Generative Engine Optimization. AEO remains
+    # distinct because the existing vocabulary has an Aeo label but no
+    # separate expanded AEO parent label.
+    "geo": "generative engine optimization",
+    "generative engine optimisation": "generative engine optimization",
+    "answer engine optimization": "aeo",
+    "answer engine optimisation": "aeo",
+})
+
+TAXONOMY_VERSION = "v35-digital-marketing-parent-consolidation"
