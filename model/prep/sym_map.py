@@ -3083,4 +3083,87 @@ CANONICAL_LABEL_MAP.update({
     "research synthesis": "ui/ux",
 })
 
-TAXONOMY_VERSION = "v33-uiux-visual-design-consolidation"
+
+
+# v34: accounting / bookkeeping parent-label consolidation.
+# Destinations were checked against model/prep/v2/label_vocab_v2.json.
+# Keep distinct accounting tools and outputs (Tally, GST, Invoicing,
+# Financial Reporting, Office Productivity) as existing labels; pool only
+# synonymous accounting concepts and close wording variants.
+CANONICAL_LABEL_MAP.update({
+    # Accounting concepts and bookkeeping variants use the existing
+    # Accounting parent label instead of fragmented sub-labels.
+    "accounting principles": "accounting",
+    "accounting fundamentals": "accounting",
+    "accounting basics": "accounting",
+    "basic accounting": "accounting",
+    "financial accounting": "accounting",
+    "general accounting": "accounting",
+    "bookkeeping": "accounting",
+    "book keeping": "accounting",
+    "bookkeeping principles": "accounting",
+    "double-entry bookkeeping": "accounting",
+    "double entry bookkeeping": "accounting",
+    "accounting procedures": "accounting",
+    "accounting practices": "accounting",
+    "accounting standards": "accounting",
+    "accounting transactions": "accounting",
+    "journal entries": "accounting",
+    "general ledger": "accounting",
+    "general ledgers": "accounting",
+    "ledger maintenance": "accounting",
+    "ledger management": "accounting",
+    "accounts payable": "accounting",
+    "accounts receivable": "accounting",
+    "payables": "accounting",
+    "receivables": "accounting",
+    "bank reconciliation": "accounting",
+    "bank reconciliations": "accounting",
+    "reconciliation": "accounting",
+    "financial data entry": "accounting",
+    "accounting data entry": "accounting",
+
+    # Tax and statutory filing terminology rolls into the existing GST label.
+    "goods and services tax": "gst",
+    "gst compliance": "gst",
+    "gst filing": "gst",
+    "gst returns": "gst",
+    "gst documentation": "gst",
+    "indirect taxation": "gst",
+    "tax documentation": "gst",
+    "tax compliance": "gst",
+    "tds": "gst",
+    "tax deducted at source": "gst",
+    "tax deduction at source": "gst",
+    "withholding tax": "gst",
+
+    # Accounting report variants use the existing Financial Reporting label.
+    "financial statements": "financial reporting",
+    "financial statement preparation": "financial reporting",
+    "financial reporting": "financial reporting",
+    "management reports": "financial reporting",
+    "accounting reports": "financial reporting",
+
+    # Invoice and voucher preparation use the existing Invoicing label.
+    "invoice preparation": "invoicing",
+    "invoice processing": "invoicing",
+    "billing and invoicing": "invoicing",
+    "bills and invoices": "invoicing",
+    "payment vouchers": "invoicing",
+    "voucher preparation": "invoicing",
+
+    # Office spreadsheet-suite wording maps to the existing Office Productivity
+    # label; do not create separate Excel/Word/Sheets output classes.
+    "microsoft excel": "office productivity",
+    "ms excel": "office productivity",
+    "excel": "office productivity",
+    "spreadsheets": "office productivity",
+    "spreadsheet": "office productivity",
+    "google sheets": "office productivity",
+    "numerical skills": "analytical skills",
+    "numerical ability": "analytical skills",
+    "analytical ability": "analytical skills",
+    "analytical and numerical skills": "analytical skills",
+})
+
+TAXONOMY_VERSION = "v34-accounting-parent-consolidation"
