@@ -3410,3 +3410,69 @@ CANONICAL_LABEL_MAP.update({
 # text, so they require context-aware inference filtering rather than aliases.
 
 TAXONOMY_VERSION = "v38-supply-chain-analytics-consolidation"
+
+# v39: IT project-delivery competency consolidation.
+# All destinations below were verified against model/prep/v2/label_vocab_v2.json.
+# Project management is a delivery/planning competency, not a synonym for Agile.
+_IT_PROJECT_DELIVERY_ALIASES = {
+    # Project lifecycle and delivery language -> existing Project Planning label.
+    "project management": "project planning",
+    "project manager": "project planning",
+    "project managers": "project planning",
+    "program management": "project planning",
+    "programme management": "project planning",
+    "project/program management": "project planning",
+    "project charter": "project planning",
+    "project charters": "project planning",
+    "project initiation": "project planning",
+    "project initiation meeting": "project planning",
+    "project initiation meetings": "project planning",
+    "project lifecycle": "project planning",
+    "project life cycle": "project planning",
+    "end-to-end project lifecycle": "project planning",
+    "project execution": "project planning",
+    "project implementation": "project planning",
+    "project delivery": "project planning",
+    "project delivery management": "project planning",
+    "project plans": "project planning",
+    "project planning": "project planning",
+    "project management tools": "project planning",
+    "project closure": "project planning",
+    "project closeout": "project planning",
+    "post-implementation review": "project planning",
+    "post implementation review": "project planning",
+    "project portfolio management": "project planning",
+    "portfolio project management": "project planning",
+
+    # PMO, standards and formal project controls -> existing Governance label.
+    "pmo": "governance",
+    "project management office": "governance",
+    "project governance": "governance",
+    "project governance processes": "governance",
+    "pmi": "governance",
+    "pmi standards": "governance",
+    "project steering committee": "governance",
+    "steering committee": "governance",
+    "project control processes": "governance",
+
+    # Stakeholder coordination -> existing Cross-Functional Collaboration label.
+    "stakeholder management": "cross-functional collaboration",
+    "stakeholder engagement": "cross-functional collaboration",
+    "stakeholder coordination": "cross-functional collaboration",
+    "stakeholder communications": "cross-functional collaboration",
+    "stakeholder communication": "cross-functional collaboration",
+    "stakeholder alignment": "cross-functional collaboration",
+    "cross-functional stakeholder management": "cross-functional collaboration",
+
+    # Team leadership and people-management wording -> existing Leadership label.
+    "team management": "leadership",
+    "people management": "leadership",
+    "team leadership": "leadership",
+    "team motivation": "leadership",
+    "conflict resolution": "leadership",
+    "team conflict resolution": "leadership",
+}
+SYNONYM_MAP.update(_IT_PROJECT_DELIVERY_ALIASES)
+CANONICAL_LABEL_MAP.update(_IT_PROJECT_DELIVERY_ALIASES)
+
+TAXONOMY_VERSION = "v39-it-project-delivery-consolidation"
