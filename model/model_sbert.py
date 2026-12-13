@@ -25,6 +25,7 @@ import json
 import subprocess
 import sys
 import traceback
+import time
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 
@@ -48,6 +49,7 @@ EMBED_DIR = PREP_DIR / "v2_sentence_transformer"
 LABEL_FILE = PREP_DIR / "v2" / "label_vocab_v2.json"
 SPLIT_FILE = PREP_DIR / "v2" / "prepared_data_v2.npz"
 OUT_DIR = ROOT / "model_out" / "v2_sentence_transformer"
+CHECKPOINT_POINTER = OUT_DIR / "active_checkpoint.json"
 DATA_FILE = ROOT / "data" / "clean" / "v2" / "cleaned_job_descriptions_v2.csv"
 DATA_MANIFEST = PREP_DIR / "v2" / "data_manifest.json"
 EMBED_METADATA = EMBED_DIR / "metadata.json"
@@ -296,10 +298,11 @@ def main() -> None:
         SkillDataset(X_test, y_test), batch_size=BATCH_SIZE, shuffle=False
     )
 
-    # Never allow a stale checkpoint to survive into a new training run.
-    best_checkpoint = OUT_DIR / "skill_classifier_sbert_v2.pt"
-    if best_checkpoint.exists():
-        best_checkpoint.unlink()
+    # Never overwrite a checkpoint in place: Windows may reject writes when
+    # another process has the old file memory-mapped (WinError 1224).
+    # Each run gets a unique file; consumers resolve it through active_checkpoint.json.
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    best_checkpoint = OUT_DIR / f"skill_classifier_sbert_v2_{time.time_ns()}.pt"
 
     model = SBERTSkillClassifier(X_train.shape[1], len(vocab))
 
@@ -356,8 +359,7 @@ def main() -> None:
 
         if test_loss < best_test_loss:
             best_test_loss = test_loss
-            OUT_DIR.mkdir(parents=True, exist_ok=True)
-            torch.save(model.state_dict(), OUT_DIR / "skill_classifier_sbert_v2.pt")
+            torch.save(model.state_dict(), best_checkpoint)
 
         if epoch == 1 or epoch % 10 == 0:
             print(
@@ -367,9 +369,11 @@ def main() -> None:
 
     # Restore the best checkpoint before exporting lightweight inference
     # weights. This keeps the .pt, .npz, config, and vocabulary synchronized.
-    best_checkpoint = OUT_DIR / "skill_classifier_sbert_v2.pt"
     if not best_checkpoint.exists():
         raise RuntimeError("Training produced no checkpoint; refusing to export stale artifacts.")
+    pointer_tmp = CHECKPOINT_POINTER.with_suffix(".json.tmp")
+    pointer_tmp.write_text(json.dumps({"checkpoint": best_checkpoint.name}, indent=2) + "\\n", encoding="utf-8")
+    pointer_tmp.replace(CHECKPOINT_POINTER)
     best_state = torch.load(best_checkpoint, map_location="cpu", weights_only=True)
     model.load_state_dict(best_state)
     model.eval()
@@ -438,7 +442,7 @@ def main() -> None:
 
     manifest = {
         "format": 1,
-        "classifier_pt_sha256": _sha256_file(OUT_DIR / "skill_classifier_sbert_v2.pt"),
+        "classifier_pt_sha256": _sha256_file(best_checkpoint),
         "classifier_npz_sha256": _sha256_file(OUT_DIR / "skill_classifier_sbert_v2.npz"),
         "thresholds_sha256": _sha256_json_file(OUT_DIR / "per_skill_thresholds.json"),
         "label_vocab_sha256": _sha256_json_file(LABEL_FILE),
