@@ -3409,7 +3409,56 @@ CANONICAL_LABEL_MAP.update({
 # in the supplied JD they occur in portfolio, benefits, or career-progression
 # text, so they require context-aware inference filtering rather than aliases.
 
-TAXONOMY_VERSION = "v38-supply-chain-analytics-consolidation"
+
+# v39: IT project-management parent-label correction.
+# The existing vocabulary has Project Planning but no Project Management label.
+# Keep Agile separate: project delivery is not synonymous with Agile methodology.
+CANONICAL_LABEL_MAP.update({
+    # Project lifecycle and delivery language -> existing Project Planning label.
+    "project management": "project planning",
+    "project manager": "project planning",
+    "project managers": "project planning",
+    "project delivery": "project planning",
+    "project delivery planning": "project planning",
+    "delivery planning": "project planning",
+    "project initiation": "project planning",
+    "project initiation meetings": "project planning",
+    "project charter": "project planning",
+    "project charters": "project planning",
+    "project lifecycle": "project planning",
+    "project life cycle": "project planning",
+    "project execution": "project planning",
+    "project implementation": "project planning",
+    "project plan": "project planning",
+    "project plans": "project planning",
+    "project scheduling": "project planning",
+    "work package planning": "project planning",
+    "work packages": "project planning",
+    "effort estimation": "project planning",
+    "project estimation": "project planning",
+    "technical estimation": "project planning",
+    "delivery estimates": "project planning",
+    "delivery management": "project planning",
+    "end-to-end project lifecycle": "project planning",
+    "end to end project lifecycle": "project planning",
+
+    # Project controls retain their own existing competencies.
+    "project risk management": "risk management",
+    "project risk assessment": "risk management",
+    "project issue management": "risk management",
+    "issue tracking": "risk management",
+    "issue mitigation": "risk management",
+    "change control": "change management",
+    "change control process": "change management",
+    "change control processes": "change management",
+    "project change management": "change management",
+    "project governance": "governance",
+    "project status reporting": "reporting tools",
+    "project progress reporting": "reporting tools",
+    "project documentation": "documentation",
+})
+
+TAXONOMY_VERSION = "v39-it-project-management-parent-consolidation"
 
 # v39: IT project-delivery competency consolidation.
 # All destinations below were verified against model/prep/v2/label_vocab_v2.json.
