@@ -13,7 +13,25 @@ import numpy as np
 import torch
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = ROOT / "model_out" / "v2_sentence_transformer" / "skill_classifier_sbert_v2.pt"
+OUT_DIR = ROOT / "model_out" / "v2_sentence_transformer"
+CHECKPOINT_POINTER = OUT_DIR / "active_checkpoint.json"
+LEGACY_SRC = OUT_DIR / "skill_classifier_sbert_v2.pt"
+
+
+def resolve_checkpoint() -> Path:
+    if CHECKPOINT_POINTER.exists():
+        pointer = json.loads(CHECKPOINT_POINTER.read_text(encoding="utf-8"))
+        name = pointer.get("checkpoint")
+        if not isinstance(name, str) or Path(name).name != name:
+            raise ValueError(f"Invalid checkpoint pointer: {CHECKPOINT_POINTER}")
+        path = OUT_DIR / name
+        if not path.is_file():
+            raise FileNotFoundError(f"Active SBERT checkpoint is missing: {path}")
+        return path
+    return LEGACY_SRC
+
+
+SRC = resolve_checkpoint()
 DST = ROOT / "model_out" / "v2_sentence_transformer" / "skill_classifier_sbert_v2.npz"
 LABEL_FILE = ROOT / "model" / "prep" / "v2" / "label_vocab_v2.json"
 CONFIG_FILE = ROOT / "model_out" / "v2_sentence_transformer" / "model_config.json"
