@@ -372,7 +372,7 @@ def main() -> None:
     if not best_checkpoint.exists():
         raise RuntimeError("Training produced no checkpoint; refusing to export stale artifacts.")
     pointer_tmp = CHECKPOINT_POINTER.with_suffix(".json.tmp")
-    pointer_tmp.write_text(json.dumps({"checkpoint": best_checkpoint.name}, indent=2) + "\\n", encoding="utf-8")
+    pointer_tmp.write_text(json.dumps({"checkpoint": best_checkpoint.name}, indent=2) + "\n", encoding="utf-8")
     pointer_tmp.replace(CHECKPOINT_POINTER)
     best_state = torch.load(best_checkpoint, map_location="cpu", weights_only=True)
     model.load_state_dict(best_state)
