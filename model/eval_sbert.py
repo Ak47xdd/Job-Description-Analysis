@@ -26,7 +26,22 @@ PREP_DIR = ROOT / "model" / "prep"
 EMBED_DIR = PREP_DIR / "v2_sentence_transformer"
 SPLIT_FILE = PREP_DIR / "v2" / "prepared_data_v2.npz"
 LABEL_FILE = PREP_DIR / "v2" / "label_vocab_v2.json"
-MODEL_FILE = ROOT / "model_out" / "v2_sentence_transformer" / "skill_classifier_sbert_v2.pt"
+OUT_DIR = ROOT / "model_out" / "v2_sentence_transformer"
+CHECKPOINT_POINTER = OUT_DIR / "active_checkpoint.json"
+LEGACY_MODEL_FILE = OUT_DIR / "skill_classifier_sbert_v2.pt"
+
+
+def resolve_model_file() -> Path:
+    if CHECKPOINT_POINTER.exists():
+        pointer = json.loads(CHECKPOINT_POINTER.read_text(encoding="utf-8"))
+        name = pointer.get("checkpoint")
+        if not isinstance(name, str) or Path(name).name != name:
+            raise ValueError(f"Invalid checkpoint pointer: {CHECKPOINT_POINTER}")
+        path = OUT_DIR / name
+        if not path.is_file():
+            raise FileNotFoundError(f"Active SBERT checkpoint is missing: {path}")
+        return path
+    return LEGACY_MODEL_FILE
 THRESHOLD_FILE = ROOT / "model_out" / "v2_sentence_transformer" / "per_skill_thresholds.json"
 
 # Safety constraints against low-confidence/noisy skill guesses.
@@ -88,7 +103,7 @@ def main():
         vocab = json.load(f)
 
     model = SBERTSkillClassifier(X_test.shape[1], len(vocab))
-    model.load_state_dict(torch.load(MODEL_FILE, map_location="cpu"))
+    model.load_state_dict(torch.load(resolve_model_file(), map_location="cpu", weights_only=True))
     model.eval()
 
     with torch.no_grad():
