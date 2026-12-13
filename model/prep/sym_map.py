@@ -3460,7 +3460,7 @@ CANONICAL_LABEL_MAP.update({
 
 TAXONOMY_VERSION = "v39-it-project-management-parent-consolidation"
 
-# v39: IT project-delivery competency consolidation.
+# v40: extend IT project-delivery competency consolidation.
 # All destinations below were verified against model/prep/v2/label_vocab_v2.json.
 # Project management is a delivery/planning competency, not a synonym for Agile.
 _IT_PROJECT_DELIVERY_ALIASES = {
@@ -3524,4 +3524,4 @@ _IT_PROJECT_DELIVERY_ALIASES = {
 SYNONYM_MAP.update(_IT_PROJECT_DELIVERY_ALIASES)
 CANONICAL_LABEL_MAP.update(_IT_PROJECT_DELIVERY_ALIASES)
 
-TAXONOMY_VERSION = "v39-it-project-delivery-consolidation"
+TAXONOMY_VERSION = "v40-it-project-delivery-consolidation"
