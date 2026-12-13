@@ -3309,4 +3309,104 @@ CANONICAL_LABEL_MAP.update({
     "instant messaging": "communication",
 })
 
-TAXONOMY_VERSION = "v37-service-desk-parent-consolidation"
+
+# v38: supply-chain analytics parent-label consolidation.
+# All destinations below exist in model/prep/v2/label_vocab_v2.json.
+# Preserve distinct core competencies (ERP, forecasting, inventory,
+# visualization) while pooling their wording variants into those labels.
+CANONICAL_LABEL_MAP.update({
+    # ERP vendors/modules are examples of ERP data sources, not separate
+    # output classes for a general supply-chain analytics role.
+    "sap": "erp",
+    "sap mm": "erp",
+    "sap s/4hana": "erp",
+    "sap s4hana": "erp",
+    "sap erp": "erp",
+    "oracle erp": "erp",
+    "oracle fusion erp": "erp",
+    "erp data": "erp",
+    "enterprise resource planning": "erp",
+    "enterprise resource planning systems": "erp",
+    "erp systems": "erp",
+
+    # Demand planning and forecast terminology pool into the existing
+    # Forecasting label.
+    "demand forecasting": "forecasting",
+    "demand planning": "forecasting",
+    "demand prediction": "forecasting",
+    "forecasting models": "forecasting",
+    "forecast inputs": "forecasting",
+    "forecast analysis": "forecasting",
+    "sales forecasting": "forecasting",
+    "inventory forecasting": "forecasting",
+
+    # Inventory measures and stock-control terminology use the existing
+    # Inventory Management label.
+    "inventory analytics": "inventory management",
+    "inventory analysis": "inventory management",
+    "inventory control": "inventory management",
+    "inventory planning": "inventory management",
+    "inventory optimization": "inventory management",
+    "inventory optimisation": "inventory management",
+    "inventory turns": "inventory management",
+    "inventory turnover": "inventory management",
+    "stock management": "inventory management",
+    "stock control": "inventory management",
+    "stock-outs": "inventory management",
+    "stockouts": "inventory management",
+    "stock out": "inventory management",
+    "stock-outs analysis": "inventory management",
+    "ageing analysis": "inventory management",
+    "aging analysis": "inventory management",
+    "fill rate": "inventory management",
+    "service level": "inventory management",
+
+    # Logistics, freight, transportation and vendor metrics are supply-chain
+    # activities; pool them into the existing Supply Chain label.
+    "supply chain analytics": "supply chain",
+    "supply chain analysis": "supply chain",
+    "supply chain operations": "supply chain",
+    "supply chain planning": "supply chain",
+    "logistics analytics": "supply chain",
+    "logistics analysis": "supply chain",
+    "logistics management": "supply chain",
+    "logistics kpis": "supply chain",
+    "logistics performance": "supply chain",
+    "logistics cost": "supply chain",
+    "freight": "supply chain",
+    "freight management": "supply chain",
+    "transportation management": "supply chain",
+    "transit time analysis": "supply chain",
+    "vendor performance": "supply chain",
+    "supplier performance": "supply chain",
+    "vendor performance analysis": "supply chain",
+    "supplier performance analysis": "supply chain",
+    "procurement analytics": "supply chain",
+    "warehouse operations": "supply chain",
+    "warehouse management": "supply chain",
+
+    # Excel/spreadsheet variants map to the already-existing broad
+    # Office Productivity label (Power BI remains its own product label).
+    "advanced microsoft excel": "office productivity",
+    "excel spreadsheets": "office productivity",
+    "spreadsheet analysis": "office productivity",
+    "spreadsheet modelling": "office productivity",
+    "spreadsheet modeling": "office productivity",
+    "excel reporting": "office productivity",
+    "excel dashboards": "office productivity",
+
+    # Cost-analysis wording is pooled into the existing Cost Optimization
+    # parent label rather than creating a fragmented cost-analysis class.
+    "cost analysis": "cost optimization",
+    "cost analytics": "cost optimization",
+    "cost-saving analysis": "cost optimization",
+    "cost savings analysis": "cost optimization",
+    "cost reduction analysis": "cost optimization",
+    "logistics cost analysis": "cost optimization",
+})
+
+# Do not remap GitHub, Onboarding, AI/ML, or Networking into unrelated skills:
+# in the supplied JD they occur in portfolio, benefits, or career-progression
+# text, so they require context-aware inference filtering rather than aliases.
+
+TAXONOMY_VERSION = "v38-supply-chain-analytics-consolidation"
