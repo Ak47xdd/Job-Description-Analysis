@@ -15,6 +15,6 @@
   "positive_class_weighting": "sqrt((negative_count + 1) / (positive_count + 1))",
   "positive_class_weight_min": 1.0,
   "positive_class_weight_max": 20.0,
-  "classifier_pt_sha256": "17773fe775723da956cceb999af91d57c52c07188e65185a531f016bfe9e1df2",
+  "classifier_pt_sha256": "5ca7a700844081d2326d5aa01d934435c5bc8062425a6758d64fc23bc568e11d",
   "classifier_npz_sha256": "0b7f0830f25355d1b2a58322724794c8ab742d40266bcf20a2eb27aeff90460a"
 }
