@@ -17,6 +17,7 @@ import onnxruntime as ort
 from huggingface_hub import hf_hub_download
 from tokenizers import Tokenizer
 from .role_output_policy import (
+    apply_civil_engineering_role_output_policy,
     apply_service_desk_role_output_policy,
     apply_uiux_role_output_policy,
 )
@@ -751,6 +752,13 @@ def JobAnalyze_v2_SBERT_batch(job_descs, role="", job_type="", top_k=50):
                 thresholds=thresholds,
             )
             output = apply_service_desk_role_output_policy(
+                output,
+                role=role,
+                job_desc=raw_text,
+                label_vocab=label_vocab,
+                thresholds=thresholds,
+            )
+            output = apply_civil_engineering_role_output_policy(
                 output,
                 role=role,
                 job_desc=raw_text,
