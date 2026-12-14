@@ -249,6 +249,10 @@ def apply_civil_engineering_role_output_policy(
     # Generic Testing is represented by the existing quality competency when
     # the JD discusses QA/QC, inspections or construction/material testing.
     consolidate("Testing", "Quality Engineering", _QUALITY_EVIDENCE)
+    # If the quality parent is disabled by calibration, do not leave the vague
+    # generic Testing label behind for this construction-quality context.
+    if "testing" in scores and _QUALITY_EVIDENCE.search(text):
+        scores.pop("testing", None)
 
     # Do not let broad technical labels leak into a civil-construction result
     # unless the JD explicitly asks for that technology/domain.
