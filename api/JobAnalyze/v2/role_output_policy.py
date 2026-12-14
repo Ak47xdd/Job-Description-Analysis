@@ -171,32 +171,32 @@ def apply_service_desk_role_output_policy(
     )
 
 _CIVIL_ENGINEERING_ROLE_RE = re.compile(
-    r"\\b(?:senior\\s+|junior\\s+)?(?:civil|construction)\\s+engineer\\b",
+    r"\b(?:senior\s+|junior\s+)?(?:civil|construction)\s+engineer\b",
     re.IGNORECASE,
 )
 _CONSTRUCTION_DELIVERY_EVIDENCE = re.compile(
-    r"\\b(?:civil construction|construction management|construction activities|"
+    r"\b(?:civil construction|construction management|construction activities|"
     r"construction work|site supervision|site execution|project execution|"
-    r"contractors?|subcontractors?|construction projects?)\\b",
+    r"contractors?|subcontractors?|construction projects?)\b",
     re.IGNORECASE,
 )
 _QUALITY_EVIDENCE = re.compile(
-    r"\\b(?:qa\\s*/?\\s*qc|quality assurance|quality control|quality workmanship|"
-    r"site inspections?|material testing|construction testing|testing and approvals?)\\b",
+    r"\b(?:qa\s*/?\s*qc|quality assurance|quality control|quality workmanship|"
+    r"site inspections?|material testing|construction testing|testing and approvals?)\b",
     re.IGNORECASE,
 )
 _CIVIL_EXPLICIT_EVIDENCE = {
     "sql": re.compile(
-        r"\\b(?:sql|mysql|postgres(?:ql)?|sqlite|sql server|mssql|nosql)\\b",
+        r"\b(?:sql|mysql|postgres(?:ql)?|sqlite|sql server|mssql|nosql)\b",
         re.IGNORECASE,
     ),
     "ai/ml": re.compile(
-        r"\\b(?:artificial intelligence|machine learning|deep learning|ai\\s*/\\s*ml)\\b",
+        r"\b(?:artificial intelligence|machine learning|deep learning|ai\s*/\s*ml)\b",
         re.IGNORECASE,
     ),
     "statistical analysis": re.compile(
-        r"\\b(?:statistical analysis|statistical methods?|statistical modelling|"
-        r"statistical modeling|hypothesis testing|regression analysis)\\b",
+        r"\b(?:statistical analysis|statistical methods?|statistical modelling|"
+        r"statistical modeling|hypothesis testing|regression analysis)\b",
         re.IGNORECASE,
     ),
 }
