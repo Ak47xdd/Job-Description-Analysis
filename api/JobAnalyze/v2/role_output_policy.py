@@ -169,3 +169,95 @@ def apply_service_desk_role_output_policy(
         [(display_names.get(label, label), score) for label, score in scores.items()],
         key=lambda item: -item[1],
     )
+
+_CIVIL_ENGINEERING_ROLE_RE = re.compile(
+    r"\\b(?:senior\\s+|junior\\s+)?(?:civil|construction)\\s+engineer\\b",
+    re.IGNORECASE,
+)
+_CONSTRUCTION_DELIVERY_EVIDENCE = re.compile(
+    r"\\b(?:civil construction|construction management|construction activities|"
+    r"construction work|site supervision|site execution|project execution|"
+    r"contractors?|subcontractors?|construction projects?)\\b",
+    re.IGNORECASE,
+)
+_QUALITY_EVIDENCE = re.compile(
+    r"\\b(?:qa\\s*/?\\s*qc|quality assurance|quality control|quality workmanship|"
+    r"site inspections?|material testing|construction testing|testing and approvals?)\\b",
+    re.IGNORECASE,
+)
+_CIVIL_EXPLICIT_EVIDENCE = {
+    "sql": re.compile(
+        r"\\b(?:sql|mysql|postgres(?:ql)?|sqlite|sql server|mssql|nosql)\\b",
+        re.IGNORECASE,
+    ),
+    "ai/ml": re.compile(
+        r"\\b(?:artificial intelligence|machine learning|deep learning|ai\\s*/\\s*ml)\\b",
+        re.IGNORECASE,
+    ),
+    "statistical analysis": re.compile(
+        r"\\b(?:statistical analysis|statistical methods?|statistical modelling|"
+        r"statistical modeling|hypothesis testing|regression analysis)\\b",
+        re.IGNORECASE,
+    ),
+}
+
+
+def apply_civil_engineering_role_output_policy(
+    output: list[tuple[str, float]],
+    *,
+    role: str,
+    job_desc: str,
+    label_vocab: list[str],
+    thresholds,
+) -> list[tuple[str, float]]:
+    """Collapse overlapping construction-delivery predictions for Civil Engineers.
+
+    This is an output-only, role-scoped policy. It never changes shared labels
+    or training targets: project-planning sublabels roll into the existing
+    Construction Management label, while unrelated technical false positives
+    are removed unless the JD explicitly names them.
+    """
+    if not _CIVIL_ENGINEERING_ROLE_RE.search(str(role or "")):
+        return output
+
+    text = str(job_desc or "")
+    scores = {str(label).casefold(): float(score) for label, score in output}
+    display_names = {str(label).casefold(): str(label) for label in label_vocab}
+    label_indices = {str(label).casefold(): index for index, label in enumerate(label_vocab)}
+
+    def consolidate(source: str, target: str, evidence: re.Pattern) -> None:
+        source_key = source.casefold()
+        target_key = target.casefold()
+        if source_key not in scores or not evidence.search(text):
+            return
+        target_index = label_indices.get(target_key)
+        if target_index is None:
+            return
+        target_threshold = float(thresholds[target_index])
+        # Never revive a target that calibration deliberately disabled.
+        if target_threshold > 1.0:
+            return
+        evidence_score = min(1.0, target_threshold + 0.01)
+        scores[target_key] = max(scores.get(target_key, 0.0), evidence_score)
+        scores.pop(source_key, None)
+
+    # These are overlapping parts/tools of construction project delivery,
+    # not five independent competencies for this particular Civil Engineer JD.
+    for source in ("Scheduling", "Ms Project", "Project Planning", "Budget Management", "Billing"):
+        consolidate(source, "Construction Management", _CONSTRUCTION_DELIVERY_EVIDENCE)
+
+    # Generic Testing is represented by the existing quality competency when
+    # the JD discusses QA/QC, inspections or construction/material testing.
+    consolidate("Testing", "Quality Engineering", _QUALITY_EVIDENCE)
+
+    # Do not let broad technical labels leak into a civil-construction result
+    # unless the JD explicitly asks for that technology/domain.
+    for label, evidence in _CIVIL_EXPLICIT_EVIDENCE.items():
+        if label in scores and not evidence.search(text):
+            scores.pop(label, None)
+
+    return sorted(
+        [(display_names.get(label, label), score) for label, score in scores.items()],
+        key=lambda item: -item[1],
+    )
+
