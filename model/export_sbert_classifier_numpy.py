@@ -7,6 +7,7 @@ dimension.
 
 import hashlib
 import json
+import shutil
 from pathlib import Path
 
 import numpy as np
@@ -38,6 +39,16 @@ CONFIG_FILE = ROOT / "model_out" / "v2_sentence_transformer" / "model_config.jso
 
 if not SRC.exists():
     raise FileNotFoundError(f"Missing trained checkpoint: {SRC}")
+
+# Keep the stable .pt artifact consumed by the server backend byte-for-byte
+# synchronized with the checkpoint selected by active_checkpoint.json.
+# The timestamped checkpoint remains the training source of truth; the stable
+# copy exists for deployments that still load skill_classifier_sbert_v2.pt.
+if SRC.resolve() != LEGACY_SRC.resolve():
+    LEGACY_SRC.parent.mkdir(parents=True, exist_ok=True)
+    checkpoint_tmp = LEGACY_SRC.with_suffix(LEGACY_SRC.suffix + ".tmp")
+    shutil.copyfile(SRC, checkpoint_tmp)
+    checkpoint_tmp.replace(LEGACY_SRC)
 if not LABEL_FILE.exists():
     raise FileNotFoundError(f"Missing label vocabulary: {LABEL_FILE}")
 
