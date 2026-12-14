@@ -1,7 +1,7 @@
 """Role-aware output consolidation for SBERT predictions.
 
-Keep the shared vocabulary intact across job families. Apply these narrow
-presentation rules only when the requested role is a UI/UX design role.
+Keep the shared vocabulary intact across job families. Apply narrow
+presentation rules only to matching UI/UX, Service Desk and Civil Engineer roles.
 """
 from __future__ import annotations
 
