@@ -3525,3 +3525,152 @@ SYNONYM_MAP.update(_IT_PROJECT_DELIVERY_ALIASES)
 CANONICAL_LABEL_MAP.update(_IT_PROJECT_DELIVERY_ALIASES)
 
 TAXONOMY_VERSION = "v40-it-project-delivery-consolidation"
+
+# v41: mechanical / medical-device engineering parent taxonomy.
+# Destinations are existing labels in label_vocab_v2.json. These aliases are
+# applied to both source labels and JD text so training targets and embeddings
+# use the same vocabulary. Preserve high-value competencies as separate labels
+# where they are not true synonyms (e.g. Material Selection, Assembly).
+_MECHANICAL_ENGINEERING_ALIASES = {
+    # CAD products and 3D design-tool names -> existing CAD parent label.
+    "creo": "cad",
+    "ptc creo": "cad",
+    "solidworks": "cad",
+    "solid works": "cad",
+    "catia": "cad",
+    "siemens nx": "cad",
+    "nx cad": "cad",
+    "autocad": "cad",
+    "auto cad": "cad",
+    "onshape": "cad",
+    "3d cad": "cad",
+    "3d modeling": "cad",
+    "cad software": "cad",
+    "computer aided design": "cad",
+    "computer-aided design": "cad",
+
+    # Tolerancing / geometric dimensioning share the existing GD&T label.
+    "geometric dimensioning and tolerancing": "gd&t",
+    "geometric dimensioning & tolerancing": "gd&t",
+    "geometric tolerancing": "gd&t",
+    "tolerance analysis": "gd&t",
+    "tolerance stack up": "gd&t",
+    "tolerance stack-up": "gd&t",
+    "stack up analysis": "gd&t",
+    "stack-up analysis": "gd&t",
+
+    # DFM wording and review variants -> existing Design For Manufacturability.
+    "dfm": "design for manufacturability",
+    "dfm review": "design for manufacturability",
+    "dfm reviews": "design for manufacturability",
+    "design for manufacturing": "design for manufacturability",
+    "design for manufacturability review": "design for manufacturability",
+    "design for manufacturability reviews": "design for manufacturability",
+    "design for manufacturing review": "design for manufacturability",
+    "design for assembly": "design for manufacturability",
+    "dfa": "design for manufacturability",
+    "dfx": "design for manufacturability",
+
+    # Mechanical component-design variants -> existing Mechanical Design.
+    "mechanical engineering design": "mechanical design",
+    "mechanical component design": "mechanical design",
+    "component design": "mechanical design",
+    "plastic part design": "mechanical design",
+    "plastic component design": "mechanical design",
+    "machined part design": "mechanical design",
+    "concept design": "mechanical design",
+    "conceptual design": "mechanical design",
+    "complete engineering design": "mechanical design",
+    "product mechanical design": "mechanical design",
+
+    # Sheet-metal wording variants -> existing Sheet Metal.
+    "sheet metal design": "sheet metal",
+    "sheetmetal": "sheet metal",
+    "sheetmetal design": "sheet metal",
+    "sheet metal part design": "sheet metal",
+
+    # FMEA and medical-device risk documentation -> existing Risk Management.
+    "dfmea": "risk management",
+    "design fmea": "risk management",
+    "design failure mode and effects analysis": "risk management",
+    "pfmea": "risk management",
+    "process fmea": "risk management",
+    "process failure mode and effects analysis": "risk management",
+    "sfmea": "risk management",
+    "system fmea": "risk management",
+    "system failure mode and effects analysis": "risk management",
+    "failure mode and effects analysis": "risk management",
+    "failure mode effects analysis": "risk management",
+    "iso 14971": "risk management",
+    "iso14971": "risk management",
+    "medical device risk management": "risk management",
+
+    # Medical-device quality systems and regulatory compliance -> existing
+    # Quality Engineering parent label.
+    "quality management system": "quality engineering",
+    "quality management systems": "quality engineering",
+    "qms": "quality engineering",
+    "iso 13485": "quality engineering",
+    "iso13485": "quality engineering",
+    "iec 60601-1": "quality engineering",
+    "iec 60601": "quality engineering",
+    "medical device regulation": "quality engineering",
+    "medical device regulations": "quality engineering",
+    "eu mdr": "quality engineering",
+    "mdr 2017/745": "quality engineering",
+    "mdr 2017/746": "quality engineering",
+    "21 cfr part 820": "quality engineering",
+    "21 cfr 820": "quality engineering",
+    "qsr": "quality engineering",
+    "regulatory compliance": "quality engineering",
+    "regulatory standards": "quality engineering",
+    "design compliance": "quality engineering",
+
+    # PDM/PLM, lifecycle records and controlled design documents -> existing
+    # Documentation / Change Management parent labels.
+    "product data management": "change management",
+    "product lifecycle management": "change management",
+    "product life cycle management": "change management",
+    "pdm": "change management",
+    "plm": "change management",
+    "engineering change order": "change management",
+    "engineering change orders": "change management",
+    "engineering change notice": "change management",
+    "engineering change notices": "change management",
+    "obsolescence management": "change management",
+    "obsolescence control": "change management",
+    "design history file": "documentation",
+    "design history files": "documentation",
+    "dhf": "documentation",
+    "device history record": "documentation",
+    "device history records": "documentation",
+    "dhr": "documentation",
+    "device master record": "documentation",
+    "device master records": "documentation",
+    "dmr": "documentation",
+    "bill of materials": "documentation",
+    "bills of materials": "documentation",
+    "system bill of materials": "documentation",
+    "bom": "documentation",
+    "technical file documentation": "documentation",
+    "design documentation": "documentation",
+    "document control": "documentation",
+    "document management": "documentation",
+
+    # Assembly / production-support wording -> existing Assembly and
+    # Production Operations labels.
+    "pilot lot assembly": "assembly",
+    "pilot build": "assembly",
+    "prototype assembly": "assembly",
+    "production support": "production operations",
+    "pilot production": "production operations",
+
+    # Root-cause wording -> existing Root Cause Analysis label.
+    "rca": "root cause analysis",
+    "root cause investigation": "root cause analysis",
+    "troubleshooting": "root cause analysis",
+}
+SYNONYM_MAP.update(_MECHANICAL_ENGINEERING_ALIASES)
+CANONICAL_LABEL_MAP.update(_MECHANICAL_ENGINEERING_ALIASES)
+
+TAXONOMY_VERSION = "v41-mechanical-medical-device-parent-consolidation"
