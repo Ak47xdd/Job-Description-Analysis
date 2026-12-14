@@ -17,6 +17,7 @@ _WORD_OVERRIDES = {
     "apis": "APIs",
     "rest": "REST",
     "sql": "SQL",
+    "rcc": "RCC",
     "nosql": "NoSQL",
     "aws": "AWS",
     "gcp": "GCP",
