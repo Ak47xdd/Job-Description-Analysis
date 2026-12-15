@@ -3673,4 +3673,37 @@ _MECHANICAL_ENGINEERING_ALIASES = {
 SYNONYM_MAP.update(_MECHANICAL_ENGINEERING_ALIASES)
 CANONICAL_LABEL_MAP.update(_MECHANICAL_ENGINEERING_ALIASES)
 
-TAXONOMY_VERSION = "v41-mechanical-medical-device-parent-consolidation"
+
+# IT audit / assurance terminology -> existing v2 vocabulary labels.
+# These buckets are already present in label_vocab_v2.json, so retraining
+# pools equivalent audit wording without introducing new output classes.
+CANONICAL_LABEL_MAP.update({
+    "governance": "it governance",
+    "it governance framework": "it governance",
+    "it governance frameworks": "it governance",
+    "it general control": "itgc",
+    "it general controls": "itgc",
+    "itgc review": "itgc",
+    "itgc reviews": "itgc",
+    "it application control": "control testing",
+    "it application controls": "control testing",
+    "application control": "control testing",
+    "application controls": "control testing",
+    "application controls testing": "control testing",
+    "control testing": "control testing",
+    "controls testing": "control testing",
+    "sox compliance": "sox",
+    "sarbanes oxley": "sox",
+    "sarbanes-oxley": "sox",
+    "soc report": "internal audit",
+    "soc reports": "internal audit",
+    "service organization control report": "internal audit",
+    "service organization controls report": "internal audit",
+    "it risk": "risk management",
+    "technology risk": "risk management",
+    "information technology risk": "risk management",
+    "it security": "security",
+    "information security": "security",
+})
+
+TAXONOMY_VERSION = "v42-it-audit-assurance-consolidation"
