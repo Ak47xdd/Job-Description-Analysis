@@ -334,6 +334,8 @@ CANONICAL_LABEL_MAP = {
     # SEO tools/products are intentionally kept separate where they identify
     # a concrete product rather than the general SEO competency.
     "search engine optimization": "seo",
+    "answer engine optimization": "aeo",
+    "geo": "generative engine optimization",
     "on-page seo": "seo",
     "off-page seo": "seo",
     "technical seo": "seo",
