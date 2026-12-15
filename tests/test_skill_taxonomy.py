@@ -92,3 +92,28 @@ def test_api_sql_cloud_and_ci_aliases_share_parent_labels():
         "CI, CI/CD, Jenkins, GitHub Actions, Agile, Scrum"
     )
     assert labels == ["apis", "sql", "aws/azure", "ci/cd", "agile"]
+
+
+def test_seo_organic_growth_labels_collapse_into_existing_vocabulary():
+    from model.prep.data_prep import normalizer
+
+    labels = normalizer(
+        "SEO, Search Engine Optimization, Technical SEO, Internal Linking, "
+        "Indexing, Crawlability, Schema, Schema Markup, "
+        "Conversion Optimization, CRO, Competitor Analysis, "
+        "Competitive Analysis, Competition Analysis"
+    )
+    assert labels == ["seo", "schema markup", "cro", "competitor analysis"]
+
+
+def test_aeo_and_geo_remain_distinct_from_seo():
+    from model.prep.data_prep import normalizer
+
+    labels = normalizer(
+        "SEO, AEO, Answer Engine Optimization, "
+        "Generative Engine Optimization"
+    )
+    assert "seo" in labels
+    assert "aeo" in labels
+    assert "generative engine optimization" in labels
+    assert len(labels) == 3
