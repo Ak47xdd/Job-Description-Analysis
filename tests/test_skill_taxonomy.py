@@ -111,9 +111,10 @@ def test_aeo_and_geo_remain_distinct_from_seo():
 
     labels = normalizer(
         "SEO, AEO, Answer Engine Optimization, "
-        "Generative Engine Optimization"
+        "GEO, Generative Engine Optimization"
     )
     assert "seo" in labels
     assert "aeo" in labels
-    assert "generative engine optimization" in labels
+    assert "geo" in labels
+    assert "generative engine optimization" not in labels
     assert len(labels) == 3
