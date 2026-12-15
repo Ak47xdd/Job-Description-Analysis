@@ -3678,7 +3678,6 @@ CANONICAL_LABEL_MAP.update(_MECHANICAL_ENGINEERING_ALIASES)
 # These buckets are already present in label_vocab_v2.json, so retraining
 # pools equivalent audit wording without introducing new output classes.
 CANONICAL_LABEL_MAP.update({
-    "governance": "it governance",
     "it governance framework": "it governance",
     "it governance frameworks": "it governance",
     "it general control": "itgc",
