@@ -27,6 +27,8 @@ _WORD_OVERRIDES = {
     "etl": "ETL",
     "elt": "ELT",
     "seo": "SEO",
+    "aeo": "AEO",
+    "geo": "GEO",
     "crm": "CRM",
     "iam": "IAM",
     "oauth": "OAuth",
