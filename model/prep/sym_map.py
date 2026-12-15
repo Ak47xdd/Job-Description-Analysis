@@ -3705,4 +3705,43 @@ CANONICAL_LABEL_MAP.update({
     "information security": "security",
 })
 
-TAXONOMY_VERSION = "v42-it-audit-assurance-consolidation"
+# SEO / organic-growth specialization cleanup for the Senior SEO Specialist
+# taxonomy audit. Keep AEO and GEO as distinct first-class skills; they are
+# related to SEO but are not synonyms. Pool implementation-level SEO tasks
+# into SEO, schema terminology into Schema Markup, and conversion wording
+# into the existing CRO bucket.
+CANONICAL_LABEL_MAP.update({
+    "search engine optimization": "seo",
+    "on-page seo": "seo",
+    "off-page seo": "seo",
+    "technical seo": "seo",
+    "local seo": "seo",
+    "international seo": "seo",
+    "seo audits": "seo",
+    "technical seo audits": "seo",
+    "seo strategy": "seo",
+    "seo reporting": "seo",
+    "seo tools": "seo",
+    "internal linking": "seo",
+    "internal link optimization": "seo",
+    "indexing": "seo",
+    "website indexing": "seo",
+    "crawlability": "seo",
+    "crawling": "seo",
+    "robots.txt": "seo",
+    "canonical tags": "seo",
+    "site architecture": "seo",
+    "site structure": "seo",
+    "schema": "schema markup",
+    "structured schema": "schema markup",
+    "schema implementation": "schema markup",
+    "schema markup implementation": "schema markup",
+    "conversion optimization": "cro",
+    "conversion rate optimization": "cro",
+    "landing page optimization": "cro",
+    "competitor analysis": "competitor analysis",
+    "competitive analysis": "competitor analysis",
+    "competition analysis": "competitor analysis",
+})
+
+TAXONOMY_VERSION = "v43-seo-organic-growth-consolidation"
