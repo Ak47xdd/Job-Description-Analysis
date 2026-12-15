@@ -72,7 +72,21 @@ def normalizer(skills) -> list[str]:
         return []
     skill = [s.strip().lower() for s in str(skills).split(",") if s.strip()]
     fixed = [SKILLS_FIX.get(s, s) for s in skill]
-    canonical = [CANONICAL_LABEL_MAP.get(s, s) for s in fixed]
+
+    def resolve_canonical(label: str) -> str:
+        # Resolve chained taxonomy aliases (e.g. governance -> IT Governance)
+        # while guarding against accidental cycles in future taxonomy edits.
+        seen = set()
+        current = label
+        while current in CANONICAL_LABEL_MAP and current not in seen:
+            seen.add(current)
+            target = CANONICAL_LABEL_MAP[current]
+            if target == current:
+                break
+            current = target
+        return current
+
+    canonical = [resolve_canonical(s) for s in fixed]
     return list(dict.fromkeys(canonical))
 
 
