@@ -335,7 +335,8 @@ CANONICAL_LABEL_MAP = {
     # a concrete product rather than the general SEO competency.
     "search engine optimization": "seo",
     "answer engine optimization": "aeo",
-    "geo": "generative engine optimization",
+    "geo": "geo",
+    "generative engine optimization": "geo",
     "on-page seo": "seo",
     "off-page seo": "seo",
     "technical seo": "seo",
@@ -3746,4 +3747,4 @@ CANONICAL_LABEL_MAP.update({
     "competition analysis": "competitor analysis",
 })
 
-TAXONOMY_VERSION = "v43-seo-organic-growth-consolidation"
+TAXONOMY_VERSION = "v44-geo-acronym-canonicalization"
