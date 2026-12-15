@@ -473,7 +473,7 @@
     "R": 0.3,
     "RAG": 0.3,
     "Rank Math": 0.3,
-    "Rcc": 0.3,
+    "RCC": 0.3,
     "Rcdc": 0.3,
     "React": 0.3,
     "Real-Time Systems": 0.3,
@@ -1085,7 +1085,7 @@
     "R": 235,
     "RAG": 98,
     "Rank Math": 7,
-    "Rcc": 6,
+    "RCC": 6,
     "Rcdc": 7,
     "React": 27,
     "Real-Time Systems": 6,
@@ -1541,7 +1541,7 @@
     "Quantitative Research",
     "Query Optimization",
     "Quickbooks",
-    "Rcc",
+    "RCC",
     "Rcdc",
     "Real-Time Systems",
     "Realtime",
@@ -4368,7 +4368,7 @@
       "precision_at_threshold": 1.0,
       "status": "active"
     },
-    "Rcc": {
+    "RCC": {
       "threshold": 1.0,
       "best_f1": 0.0,
       "precision_at_threshold": 0.0,

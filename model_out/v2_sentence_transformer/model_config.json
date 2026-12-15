@@ -5,7 +5,7 @@
   "input_dim": 384,
   "num_labels": 606,
   "label_vocab_path": "model/prep/v2/label_vocab_v2.json",
-  "label_vocab_sha256": "7962fc4991ccb8de0b876598e2d379da523957ce275ea1ba0f1f915aa56aebe9",
+  "label_vocab_sha256": "7c73ae6d3afc567b7ec1358fcf25c92fb0438d3066f3d8568b89cb3dd344831f",
   "hidden_dim": 128,
   "dropout": 0.3,
   "batch_size": 32,
@@ -15,6 +15,6 @@
   "positive_class_weighting": "sqrt((negative_count + 1) / (positive_count + 1))",
   "positive_class_weight_min": 1.0,
   "positive_class_weight_max": 20.0,
-  "classifier_pt_sha256": "5ca7a700844081d2326d5aa01d934435c5bc8062425a6758d64fc23bc568e11d",
+  "classifier_pt_sha256": "cc6ae0ad9a24df3b4bc9d16a103c7930e0c53d9d2e8bd6e9c028ef4e0413d4fa",
   "classifier_npz_sha256": "0b7f0830f25355d1b2a58322724794c8ab742d40266bcf20a2eb27aeff90460a"
 }
