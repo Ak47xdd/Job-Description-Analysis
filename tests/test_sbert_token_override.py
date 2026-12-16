@@ -237,3 +237,12 @@ def test_short_language_names_are_kept_when_explicitly_named():
         [("go", 0.9), ("r", 0.8), ("c", 0.7)],
         text,
     ) == [("go", 0.9), ("r", 0.8), ("c", 0.7)]
+
+
+
+def test_go_and_r_language_mentions_survive_alongside_business_and_rd_phrases():
+    from api.JobAnalyze.v2.token_override import filter_unmentioned_programming_languages
+
+    predictions = [("go", 0.9), ("r", 0.8)]
+    text = "Own Go-To-Market strategy and R&D; also build services in Go and R/Scala."
+    assert filter_unmentioned_programming_languages(predictions, text) == predictions
