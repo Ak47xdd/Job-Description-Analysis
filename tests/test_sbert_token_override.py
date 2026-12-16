@@ -198,3 +198,42 @@ def test_programming_language_guard_accepts_explicit_go_token():
         [("go", 0.8), ("python", 0.7)],
         "Experience developing services in Go.",
     ) == [("go", 0.8)]
+
+
+
+def test_short_language_names_do_not_match_business_or_language_variants():
+    from api.JobAnalyze.v2.token_override import (
+        detect_exact_keyword_matches,
+        filter_unmentioned_programming_languages,
+    )
+
+    labels = ["go", "r", "c", "c++", "c#"]
+    text = "Own Go-To-Market strategy, collaborate with R&D, and build C# and C++ applications."
+    assert detect_exact_keyword_matches(labels, text) == ["c#", "c++"]
+
+    predictions = [
+        ("go", 0.9),
+        ("r", 0.8),
+        ("c", 0.7),
+        ("c++", 0.6),
+        ("c#", 0.5),
+    ]
+    assert filter_unmentioned_programming_languages(predictions, text) == [
+        ("c++", 0.6),
+        ("c#", 0.5),
+    ]
+
+
+def test_short_language_names_are_kept_when_explicitly_named():
+    from api.JobAnalyze.v2.token_override import (
+        detect_exact_keyword_matches,
+        filter_unmentioned_programming_languages,
+    )
+
+    labels = ["go", "r", "c"]
+    text = "Experience with Go, R/Scala and C programming."
+    assert detect_exact_keyword_matches(labels, text) == ["c", "go", "r"]
+    assert filter_unmentioned_programming_languages(
+        [("go", 0.9), ("r", 0.8), ("c", 0.7)],
+        text,
+    ) == [("go", 0.9), ("r", 0.8), ("c", 0.7)]
