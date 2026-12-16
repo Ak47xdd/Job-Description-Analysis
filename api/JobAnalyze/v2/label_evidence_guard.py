@@ -32,9 +32,10 @@ _LABEL_EVIDENCE: dict[str, re.Pattern[str]] = {
     "ai/ml": re.compile(
         r"(?<![a-z0-9])(?:ai\s*/\s*ml|artificial\s+intelligence|"
         r"machine\s+learning|deep\s+learning|generative\s+ai|"
-        r"genai|agentic\s+ai|ai[- ](?:enabled|powered|driven|related|"
-        r"based|assisted|accelerated|tools?|workflows?|technologies|"
-        r"systems|applications?))(?![a-z0-9])|"
+        r"genai|agentic\s+ai|large\s+language\s+models?|llms?|"
+        r"natural\s+language\s+processing|nlp|computer\s+vision|neural\s+networks?|"
+        r"ai[- ](?:enabled|powered|driven|related|based|assisted|accelerated|"
+        r"tools?|workflows?|technologies|systems|applications?))(?![a-z0-9])|"
         r"(?<![a-z0-9])ml(?![a-z0-9])",
         re.IGNORECASE,
     ),
