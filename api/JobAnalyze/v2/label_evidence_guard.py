@@ -22,7 +22,8 @@ _LABEL_EVIDENCE: dict[str, re.Pattern[str]] = {
     ),
     "statistical analysis": re.compile(
         r"(?<![a-z0-9])(?:statistical(?:\s+(?:analysis|analyses|methods?|"
-        r"modelling|modeling|inference|testing|techniques|expertise))?|"
+        r"modelling|modeling|inference|testing|techniques|expertise|"
+        r"foundations?))?|"
         r"statistics|statistician|hypothesis\s+tests?|"
         r"regression\s+(?:analysis|modelling|modeling)|"
         r"probability\s+distributions?)(?![a-z0-9])",
