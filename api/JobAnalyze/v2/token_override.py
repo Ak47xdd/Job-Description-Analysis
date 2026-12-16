@@ -127,6 +127,27 @@ def skill_is_explicitly_present(skill: str, text: str) -> bool:
     return _compiled_pattern(skill).search(text) is not None
 
 
+def _programming_language_is_explicitly_present(label: str, text: str) -> bool:
+    """Disambiguate short language names from common English/job-description text."""
+    normalized = str(label or "").strip().lower()
+    source = str(text or "")
+    if normalized == "go":
+        # "Go-To-Market" is a business phrase, not the Go programming language.
+        if re.search(r"(?<!\\w)go\\s*-\\s*to\\s*-\\s*market(?!\\w)", source, re.IGNORECASE):
+            return False
+        return bool(re.search(r"(?<!\\w)(?:go|golang)(?!\\w)", source, re.IGNORECASE))
+    if normalized == "r":
+        # R&D is not a programming-language mention. R/Scala and "R language"
+        # remain valid explicit mentions.
+        if re.search(r"(?<!\\w)r\\s*&\\s*d(?!\\w)", source, re.IGNORECASE):
+            return False
+        return bool(re.search(r"(?<!\\w)r(?![\\w&])", source, re.IGNORECASE))
+    if normalized == "c":
+        # Do not count C# or C++ as the distinct C language.
+        return bool(re.search(r"(?<!\\w)c(?![\\w#+])", source, re.IGNORECASE))
+    return skill_is_explicitly_present(normalized, source)
+
+
 def detect_exact_keyword_matches(
     label_vocab: list[str],
     text: str,
@@ -141,7 +162,11 @@ def detect_exact_keyword_matches(
         normalized_label = str(label).strip().lower()
         if not normalized_label or normalized_label in SEMANTIC_ONLY_LABELS:
             continue
-        if skill_is_explicitly_present(normalized_label, text):
+        if normalized_label in PROGRAMMING_LANGUAGE_LABELS:
+            present = _programming_language_is_explicitly_present(normalized_label, text)
+        else:
+            present = skill_is_explicitly_present(normalized_label, text)
+        if present:
             matches.add(str(label))
 
     for alias, target in EXACT_KEYWORD_ALIASES.items():
@@ -174,7 +199,7 @@ def filter_unmentioned_programming_languages(
     filtered = []
     for label, score in predictions:
         normalized = str(label).strip().lower()
-        if normalized in PROGRAMMING_LANGUAGE_LABELS and not skill_is_explicitly_present(
+        if normalized in PROGRAMMING_LANGUAGE_LABELS and not _programming_language_is_explicitly_present(
             normalized, raw_text
         ):
             continue
