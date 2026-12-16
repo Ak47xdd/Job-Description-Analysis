@@ -28,6 +28,7 @@ from .token_override import (
     select_regex_fallback_labels,
     filter_unmentioned_programming_languages,
 )
+from .label_evidence_guard import filter_unsupported_broad_labels
 
 from model.label_display import display_label
 
@@ -775,6 +776,11 @@ def JobAnalyze_v2_SBERT_batch(job_descs, role="", job_type="", top_k=50):
 
             # Do not hallucinate programming languages from role-level context.
             output = filter_unmentioned_programming_languages(output, raw_text)
+
+            # Broad high-frequency labels require direct evidence in the raw JD.
+            # This blocks semantic-prior leakage without disabling contextual
+            # inference for the rest of the skill taxonomy.
+            output = filter_unsupported_broad_labels(output, raw_text)
 
             results.append(output)
 
