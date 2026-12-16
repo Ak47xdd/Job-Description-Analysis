@@ -44,3 +44,14 @@ def test_core_domain_guard_does_not_affect_other_skills():
     assert updated[0, 0] == 0.40
     assert updated[0, 1] == 0.0
     assert updated[0, 2] == 0.50
+
+
+
+def test_html_does_not_count_as_explicit_machine_learning():
+    probabilities = np.array([[0.79]], dtype=np.float32)
+    updated = _apply_core_domain_guard(
+        probabilities.copy(),
+        ["machine learning"],
+        ["Build HTML and CSS interfaces for web applications."],
+    )
+    assert updated[0, 0] == 0.0
