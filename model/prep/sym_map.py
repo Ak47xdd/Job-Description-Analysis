@@ -3743,8 +3743,11 @@ CANONICAL_LABEL_MAP.update({
     "conversion rate optimization": "cro",
     "landing page optimization": "cro",
     "competitor analysis": "competitor analysis",
+    # AI assistant / research platform -> existing AI Tooling label.
+    "perplexity": "ai tooling",
+    "perplexity ai": "ai tooling",
     "competitive analysis": "competitor analysis",
     "competition analysis": "competitor analysis",
 })
 
-TAXONOMY_VERSION = "v44-geo-acronym-canonicalization"
+TAXONOMY_VERSION = "v45-perplexity-ai-tooling"
