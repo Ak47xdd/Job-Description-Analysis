@@ -132,21 +132,23 @@ def _programming_language_is_explicitly_present(label: str, text: str) -> bool:
     normalized = str(label or "").strip().lower()
     source = str(text or "")
     if normalized == "go":
-        # "Go-To-Market" is a business phrase, not the Go programming language.
-        if re.search(r"(?<!\\w)go\\s*-\\s*to\\s*-\\s*market(?!\\w)", source, re.IGNORECASE):
-            return False
-        return bool(re.search(r"(?<!\\w)(?:go|golang)(?!\\w)", source, re.IGNORECASE))
+        # Remove the business phrase, but still allow a separate Go-language
+        # mention elsewhere in the same JD.
+        source = re.sub(
+            r"(?<!\w)go\s*-\s*to\s*-\s*market(?!\w)",
+            " ",
+            source,
+            flags=re.IGNORECASE,
+        )
+        return bool(re.search(r"(?<!\w)(?:go|golang)(?!\w)", source, re.IGNORECASE))
     if normalized == "r":
-        # R&D is not a programming-language mention. R/Scala and "R language"
-        # remain valid explicit mentions.
-        if re.search(r"(?<!\\w)r\\s*&\\s*d(?!\\w)", source, re.IGNORECASE):
-            return False
-        return bool(re.search(r"(?<!\\w)r(?![\\w&])", source, re.IGNORECASE))
+        # Exclude R&D while allowing a separate R/Scala or R-language mention.
+        source = re.sub(r"(?<!\w)r\s*&\s*d(?!\w)", " ", source, flags=re.IGNORECASE)
+        return bool(re.search(r"(?<!\w)r(?![\w&])", source, re.IGNORECASE))
     if normalized == "c":
         # Do not count C# or C++ as the distinct C language.
-        return bool(re.search(r"(?<!\\w)c(?![\\w#+])", source, re.IGNORECASE))
+        return bool(re.search(r"(?<!\w)c(?![\w#+])", source, re.IGNORECASE))
     return skill_is_explicitly_present(normalized, source)
-
 
 def detect_exact_keyword_matches(
     label_vocab: list[str],
