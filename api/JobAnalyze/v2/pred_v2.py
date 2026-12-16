@@ -4,6 +4,7 @@ import gc
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 
 import numpy as np
@@ -596,7 +597,10 @@ def _apply_core_domain_guard(probabilities, label_vocab, raw_job_descs):
                 label_index = label_vocab.index(label)
             except ValueError:
                 continue
-            explicit = any(alias in text for alias in aliases)
+            explicit = any(
+                re.search(r"(?<!\\w)" + re.escape(alias) + r"(?!\\w)", text)
+                for alias in aliases
+            )
             if not explicit and float(probabilities[row_index, label_index]) < CORE_DOMAIN_THRESHOLD:
                 probabilities[row_index, label_index] = 0.0
     return probabilities
