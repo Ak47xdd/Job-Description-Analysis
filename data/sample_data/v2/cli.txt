@@ -11,38 +11,22 @@ proven frameworks for AI engineering work.     Technical decisions are grounded 
 containerization for development and deployment workflows.     FastAPI or equivalent web frameworks for building APIs and backend services.     Working 
 knowledge of GitHub workflows, code review discipline, and infrastructure-as-code patterns
 
-  │  JOB DESCRIPTION PROVIDED                                                                                            │                                    
-  │  Python as primary language. Microsoft Azure required as the primary cloud platform.     Hands-on experience         │                                    
-  │  building wit…                                                                                                       │                                    
-  │                                                                                                                      │                                    
-  │  Role:  AI Engineer                                                                                                  │                                    
-  │  Type:  Junior                                                                                                       │                                ▇▇  
-  │  Mode:  API                                                                                                          │                                    
-  │                                                                                                                      │                                    
-  │  TOP SKILLS                                                                                                          │                                    
-  │                                                                                                                      │                                    
-  │  Skill confidence                                                                                                    │                                    
-  │                                                                                                                      │                                    
-  │  GitHub                  ████████████████████  100.0%                                                                │                                ▃▃  
-  │  OpenAI                  ████████████████████  100.0%                                                                │                                    
-  │  AWS/Azure               ██████████████░░░░░░   67.7%                                                                │                                    
-  │  Python                  ████████████░░░░░░░░   61.1%                                                                │                                    
-  │  CI/CD                   ████████████░░░░░░░░   60.6%                                                                │                                    
-  │  Security                ████████████░░░░░░░░   59.0%                                                                │                                    
-  │  Git                     ████████████░░░░░░░░   58.1%                                                                │                                    
-  │  APIs                    ███████████░░░░░░░░░   57.5%                                                                │                                    
-  │  LLMs                    ███████████░░░░░░░░░   55.3%                                                                │                                    
-  │  Docker                  ██████████░░░░░░░░░░   48.1%                                                                │                                    
+  │  GitHub                  ████████████████████  100.0%                                                                │                                    
+  │  Python                  █████████████░░░░░░░   67.1%                                                                │                                    
+  │  APIs                    ████████████░░░░░░░░   59.0%                                                                │                                    
+  │  AWS/Azure               ███████████░░░░░░░░░   57.2%                                                                │                                    
+  │  Prompt Engineering      ███████████░░░░░░░░░   53.1%                                                                │                                    
+  │  LLMs                    ██████████░░░░░░░░░░   52.5%                                                                │                                    
+  │  Agents                  ██████████░░░░░░░░░░   51.4%                                                                │                                    
+  │  Git                     ██████████░░░░░░░░░░   50.9%                                                                │                                    
+  │  AI Tooling              ██████████░░░░░░░░░░   48.3%                                                                │                                    
   │  MCP                     █████████░░░░░░░░░░░   47.0%                                                                │                                    
-  │  Kubernetes              █████████░░░░░░░░░░░   45.4%                                                                │                                    
-  │  RAG                     █████████░░░░░░░░░░░   45.2%                                                                │                                    
-  │  AI Tooling              █████████░░░░░░░░░░░   44.6%                                                                │                                    
-  │  Prompt Engineering      █████████░░░░░░░░░░░   44.3%                                                                │                                    
-  │  Agents                  █████████░░░░░░░░░░░   43.6%                                                                │                                    
-  │  SQL                     █████████░░░░░░░░░░░   43.0%                                                                │                                    
-  │  Platform Engineering    ████████░░░░░░░░░░░░   39.1%                                                                │                                    
-  │  Vector DB               ███████░░░░░░░░░░░░░   35.3%                                                                │                                    
-  │  GenAI                   ██████░░░░░░░░░░░░░░   30.0%                                                                │
+  │  DevOps                  █████████░░░░░░░░░░░   44.4%                                                                │                                    
+  │  RAG                     █████████░░░░░░░░░░░   44.3%                                                                │                                    
+  │  Platform Engineering    █████████░░░░░░░░░░░   43.1%                                                                │                                    
+  │  SQL                     ████████░░░░░░░░░░░░   41.7%                                                                │                                    
+  │  Vector DB               ████████░░░░░░░░░░░░   38.4%                                                                │                                    
+  │  GenAI                   ███████░░░░░░░░░░░░░   35.4%                                                              │
 
 
 Java Backend Developer with AWS CloudExperience: 5+ YearsLocation: Trivandrum (TCS Office)Interview Mode: 
@@ -84,23 +68,17 @@ Educational Qualification
 BE/B.Tech/MCA or equivalent degree in Computer Science or related field.
 
 keys :
-Java, AWS/Azure, APIs, Docker, Kubernetes, Git, CI/CD, SQL, Agile, Microservices
+Java, AWS/Azure, APIs, Git, SQL, Agile, Microservices
 (10)
 
-  │  Git                     ████████████████████  100.0%                                                                │                                    
-  │  Agile                   ████████████████████  100.0%                                                                │                                    
-  │  AWS/Azure               ████████████░░░░░░░░   61.2%                                                                │                                    
-  │  Security                ██████████░░░░░░░░░░   51.5%                                                                │                                    
-  │  Kubernetes              █████████░░░░░░░░░░░   46.5%                                                                │                                    
-  │  APIs                    █████████░░░░░░░░░░░   45.9%                                                                │                                    
-  │  Java                    █████████░░░░░░░░░░░   45.4%                                                                │                                    
-  │  CI/CD                   █████████░░░░░░░░░░░   45.1%                                                                │                                    
-  │  SQL                     ████████░░░░░░░░░░░░   38.8%                                                                │                                    
-  │  Docker                  ███████░░░░░░░░░░░░░   37.0%                                                                │                                    
-  │  Microservices           ███████░░░░░░░░░░░░░   36.1%                                                                │                                    
-  │  Platform Engineering    ███████░░░░░░░░░░░░░   36.1%                                                                │                                    
-  │  Networking              ███████░░░░░░░░░░░░░   34.9%                                                                │                                    
-  │  Linux                   ██████░░░░░░░░░░░░░░   30.1%    
+  │  Java                    ███████████░░░░░░░░░   53.5%                                                                │                                    
+  │  SQL                     ██████████░░░░░░░░░░   50.9%                                                                │                                    
+  │  Microservices           ██████████░░░░░░░░░░   50.9%                                                                │                                    
+  │  AWS/Azure               ██████████░░░░░░░░░░   50.5%                                                                │                                    
+  │  APIs                    █████████░░░░░░░░░░░   43.8%                                                                │                                    
+  │  Git                     ████████░░░░░░░░░░░░   42.0%                                                                │                                    
+  │  Security                ████████░░░░░░░░░░░░   38.2%                                                                │                                    
+  │  Agile                   ███████░░░░░░░░░░░░░   32.6%     
 
 predicted :
 Java, AWS/Azure, APIs, Docker, Kubernetes, Git, CI/CD, SQL, Agile, Microservices
@@ -150,32 +128,28 @@ Working knowledge of Python, APIGEE and Kubernetes deployment
 Excellent problem-solving and analytical skills and the ability to work well in a team
 
 Keys :
-  .NET, Agile, JavaScript, Angular, SQL, GitHub, Git, Kubernetes, Python, CI/CD, AWS/Azure, Microservices, C#, Software Engineering
+  .NET, Agile, JavaScript, SQL, GitHub, Git, Python, AWS/Azure, Microservices, C#, Software Engineering
   (14)
 
-  │  GitHub                  ████████████████████  100.0%                                                                │                                ▃▃  
+  │  GitHub                  ████████████████████  100.0%                                                                │                                    
+  │  Software Engineering    ████████████████████  100.0%                                                                │                                    
   │  Root Cause Analysis     ████████████████████  100.0%                                                                │                                    
   │  Project Planning        ████████████████████  100.0%                                                                │                                    
-  │  C                       ████████████████████  100.0%                                                                │                                    
-  │  Angular                 ████████████████████  100.0%                                                                │                                    
   │  Analytical Skills       ████████████████████  100.0%                                                                │                                    
-  │  Agile                   ████████████████████  100.0%                                                                │                                    
   │  .NET                    ████████████████████  100.0%                                                                │                                    
-  │  Python                  █████████████░░░░░░░   62.7%                                                                │                                    
-  │  SQL                     ██████████░░░░░░░░░░   47.7%                                                                │                                    
-  │  JavaScript              █████████░░░░░░░░░░░   45.7%                                                                │                                    
-  │  Microservices           █████████░░░░░░░░░░░   45.3%                                                                │                                    
-  │  AWS/Azure               █████████░░░░░░░░░░░   44.7%                                                                │                                    
-  │  Git                     █████████░░░░░░░░░░░   44.6%                                                                │                                    
-  │  AI/ML                   █████████░░░░░░░░░░░   43.7%                                                                │                                    
-  │  Software Engineering    █████████░░░░░░░░░░░   42.8%                                                                │                                    
-  │  C#                      ████████░░░░░░░░░░░░   42.1%                                                                │                                    
-  │  CI/CD                   ████████░░░░░░░░░░░░   41.3%                                                                │                                    
-  │  Security                ████████░░░░░░░░░░░░   41.1%                                                                │                                    
-  │  APIs                    ████████░░░░░░░░░░░░   38.3%                                                                │
+  │  Python                  █████████████░░░░░░░   63.6%                                                                │                                    
+  │  SQL                     ██████████░░░░░░░░░░   51.4%                                                                │                                    
+  │  Microservices           ██████████░░░░░░░░░░   50.9%                                                                │                                    
+  │  AWS/Azure               █████████░░░░░░░░░░░   47.5%                                                                │                                    
+  │  JavaScript              █████████░░░░░░░░░░░   46.6%                                                                │                                    
+  │  HTML                    █████████░░░░░░░░░░░   43.7%                                                                │                                    
+  │  C#                      █████████░░░░░░░░░░░   43.1%                                                                │                                    
+  │  Git                     ████████░░░░░░░░░░░░   42.0%                                                                │                                    
+  │  Security                ████████░░░░░░░░░░░░   38.2%                                                                │                                    
+  │  Agile                   ███████░░░░░░░░░░░░░   32.6%                                                                 │
 
 predicted :
-  .NET, Agile, JavaScript, Angular, SQL, GitHub, Git, Python, CI/CD, AWS/Azure, Microservices, C#, Software Engineering
+  .NET, Agile, JavaScript, SQL, GitHub, Git, Python, AWS/Azure, Microservices, C#, Software Engineering
   (13/14)
 
 
@@ -359,3 +333,1467 @@ Keys :
 
 Predicted :
   Python, SQL, R, Scala, NLP, AI/ML, Git, GitHub, MLOps, LLMs
+
+Abbott India is hiring a Senior Data Analyst in Thiruvananthapuram. This is a full-time, permanent role for candidates who want to work on real data analytics problems — owning datasets, numbers and reporting that the business actually makes decisions on, not practice exercises.
+
+About the role
+This Senior Data Analyst role is hands-on and delivery-focused. Expect to spend your time owning analytics for a business vertical and mentoring junior analysts, working primarily in SQL, Python and a modern BI stack. You will own your outputs end to end — from the data pull and the sanity checks to the final recommendation.
+
+Key responsibilities
+• Own end-to-end analytics for a business vertical or product line
+• Design metric frameworks and definitions the whole company uses
+• Review junior analysts' queries, dashboards and conclusions
+• Run deep-dive analyses that inform quarterly planning
+• Partner with data engineering on the datasets your team depends on
+• Validate and reconcile numbers before they are published, and document known data caveats
+• Automate recurring reporting so the team spends its time on analysis rather than refreshes
+• Present findings to non-technical stakeholders in clear, plain language
+
+Required skills and tools
+• Advanced SQL
+• Python
+• Power BI
+• Tableau
+• Data Modelling
+• Statistical Analysis
+• A/B Testing
+• ETL Concepts
+• Metric Design
+• Stakeholder Management
+• Mentoring
+• Data Storytelling
+
+Eligibility criteria
+• Education: B.E./B.Tech/MCA/M.Sc/B.Sc/MBA or an equivalent degree. Candidates from any recognised university are welcome.
+• Graduation year: any, provided the experience requirement is met.
+• Minimum 60% / 6.0 CGPA in the highest qualification (indicative — strong practical skills can offset this).
+• Experience: 3–6 years in analytics, reporting, MIS or a closely related function.
+• Technical skills: Advanced SQL, Python, Power BI, Tableau, Data Modelling, Statistical Analysis.
+• Soft skills: structured thinking, attention to detail, stakeholder communication, ownership and the confidence to flag a number that looks wrong.
+
+Keys :
+  SQL, Python, Power BI, Tableau, Data Analysis, Statistical Analysis, A/B Testing, Data Engineering
+  (8)
+
+  │  Power BI                ████████████████████  100.0%                                                                │                                    
+  │  A/B Testing             ████████████████████  100.0%                                                                │                                    
+  │  Python                  ███████████████░░░░░   74.3%                                                                │                                    
+  │  SQL                     ██████████████░░░░░░   69.9%                                                                │                                    
+  │  AI/ML                   ████████████░░░░░░░░   60.5%                                                                │                                    
+  │  Statistical Analysis    ███████████░░░░░░░░░   56.5%                                                                │                                    
+  │  Data Analytics          █████████░░░░░░░░░░░   43.3%                                                                │                                    
+  │  Data Engineering        ████████░░░░░░░░░░░░   41.6%                                                                │                                    
+  │  Tableau                 ████████░░░░░░░░░░░░   40.6%                                                                │                                    
+  │  Testing                 ██████░░░░░░░░░░░░░░   30.8%
+
+Predicted :
+  SQL, Python, Power BI, Tableau, Data Analysis, Statistical Analysis, A/B Testing, Data Engineering
+
+This job is with Deutsche Bank, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ+ business community. Please do not contact the recruiter directly.
+
+Position Overview
+
+Job Code: placeholder for LinkedIn job wrapping
+
+About DWS:
+
+Today, markets face a whole new set of pressures – but also a whole lot of opportunity too. Opportunity to innovate differently. Opportunity to invest responsibly. And opportunity to make change.
+
+Join us at DWS, and you can be part of an industry-leading firm with a global presence. You can lead ambitious opportunities and shape the future of investing. You can support our clients, local communities, and the environment.
+
+We're looking for creative thinkers and innovators to join us as the world continues to transform. As whole markets change, one thing remains clear; our people always work together to capture the opportunities of tomorrow.
+
+As investors on behalf of our clients, it is our role to find investment solutions. Ensuring the best possible foundation for our clients' financial future. And in return, we'll give you the support and platform to develop new skills, make an impact and work alongside some of the industry's greatest thought leaders. This is your chance to achieve your goals and lead an extraordinary career.
+
+This is your chance to invest in your future.
+
+Read more about DWS and who we are here.
+
+Team / division overview
+
+DWS Corporate Functions Technology provides technology solutions for corporate functions including Finance, Risk, ALM and AFC. This role sits within the SIMS application team, supporting a financial data warehouse that provides management KPIs, quarterly and annual reporting, and other core business outputs. The current SIMS platform consists of an Oracle database and a Java web front-end.
+
+This position is focused on the database engineering and data platform side of SIMS. It is complementary to roles focused on reporting and business-facing outputs: while the reporting role focuses more on how data is presented, consumed and used by stakeholders, this role focuses on how data is modelled, integrated, controlled, optimised and prepared for reliable reporting and downstream use.
+
+Your responsibilities –
+
+As a Database Engineer, Assistant Vice President, you will:
+
+- Design and implement database changes and interfaces to support new business requirements, including the Private Pension Reform integration.
+- Work with business analysts, reporting colleagues and stakeholders to ensure new data is correctly integrated, validated and made available for reporting consumption.
+- Maintain, enhance and optimise the current Oracle-based SIMS database application, including PL/SQL development, performance tuning and process improvements.
+- Analyse and resolve data-related business and production queries, ensuring stability, reliability and timely delivery.
+- Build a deep understanding of the existing SIMS data model, interfaces, controls and operational processes through hands-on current-state delivery.
+- Use the knowledge gained from current-state SIMS work to contribute to the design and build of the future Snowflake-based platform and microservice-oriented architecture.
+- Contribute to future-state data modelling, data lineage, data quality controls, migration approach and platform engineering patterns.
+- Maintain and enhance reporting data marts built on a Data Vault architecture.
+- Collaborate with the wider engineering team to ensure current delivery choices support the longer-term SIMS modernisation strategy
+
+We are looking for
+
+- Master's degree, or equivalent experience, in Computer Science, Business Information Technology, Engineering, Data Management or a related discipline.
+- Solid professional experience in database engineering, with deep hands-on expertise in Oracle PL/SQL and relational database development.
+- Experience designing, developing and optimising database objects, interfaces, stored procedures, data pipelines, data quality checks and performance-critical data processes.
+- Strong understanding of data modelling concepts and experience working with complex data structures, preferably in financial services or other regulated environments.
+- Experience supporting business-critical database applications, including production issue analysis, root-cause investigation, performance tuning and operational improvements.
+- Hands-on Snowflake experience is strongly desirable; we are also interested in experienced database engineers with the curiosity and capability to build deep Snowflake expertise as part of the SIMS modernisation journey.
+- Experience in one or more of the following areas would be advantageous: Data Vault, Medallion Architecture, data lineage, data quality controls, migration from legacy data platforms, cloud data platforms,
+
+monitoring and observability.
+- Ability to understand existing systems in depth and use that knowledge to contribute to future-state platform design and modernisation.
+- Strong analytical and problem-solving skills, with the ability to work through complex data, interface and platform issues in a structured way.
+- Collaborative working style, with the ability to work closely with engineers, business analysts, reporting teams and stakeholders.
+- Fluency in written and spoken English.
+- Proven ability to leverage AI tools to enhance productivity, optimise workflows to solve business problems, while applying critical judgment to ensure responsible and ethical use of data and AI outputs.
+
+Keys :
+  SQL, Data Engineering, Data Quality, Observability
+
+  │  Performance Tuning      ████████████████████  100.0%                                                                │                                    
+  │  Migration               ████████████████████  100.0%                                                                │                                    
+  │  Data Quality            ████████████████████  100.0%                                                                │                                    
+  │  SQL                     █████████████░░░░░░░   64.0%                                                                │                                    
+  │  AI/ML                   ███████████░░░░░░░░░   52.6%                                                                │                                    
+  │  Statistical Analysis    ██████████░░░░░░░░░░   49.1%                                                                │                                    
+  │  Platform Engineering    ██████████░░░░░░░░░░   48.2%                                                                │                                    
+  │  Observability           ████████░░░░░░░░░░░░   37.6%                                                                │                                    
+  │  Java                    ███████░░░░░░░░░░░░░   35.6%
+
+
+Must-Have Skills
+Strong hands-on experience in DevOps, Site Reliability Engineering (SRE), and Platform Engineering.
+Expertise in AWS Cloud Services and managing cloud-native infrastructure.
+Hands-on experience with Kubernetes for container orchestration and platform operations.
+Strong experience in building, maintaining, and enhancing CI/CD pipelines (GitLab preferred).
+Proficiency in Terraform for Infrastructure as Code (IaC) and automation.
+Experience in production support, incident triage, debugging, and root cause analysis.
+Strong knowledge of Splunk for log analysis, monitoring, troubleshooting, and observability.
+Experience supporting application and API hosting platforms in production environments.
+Strong understanding of platform reliability, scalability, performance optimization, and operational excellence.
+Ability to work effectively in a multi-vendor ecosystem with cross-functional engineering teams.
+Excellent communication and stakeholder management skills with the ability to drive discussions across Tier-2 teams, development teams, and business stakeholders.
+Good-to-Have Skills
+Experience with platform modernization and repository restructuring initiatives.
+Strong scripting and automation skills using Python, Bash, or PowerShell.
+Exposure to monitoring and observability tools beyond Splunk.
+Knowledge of container security and cloud security best practices.
+Experience working in large-scale enterprise environments with distributed teams.
+Familiarity with Agile and DevOps delivery methodologies.
+Key Responsibilities
+Maintain, monitor, and enhance CI/CD pipelines to improve deployment efficiency and platform stability.
+Manage and optimize AWS infrastructure and Kubernetes-based workloads.
+Perform production incident triage, troubleshooting, and root cause analysis using logs, metrics, and Splunk.
+Enhance and automate infrastructure using Terraform and infrastructure-as-code practices.
+Support repository restructuring and platform modernization initiatives.
+Drive platform reliability, availability, observability, and performance improvement programs.
+Collaborate closely with GCC teams, UST BFF Leads, and other engineering teams.
+Support and maintain platforms that host critical application and API services.
+Ensure operational excellence through proactive monitoring, automation, and continuous improvement initiatives.
+
+Skills
+
+CI/CD, AWS, GitLab
+
+Keys :
+ DevOps, CI/CD, Root Cause Analysis, Git, GitHub, AWS/Azure, APIs, Observability, Automation, Agile, Kubernetes, Python
+
+  │  Root Cause Analysis     ████████████████████  100.0%                                                                │                                    
+  │  Kubernetes              ████████████████████  100.0%                                                                │                                    
+  │  Debugging               ████████████████████  100.0%                                                                │                                    
+  │  Agile                   ████████████████████  100.0%                                                                │                                    
+  │  Python                  █████████████░░░░░░░   64.3%                                                                │                                    
+  │  AWS/Azure               ███████████░░░░░░░░░   56.4%                                                                │                                    
+  │  DevOps                  ██████████░░░░░░░░░░   52.0%                                                                │                                    
+  │  Platform Engineering    ██████████░░░░░░░░░░   51.9%                                                                │                                    
+  │  Security                █████████░░░░░░░░░░░   47.0%                                                                │                                    
+  │  Automation              █████████░░░░░░░░░░░   45.9%                                                                │                                    
+  │  Git                     █████████░░░░░░░░░░░   45.9%                                                                │                                    
+  │  SQL                     █████████░░░░░░░░░░░   43.3%                                                                │                                    
+  │  APIs                    ████████░░░░░░░░░░░░   41.2%                                                                │                                    
+  │  CI/CD                   ████████░░░░░░░░░░░░   39.4%                                                                │                                    
+  │  Observability           ████████░░░░░░░░░░░░   38.0% 
+
+Senior Full Stack Developer
+Not specified Full-time 7-10 years
+.NET.NET CoreAngularApache SparkAzureAzure DatabricksC#Entity FrameworkJavaScriptReactWeb API
+Job Description
+We are building a team of Full Stack Developers to design, build, and scale modern cloud applications and data pipelines. This role demands a strong balance of robust backend enterprise development (.NET), cloud-native application patterns (Azure), and modern data engineering capabilities (Databricks). The ideal candidate should have extensive experience in designing scalable enterprise applications, mentoring development teams, and driving technical excellence.
+
+In this position, you will be responsible for application development, data integration, and cloud implementation. You will collaborate closely with Security, DevOps, and Architecture teams to implement secure, automated deployment practices within CI/CD pipelines while providing technical guidance and mentoring to junior developers. Your ability to communicate effectively with stakeholders and manage project risks will be crucial to the success of our initiatives.
+
+Responsibilities
+Design, develop, and optimize scalable backend services and APIs using C# and .NET Core, alongside clean, responsive front-end interfaces.
+Develop and maintain large-scale data processing pipelines utilizing Azure Databricks (Spark/Python/Scala).
+Design, deploy, and manage cloud-native microservices using Azure App Services, Azure Functions, and API Management.
+Collaborate closely with Security, DevOps, and Architecture teams to implement secure, automated deployment practices within CI/CD pipelines while providing technical guidance and mentoring to junior developers.
+Requirements
+Experience
+
+7-10 years
+
+Full-stack ownership mindset with strong problem-solving skills and the ability to design and build scalable, maintainable enterprise solutions.
+Strong communication and stakeholder management skills to collaborate effectively with U.S.-based stakeholders, lead technical discussions, and proactively manage risks, blockers, and dependencies.
+7-10 years of hands-on experience with .NET Core, C#, Web API, Entity Framework, and enterprise application development.
+Strong hands-on experience with Azure services (Functions, Service Bus, Azure SQL, Key Vault) and cloud architecture best practices.
+Solid experience with Azure Databricks, Apache Spark, and writing optimized SQL/Python queries for large-scale data processing and analytics.
+Proficiency in modern JavaScript frameworks (Angular, React, or Vue) with experience developing enterprise-grade front-end applications.
+
+  │  Spark                   ████████████████████  100.0%                                                                │                                    
+  │  Scala                   ████████████████████  100.0%                                                                │                                    
+  │  React                   ████████████████████  100.0%                                                                │                                ▂▂  
+  │  JavaScript              ████████████████████  100.0%                                                                │                                    
+  │  Full-Stack              ████████████████████  100.0%                                                                │                                    
+  │  Data Integration        ████████████████████  100.0%                                                                │                                    
+  │  C                       ████████████████████  100.0%                                                                │                                    
+  │  .NET                    ████████████████████  100.0%                                                                │                                    
+  │  AWS/Azure               ███████████████░░░░░   73.5%                                                                │                                    
+  │  Security                ██████████████░░░░░░   71.5%                                                                │                                    
+  │  Platform Engineering    ██████████████░░░░░░   68.0%                                                                │                                    
+  │  DevOps                  ████████████░░░░░░░░   61.9%                                                                │                                    
+  │  Git                     ███████████░░░░░░░░░   53.9%                                                                │                                    
+  │  Networking              ██████████░░░░░░░░░░   51.9%                                                                │                                    
+  │  Microservices           ██████████░░░░░░░░░░   51.9%                                                                │                                    
+  │  Cloud                   ██████████░░░░░░░░░░   50.9%                                                                │                                    
+  │  Linux                   ██████████░░░░░░░░░░   50.4%                                                                │                                    
+  │  Python                  ██████████░░░░░░░░░░   50.2%                                                                │                                    
+  │  CI/CD                   █████████░░░░░░░░░░░   45.2%                                                                │                                    
+  │  Observability           █████████░░░░░░░░░░░   44.5%
+
+Role: Salesforce CPQ QA Engineer (Playwright Automation)
+
+
+Hiring location: Bangalore, Hyderabad, Chennai, Pune, Noida, Kochi, Trivandrum
+
+
+Experience range: 5 – 7 Years
+
+Must-have skills
+
+Playwright automation: designing, developing, and maintaining automated test scripts
+Functional, regression, and end-to-end testing of Salesforce CPQ applications
+CPQ workflow validation: product configuration, product rules, pricing rules, discounting, quote generation, and approvals
+Quote-to-order process validation and downstream integration testing
+API testing and validation of Salesforce and external system integrations
+Defect identification, troubleshooting, and reporting
+Automation of complex business scenarios across Salesforce CRM and CPQ
+Translating requirements from developers, BAs, and functional consultants into test scenarios
+Integrating automated test suites into CI/CD pipelines
+Maintaining test documentation, automation frameworks, and execution reports
+
+Skills
+
+API Testing, Defect Tracking, Playwright, Functional Testing
+
+
+About UST
+UST is a global digital transformation solutions provider. For more than 20 years, UST has worked side by side with the world’s best companies to make a real impact through transformation. Powered by technology, inspired by people and led by purpose, UST partners with their clients from design to operation. With deep domain expertise and a future-proof philosophy, UST embeds innovation and agility into their clients’ organizations. With over 30,000 employees in 30 countries, UST builds for boundless impact—touching billions of lives in the process.
+
+  │  Playwright              ████████████████████  100.0%                                                                │                                    
+  │  Integrations            ████████████████████  100.0%                                                                │                                    
+  │  Documentation           ████████████████████  100.0%                                                                │                                    
+  │  Digital Transformation  ████████████████████  100.0%                                                                │                                    
+  │  CRM                     ████████████████████  100.0%                                                                │                                    
+  │  Configuration           ████████████████████  100.0%                                                                │                                    
+  │  Automation              ████████████████████  100.0%                                                                │                                    
+  │  SQL                     ████████████░░░░░░░░   61.7%                                                                │                                    
+  │  AI/ML                   ███████████░░░░░░░░░   53.7%                                                                │                                    
+  │  Testing                 ██████████░░░░░░░░░░   49.4%                                                                │                                    
+  │  Salesforce              ████████░░░░░░░░░░░░   40.0%                                                                │                                    
+  │  CI/CD                   ████████░░░░░░░░░░░░   38.8% 
+
+
+
+We are looking for an experienced Lead Business Analyst to support the ongoing development, enhancement, and operational evolution of the client platform. The ideal candidate should have strong business analysis capabilities, experience working with enterprise applications, and the ability to operate effectively within an agile engineering environment.
+Business & Functional Analysis
+
+Understand the Client platform, its business objectives, functional capabilities, workflows, and underlying business processes.
+Engage with Client stakeholders to understand business needs, challenges, and enhancement requests.
+Analyse existing business processes and identify opportunities for process improvements and platform enhancements.
+Translate business requirements into clear functional specifications and actionable development requirements.
+
+Requirement & Product Management
+
+Develop and maintain Business Requirement Documents (BRDs), Functional Requirement Documents (FRDs), user stories, use cases, and acceptance criteria.
+Maintain and prioritize the product backlog in collaboration with relevant stakeholders.
+Break down complex business requirements into manageable development tasks.
+Identify requirement gaps, dependencies, assumptions, and potential risks.
+Support change request analysis and impact assessments
+
+Work closely with solution architects, technical leads, developers, and QA engineers to clarify business requirements.
+Ensure business requirements are properly understood before development begins.
+Support developers during implementation by providing timely clarifications and resolving functional ambiguities.
+Testing & Quality Assurance
+
+Define business scenarios,test conditions, and acceptance criteria.
+Review test cases to ensure adequate coverage of business requirements.
+Coordinate with QA teams during functional testing, regression testing, and UAT.
+Validate delivered features against business expectations.
+Support business sign-off for completed enhancements and releases.
+
+Analyse business use cases involving AI-enabled workflows and intelligent automation.
+Work with technical teams to translate AI-related business requirements into functional specifications.
+Help define expected outcomes, business rules, exception scenarios, and human validation requirements for AI-enabled capabilities.
+Maintain functional documentation, business workflows, process maps, and product knowledge repositories.
+Document existing platform functionality, integrations, dependencies, and business rules.
+Support knowledge transfer to Client's internal technology and business teams.
+Contribute to reducing dependency on external technology partners through effective knowledge management.
+
+Stakeholder Management & Communication
+Act as the primary functional coordination point between business stakeholders and the engineering team.
+Facilitate requirement reviews, sprint discussions, backlog refinement, and functional walkthroughs.
+
+Communicate requirement changes, delivery dependencies, and functional risks proactively.
+8–12 years of experience in Business Analysis, preferably in enterprise application development or product engineering environments.
+
+- Strong experience in requirement elicitation, functional analysis, and documentation.
+- Hands-on experience creating BRDs, FRDs, user stories, use cases, and acceptance criteria.
+- Experience working with Agile/Scrum development teams.
+- Strong understanding of software development lifecycle (SDLC).
+- Experience with enterprise applications, business workflows, integrations, and application enhancements.
+- Experience coordinating with developers, architects, QA teams, and business stakeholders.
+- Familiarity with Jira, Azure DevOps, Confluence, or similar requirement and project management tools.
+- Excellent analytical, problem-solving, communication, and stakeholder management skills.
+- Ability to understand technical concepts and translate them into business-friendly language.
+
+Experience working on AI-enabled enterprise applications or platforms.
+Understanding of Generative AI, Agentic AI, intelligent automation, and AI-driven business workflows.
+Experience supporting platform modernization, application transformation, or technology migration initiatives.
+Exposure to API integrations, cloud-based applications, and enterprise system architecture.
+Experience working with US-based clients and distributed engineering teams.
+Experience in qualified services, accounting, financial services, or similar business domains would be an advantage. 
+
+  │  System Architecture     ████████████████████  100.0%                                                                │                                    
+  │  Migration               ████████████████████  100.0%                                                                │                                    
+  │  Integrations            ████████████████████  100.0%                                                                │                                    
+  │  Documentation           ████████████████████  100.0%                                                                │                                    
+  │  Agentic AI              ████████████████████  100.0%                                                                │                                    
+  │  Accounting              ████████████████████  100.0%                                                                │                                    
+  │  SQL                     ████████████░░░░░░░░   59.2%                                                                │                                    
+  │  AI/ML                   ██████████░░░░░░░░░░   50.5%                                                                │                                    
+  │  Statistical Analysis    ████████░░░░░░░░░░░░   41.2%                                                                │                                    
+  │  Automation              ███████░░░░░░░░░░░░░   36.0%                                                                │                                    
+  │  DevOps                  ███████░░░░░░░░░░░░░   33.5%                                                                │                                    
+  │  Testing                 ██████░░░░░░░░░░░░░░   31.7%
+
+Mobile Application Developer (Android & iOS)
+
+Company: Junu Bullion
+Website: https://junubullion.com
+Location: India (Remote / Hybrid)
+Salary: ₹15,000 per month
+Experience Required: Minimum 1 Year
+
+About Junu Bullion
+
+Junu Bullion is a growing bullion business with operations in Canada and Singapore. We are looking for a Mobile Application Developer to help build and maintain Android and iOS applications for our expanding digital services.
+
+Key responsibilities.
+
+Mobile app development: design, build and maintain the iOS and Android app using a native (Swift/Kotlin) or cross platform (e.g. React Native or Flutter) approach, with clean, maintainable, well structured code.
+API integration and offline behaviour: integrate with backend services and APIs; handle state, caching, connectivity loss and synchronisation gracefully on mobile.
+Mobile security and privacy: implement secure authentication, secure local storage, certificate handling and privacy respecting data handling appropriate to sensitive data, including platform permission models.
+Notifications and device features: implement push notifications and relevant device capabilities, including any safety/escalation flows surfaced to end users, with care and reliability.
+Performance and stability: optimise app performance, battery and memory use; monitor and reduce crashes; maintain stability across devices and OS versions.
+Store release management: prepare and manage App Store and Play Store submissions, store policy compliance, versioning, staged rollouts and update adoption.
+Quality: write tests, participate in code review, and support mobile issues through to resolution in production.
+Collaboration: work with design, product and backend to shape mobile appropriate experiences and flag platform specific constraints.
+Required skills and experience.
+
+Strong hands on mobile development native (Swift and/or Kotlin) or cross platform (React Native or Flutter) with shipped apps on the App Store and/or Play Store.
+Solid API integration, mobile state management, and handling of offline/poor-connectivity scenarios.
+Good grasp of mobile security and privacy: secure storage, authentication, permissions and platform privacy requirements.
+Experience with the full release cycle, including store submission, compliance and staged rollout.
+Performance, crash monitoring and stability discipline across devices and OS versions.
+Comfortable in a multi-tenant, role and consent aware, data sensitive product context.
+Desirable. Both iOS and Android depth; push notification and deep linking experience; experience building apps used by children or families and the associated safety/privacy considerations; familiarity with mobile CI/CD and crash/analytics tooling; exposure to a regulated or safeguarding sensitive domain; awareness of SOC 2 / ISO 27001 expectations as they touch mobile data handling.
+
+Experience: 2-3 years.
+
+How to Apply
+
+Submit your resume.
+
+Website: https://junubullion.com
+
+Job Type: Full-time
+
+Pay: ₹20,000.00 per month
+
+Benefits:
+
+Work from home
+Work Location: In person
+
+  │  Swift                   ████████████████████  100.0%                                                                │                                    
+  │  React                   ████████████████████  100.0%                                                                │                                    
+  │  Privacy                 ████████████████████  100.0%                                                                │                                    
+  │  Mobile Development      ████████████████████  100.0%                                                                │                                    
+  │  Kotlin                  ████████████████████  100.0%                                                                │                                    
+  │  Flutter                 ████████████████████  100.0%                                                                │                                    
+  │  SQL                     ████████████░░░░░░░░   62.0%                                                                │                                    
+  │  Ios                     ███████████░░░░░░░░░   56.2%                                                                │                                    
+  │  CI/CD                   ███████████░░░░░░░░░   54.2%                                                                │                                    
+  │  Android                 ███████████░░░░░░░░░   53.9%                                                                │                                    
+  │  AI/ML                   ██████████░░░░░░░░░░   51.7%                                                                │                                    
+  │  UX Design               ██████████░░░░░░░░░░   51.6%                                                                │                                    
+  │  Statistical Analysis    ██████████░░░░░░░░░░   48.9%                                                                │                                    
+  │  Security                █████████░░░░░░░░░░░   47.1%                                                                │                                    
+  │  APIs                    █████████░░░░░░░░░░░   46.4%
+
+This role ensures cybersecurity efforts are not only executed effectively, but also measurable, traceable, and defensible. The Cyber Security Analyst will help structure and maintain the processes, data, and documentation required to support security operations, risk and remediation tracking, control validation, and compliance readiness.
+
+
+The analyst will work across engineering, operations, OT and IT security teams, and regulatory and compliance stakeholders to maintain asset and system visibility, support security reviews and assessments, validate security controls, track vulnerabilities and remediation activities, and ensure documentation and reporting are audit-ready and reliable.
+
+
+Success in this role will be demonstrated through accurate and accessible asset inventory and system data, consistent and repeatable security processes, effective tracking of risks and vulnerabilities through closure, verified and defensible security controls, and reliable, audit-ready documentation and reporting.
+
+
+Organize and maintain asset and system visibility.
+
+Coordinate and support internal audits, external assessments, and third-party security reviews.
+
+Support administration of OT security platforms.
+
+Validate and test that security controls are implemented and operating as intended.
+
+Develop reporting and dashboards to provide insight into risk and compliance posture.
+
+Coordinate cybersecurity processes across engineering, operations, and security teams.
+
+Participate in risk assessments for new or evolving technologies, systems, and third-party services.
+
+Track the progress of security reviews, vulnerability remediation, and configuration and change activities.
+
+Ensure defined processes, including risk assessments, approvals, and reviews, are consistently followed.
+
+Coordinate security reviews, remediation efforts, and assurance activities.
+
+Identify gaps in workflows and contribute to process improvements.
+
+Maintain and support accurate inventory of OT and digital assets across environments.
+
+Organize system-level information, including ownership, network relationships, and configuration baselines.
+
+Support configuration monitoring efforts by identifying and validating changes within control systems.
+
+Administer and support OT security platforms used for asset visibility, configuration monitoring, vulnerability management, and threat detection.
+
+Assist with tuning and improving platform outputs to reduce noise and improve usability.
+
+Monitor and report on ongoing compliance with internal standards and external frameworks.
+
+Identify, assess, and track vulnerabilities through remediation.
+
+Support incident response activities by organizing information, tracking actions, and assisting coordination.
+
+Validate that remediation actions are completed and effective.
+
+Develop and maintain dashboards and reports related to asset visibility, vulnerability status, configuration changes, control effectiveness, and compliance posture.
+
+Track and report control gaps, deficiencies, and remediation status to support assurance and audit readiness.
+
+Support audit, compliance, and assurance activities by maintaining documentation, organizing and maintaining evidence, supporting control walkthroughs and documentation, and tracking requirements aligned with frameworks such as NIST, ISO 27001, NERC CIP, or similar.
+
+Provide clear, structured reporting to stakeholders and leadership.
+
+Develop and maintain Standard Operating Procedures (SOPs), process documentation, security guidelines, and internal standards.
+
+Ensure documentation is consistent, current, and aligned across teams.
+
+Support enforcement and adoption of security policies and standards across teams.
+
+Work closely with engineering and product teams, operations and field personnel, OT and IT security teams, and regulatory and compliance stakeholders.
+
+Facilitate communication and ensure alignment between technical teams and security processes.
+
+Bachelor’s Degree or equivalent education in Computer Science, Information Systems, Information Security, or another Information Technology-related field.
+
+3–7 years of experience in OT cybersecurity, IT security, GRC, or operational environments.
+
+Experience in industrial, energy, or regulated environments preferred.
+
+Experience supporting OT security programs in regulated environments is preferred.
+
+Exposure to audit processes and compliance reporting is preferred.
+
+Familiarity with additional OT monitoring or detection tools is preferred.
+
+Experience in energy, utilities, or oil & gas sectors is preferred.
+
+  │  Documentation           ████████████████████  100.0%                                                                │                                    
+  │  Configuration           ████████████████████  100.0%                                                                │                                    
+  │  Security                ███████████░░░░░░░░░   54.1%                                                                │                                    
+  │  Governance              ██████████░░░░░░░░░░   52.1%                                                                │                                    
+  │  SQL                     █████████░░░░░░░░░░░   47.4%                                                                │                                    
+  │  AI/ML                   █████████░░░░░░░░░░░   45.3%  
+
+Vieroots is a pioneering health-tech and wellness company specializing in personalized, genomics-driven preventive healthcare. By combining epigenetic lifestyle modifications (EPLIMO) with targeted nutritional supplementation, we empower individuals to optimize their healthspan and prevent lifestyle diseases. We are looking for an entrepreneurial, end-to-end Product Manager to spearhead the entire product lifecycle for our Nutraceuticals Division.Role OverviewThe Product Manager – Nutraceuticals will own the vision, strategy, formulation roadmap, launch, and lifecycle management of Vieroots’ nutritional supplement portfolio. You will act as the central bridge between our scientific/genomics team, R&D partners, regulatory affairs, supply chain, and marketing/sales teams—taking concepts from scientific insight to commercially successful, high-efficacy products. Key Responsibilities* Product Strategy & Roadmap: Define and execute the multi-year product roadmap for the nutraceuticals division, aligning product launches with Vieroots’ personalized genomics and epigenetic recommendations.* End-to-End Product Development: Lead the full product development lifecycle (NPD)—from ideation, market research, and ingredient sourcing to formulation, stability testing, packaging design, and commercial scale-up.* Scientific & R&D Collaboration: Partner closely with in-house geneticists, nutritionists, and external R&D labs/contract manufacturers (CDMOs) to develop evidence-based, bioavailable, and differentiated formulations.* Regulatory & Quality Compliance: Ensure all formulations, claims, labels, and manufacturing processes strictly comply with FSSAI guidelines and relevant international nutraceutical standards (e.g., GMP, ISO, USFDA norms where applicable).* Vendor & Supply Chain Coordination: Identify, evaluate, and onboard contract manufacturers and raw ingredient suppliers; oversee cost optimization, COGS management, and vendor quality audits.* Go-To-Market (GTM) & Positioning: Craft compelling product positioning, value propositions, and scientific dossiers; collaborate with marketing, digital, and sales teams to drive product launches, medical/practitioner education, and customer adoption.* Lifecycle & P&L Management: Monitor post-launch performance, customer feedback, clinical efficacy data, and unit economics; drive product iterations, line extensions, and SKU rationalization. Qualifications & Experience* Education: Bachelor’s or Master’s degree in Pharmacy (B.Pharm / M.Pharm), Food Technology, Biotechnology, Nutrition, Life Sciences, or a related field. An MBA in Product Management or Marketing is a strong plus.* Experience: 2–5 years of experience in product management, new product development (NPD), or brand management within the nutraceutical, dietary supplements, functional foods, or consumer healthcare/pharma industries.* Domain Expertise: Proven track record of taking nutraceutical or OTC health products from concept to market launch. Deep familiarity with FSSAI nutraceutical regulations, ingredient bioavailability, and formulation challenges.* Analytical & Commercial Acumen: Strong understanding of pricing strategy, COGS, margin optimization, and market trend analysis.* Soft Skills: Exceptional cross-functional leadership, project management, and communication skills—capable of translating complex scientific/genomic concepts into clear consumer benefits. Preferred Qualifications* Prior experience working in personalized nutrition, preventative healthcare, or direct-to-consumer (D2C) wellness brands.* Familiarity with nutrigenomics, epigenetics, or metabolic health supplements. What We Offer* Opportunity to shape the product portfolio of a fast-growing, science-first personalized wellness brand.* High autonomy and end-to-end ownership across R&D, operations, and commercial strategy.* Collaborative, innovation-driven work culture with competitive compensation and growth opportunities.
+
+  │  Supply Chain            ████████████████████  100.0%                                                                │                                    
+  │  Research                ████████████████████  100.0%                                                                │                                    
+  │  R                       ████████████████████  100.0%                                                                │                                    
+  │  Product Strategy        ████████████████████  100.0%                                                                │                                    
+  │  Product Development     ████████████████████  100.0%                                                                │                                    
+  │  Market Research         ████████████████████  100.0%                                                                │                                    
+  │  Cost Optimization       ████████████████████  100.0%                                                                │                                    
+  │  Statistical Analysis    █████████████░░░░░░░   67.5%                                                                │                                    
+  │  SQL                     █████████████░░░░░░░   67.3%                                                                │                                    
+  │  AI/ML                   ████████████░░░░░░░░   60.7%                                                                │                                    
+  │  Go                      ████████░░░░░░░░░░░░   42.0%                                                                │                                    
+  │  Testing                 ███████░░░░░░░░░░░░░   35.3%
+
+We are seeking a highly experienced, hands-on Senior UI/UX Designer who combines deep foundational mastery in User Experience (UX) strategy and Visual Design (UI) with practical, real-world proficiency in modern AI technologies. You will own the complete design lifecycle, from user research, information architecture, and wireframing to crafting pixel-perfect, high-impact visual interfaces and scalable design systems. Crucially, you will leverage AI-powered workflows across every phase of design to reduce effective working hours, accelerate turnaround times, and elevate creative output without compromising craft or usability.
+
+Key Responsibilities:
+End-to-End UX Ownership: Lead discovery, user research, persona definition, journey mapping, information architecture, and task flows that solve complex business problems with clarity and intuition.
+High-Impact Visual &
+UI Execution: Translate wireframes into polished, visually compelling interfaces with strong command over typography, color theory, spacing, visual hierarchy, micro-interactions, and responsive layouts.
+AI-Accelerated Design Delivery: Actively integrate generative and workflow AI tools into daily tasks including research synthesis, rapid concept exploration, copywriting, asset generation, and interactive prototyping, to significantly compress design turnaround times.
+Design Systems &
+Component Architecture: Build, maintain, and scale structured Figma component libraries, design tokens, and documentation that streamline collaboration and developer handoff.
+Interactive Prototyping &
+Validation: Create high-fidelity, clickable prototypes to validate concepts with stakeholders and end users early, iterating rapidly based on structured feedback.
+Cross-Functional Collaboration: Partner closely with Product Managers, Engineering teams, and UX Leadership to align on requirements, communicate design rationale clearly, and ensure accurate implementation
+Skills &
+Experience
+Proven UI/UX Experience: 5+ years of demonstrated hands-on experience designing complex web, enterprise, and mobile applications with a portfolio showcasing strong UX problem-solving alongside refined visual aesthetics.
+Deep Visual &
+UX Fundamentals: Exceptional understanding of human-centered design principles, usability heuristics, accessibility (WCAG), layout grids, visual hierarchy, and modern UI trends.
+Hands-On AI Workflow Proficiency: Real-time, practical experience using AI tools (such as Figma AI features, ChatGPT/Claude for UX research & content, Midjourney/visual generators, and AI prototyping tools like Lovable, v0, or Relume) to cut manual effort and deliver faster.
+Mastery of Figma: Expert-level proficiency in Figma, including Auto Layout, variants, variables, interactive prototyping, and developer inspection workflows.
+Analytical &
+Systems Thinking: Ability to look beyond isolated screens to understand end-to-end user journeys, edge cases, and operational workflows.
+Communication &
+Ownership: Strong verbal and written communication skills with the ability to articulate design decisions, manage deadlines proactively, and take full ownership of deliverables.
+Measurable Speed &
+Efficiency: Noticeably faster turnaround from initial brief to high-fidelity prototype through smart adoption of AI tools and reusable design patterns.
+Elevated Visual &
+Functional Quality: Interfaces that feel intuitive, cohesive, and visually polished, requiring minimal rework during internal design reviews and QA.
+Proactive Execution: Clear communication on timelines, early escalation of blockers, and seamless collaboration across design and engineering teams.
+
+  │  Documentation           ████████████████████  100.0%                                                                │                                    
+  │  Cross-Functional Colla  ████████████████████  100.0%                                                                │                                    
+  │  Copywriting             ████████████████████  100.0%                                                                │                                    
+  │  Accessibility           ████████████████████  100.0%                                                                │                                    
+  │  UI/UX                   ██████████░░░░░░░░░░   50.5%                                                                │                                    
+  │  AI Tooling              ███████░░░░░░░░░░░░░   36.9%   
+
+Accountant fresher
+
+Company: Meridian Group of Companies
+Job Location: Thiruvananthapuram, Keralam, India
+Employment Type: Full-time
+Experience Required: 0 years (freshers eligible)
+Salary: 12K15K a month
+
+Hiring: Accountant
+
+Experience: Freshers
+
+Job Description
+
+We are looking for a motivated and detail-oriented Accountant to assist with daily accounting activities, financial records, and documentation.
+
+Key Responsibilities;
+
+ Maintain day-to-day accounting transactions.
+ Prepare invoices, bills, and payment vouchers.
+ Maintain financial records and ledgers.
+ Assist with accounts payable and receivable.
+ Support bank reconciliation activities.
+ Maintain GST and TDS-related documentation.
+ Assist in preparing financial reports.
+ Ensure accuracy in financial data entry.
+
+Requirements;
+
+ B.Com or Bachelor's Degree in Commerce / Accounting.
+ Basic knowledge of accounting principles.
+ Knowledge of Tally and MS Excel.
+ Basic understanding of GST and TDS.Good numerical and analytical skills.
+ Attention to detail and willingness to learn.
+ Good communication and organizational skills.
+
+Interested candidates please Share your updated cv/resume to hidden_mobileor to hidden_email,hidden_email.
+
+Compensation: 12,000.00 - 15,000.00 per month
+
+Work Location: In person .
+
+  │  Tally                   ████████████████████  100.0%                                                                │                                    
+  │  Gst                     ████████████████████  100.0%                                                                │                                    
+  │  Documentation           ████████████████████  100.0%                                                                │                                    
+  │  Analytical Skills       ████████████████████  100.0%                                                                │                                    
+  │  Accounting              ████████████████████  100.0%                                                                │                                    
+  │  SQL                     ████████████████░░░░   81.2%                                                                │                                    
+  │  AI/ML                   ████████████████░░░░   78.8%                                                                │                                    
+  │  Statistical Analysis    ███████████████░░░░░   76.6%
+
+Planify is seeking a highly skilled Financial Analyst to support strategic decision-making through in-depth financial analysis. The role includes preparing detailed financial models and forecasts, assessing investment opportunities and their risks and returns, and contributing to financial planning and budgeting with cross-functional teams.
+
+Applicants must have completed CFA Level 3 and bring 5–8 years of relevant experience, with strong analytical, communication and presentation skills.
+
+Qualifications
+Completed CFA Level 3.
+Minimum of 5–8 years of experience in financial analysis or a related field.
+Strong analytical skills and attention to detail.
+Proficiency in financial modeling and data analysis tools.
+Excellent communication and presentation skills.
+Ability to work independently and as part of a team.
+Responsibilities
+Conduct in-depth financial analysis to support strategic decision-making.
+Prepare detailed financial models and forecasts.
+Analyze investment opportunities and assess their potential risks and returns.
+Collaborate with cross-functional teams on financial planning and budgeting.
+Present findings and recommendations to senior management.
+Monitor market trends and economic conditions for investment strategy insights.
+Ensure compliance with regulatory requirements and internal policies.
+
+  │  Financial Modeling      ████████████████████  100.0%                                                                │                                    
+  │  Financial Analysis      ████████████████████  100.0%                                                                │                                    
+  │  Data Analysis Tools     ████████████████████  100.0%                                                                │                                    
+  │  Budgeting               ████████████████████  100.0%                                                                │                                    
+  │  Analytical Skills       ████████████████████  100.0%                                                                │                                    
+  │  SQL                     ███████████████░░░░░   75.0%                                                                │                                    
+  │  AI/ML                   ██████████████░░░░░░   72.1%                                                                │                                    
+  │  Statistical Analysis    █████████████░░░░░░░   64.0%
+
+The HR Generalist will be responsible for overseeing and managing the HR functions within the organization. This includes manpower planning, recruitments, IR, performance appraisal, benefits and compensation administration, compliance with labour laws and statutory provisions, and fostering a positive organizational culture. This role collaborates closely with leadership to align HR strategies with organizational goals and ensure that employee needs are met.
+
+Key Responsibilities:
+
+Recruitment & Talent Acquisition
+
+Lead the recruitment process including identifying and finalizing the sources of recruitment, sourcing candidates, conducting interviews, and managing the selection process.
+Build and maintain a strong talent pipeline for current and future hiring needs.
+Collaborate with department heads to understand staffing requirements and define job descriptions.
+Employee On-boarding:
+
+Oversee the on-boarding process for new employees to ensure they are properly introduced to the company culture, policies, and procedures.
+Conduct new hire orientations and ensure smooth transitions for employees.
+Employee Relations:
+
+Act as a point of contact for employee concerns, addressing issues and providing solutions to improve overall employee satisfaction.
+Foster positive employee relations and resolve conflicts through mediation or problem-solving.
+Ensure a work environment that is respectful, inclusive, and free of discrimination or harassment.
+Performance Management:
+
+Develop and implement performance appraisal systems.
+Assist in setting performance standards and ensure ongoing monitoring and feedback.
+Support Team Leads in performance improvement plans and coaching.
+Training & Development:
+
+Identify training needs and coordinate learning and development programs to enhance employee skills and career growth.
+Foster a culture of continuous improvement by promoting training opportunities for employees.
+Compensation & Benefits:
+
+Administer employee compensation and benefits programs, ensuring that they are competitive, compliant, and aligned with industry standards.
+Work with external vendors to manage employee benefits such as health insurance, retirement plans, etc.
+Compliance & Legal:
+
+Ensure compliance with all local, state, and federal employment laws and regulations.
+Maintain employee records in compliance with legal requirements and internal policies.
+Advise management on HR policies and changes to employment law.
+HR Strategy & Planning:
+
+Collaborate with leadership to create and implement HR strategies that align with the overall business goals.
+Analyse HR metrics to improve organizational effectiveness and drive employee engagement.
+Maintaining organizational structure, policies and procedures.
+_ Employee Engagement & Culture:_
+
+Organize employee engagement initiatives such as surveys, recognition programs, and team-building events.
+Promote a positive organizational culture by embodying company values and encouraging teamwork.
+HR Systems & Reporting:
+
+Maintain HR information systems (HRIS) and ensure accurate record-keeping.
+Generate HR reports and analyse trends to make informed decisions and improvements.
+Required Skills & Qualifications:
+
+Bachelor’s degree in human resources, Business Administration, or a related field (master’s preferred)
+1+ years of experience in HR management or a similar role.
+Strong knowledge of HR practices, labour laws, and regulations.
+Excellent communication, interpersonal, and problem-solving skills.
+Proven ability to handle confidential and sensitive information with discretion.
+Strong organizational and time-management skills.
+Ability to work independently and as part of a team.
+Experience in implementing HR initiatives and managing change in a fast-paced environment.
+Knowledge of compensation analysis and bench marking.
+Conflict resolution and mediation skills.
+Job Type: Full-time
+
+Work Location: In person
+
+Pay: ₹15,000.00 - ₹30,000.00 per month
+
+  │  Training                ████████████████████  100.0%                                                                │                                    
+  │  Surveys                 ████████████████████  100.0%                                                                │                                    
+  │  Interviews              ████████████████████  100.0%                                                                │                                    
+  │  Hris                    ████████████████████  100.0%                                                                │                                    
+  │  SQL                     ███████████████░░░░░   73.6%                                                                │                                    
+  │  AI/ML                   ██████████████░░░░░░   70.2%                                                                │                                    
+  │  Statistical Analysis    █████████████░░░░░░░   67.4%
+
+Digital Marketing Specialist  SEO & Organic Growth
+Full Time Onsite Active Posting IBO-E4hidden_mobile
+
+Digital Marketing Specialist  SEO & Organic Growth at iBoson Innovations
+
+Technopark, Trivandrum Onsite Full Time 1 day ago
+
+Role Overview
+Develop and execute digital marketing strategies focused on organic growth and brand visibility. Plan and manage SEO activities, including technical, on-page, and off-page optimization. Develop AEO and GEO strategies to improve brand visibility across AI-powered search platforms. Conduct keyword research, competitor analysis, and market research. Plan and execute content marketing strategies for websites, blogs, and landing pages. Manage social media marketing activities across LinkedIn, Instagram, Facebook, X, and other platforms. Identify opportunities to improve organic traffic, engagement, and lead generation. Optimize website content for search engines, AI search platforms, and user search intent. Monitor website performance using Google Analytics 4 and Google Search Console. Plan and execute digital campaigns to promote company products and services. Analyze campaign performance and prepare regular marketing reports. Coordinate with content, design, and development teams. Stay updated with digital marketing trends, search engine updates, and AI-driven marketing strategies.
+
+Key Requirements
+Minimum 4 years of experience in digital marketing. Experience in SaaS or technology product marketing. Knowledge of Google Ads and Meta Ads. Experience with email marketing and marketing automation. Understanding of conversion rate optimization and growth marketing.
+
+  │  Social Media Marketing  ████████████████████  100.0%                                                                │                                    
+  │  Meta Ads                ████████████████████  100.0%                                                                │                                ▃▃  
+  │  Marketing Automation    ████████████████████  100.0%                                                                │                                    
+  │  Market Research         ████████████████████  100.0%                                                                │                                    
+  │  Google Ads              ████████████████████  100.0%                                                                │                                    
+  │  Email Marketing         ████████████████████  100.0%                                                                │                                    
+  │  Digital Marketing       ████████████████████  100.0%                                                                │                                    
+  │  Content Marketing       ████████████████████  100.0%                                                                │                                    
+  │  Competitor Analysis     ████████████████████  100.0%                                                                │                                    
+  │  Aeo                     ████████████████████  100.0%                                                                │                                    
+  │  SEO                     █████████████████░░░   85.5%                                                                │                                    
+  │  AI/ML                   ████████████████░░░░   80.0%                                                                │                                    
+  │  Google Analytics        ████████████████░░░░   77.6%                                                                │                                    
+  │  SQL                     ███████████████░░░░░   76.8%                                                                │                                    
+  │  Statistical Analysis    ███████████████░░░░░   76.3%                                                                │                                    
+  │  Keyword Research        ███████████████░░░░░   73.5%                                                                │                                    
+  │  Off-Page Optimization   ██████████████░░░░░░   70.2%                                                                │                                    
+  │  HTML                    ████████████░░░░░░░░   59.6%                                                                │                                    
+  │  CSS                     ██████████░░░░░░░░░░   50.4%                                                                │                                    
+  │  SaaS                    █████████░░░░░░░░░░░   43.1%
+
+We are looking for a versatile Bilingual Academic & Digital Content Writer (English & Malayalam) to join our Digital Team. You will be responsible for creating, adapting, and optimizing university-level educational and web content across both languages. The ideal candidate combines strong higher-education subject comprehension with modern digital writing skills—translating dense academic topics into engaging, easy-to-digest digital formats for university students.
+
+Key Responsibilities
+
+Bilingual Digital Content Creation: Research, write, and edit high-quality, university-level articles, study guides, e-learning modules, and web copy in both English and Malayalam.
+Scriptwriting & Multimedia Content: Write clear, engaging scripts for educational videos, recorded lectures, explainer animations, and audio modules in both languages.
+Translation & Localization: Translate and localize academic materials between English and Malayalam, ensuring technical accuracy using standard academic terminology (aligned with UGC / Kerala Bhasha Institute standards) without sounding overly literal.
+SEO & Web Optimization: Write SEO-friendly blog posts, course descriptions, and landing page copy to boost organic reach and student engagement across university portals and digital platforms.
+Social Media & Campaign Copy: Collaborate with the digital marketing and design teams to craft crisp, informative copy for social media posts, carousels, newsletters, and student outreach campaigns.
+LMS & CMS Management: Format, upload, and manage bilingual content on Learning Management Systems (LMS) and Content Management Systems (CMS like WordPress).
+Required Qualifications & Skills
+
+Education: Bachelor’s or Master’s degree in English, Malayalam, Journalism, Mass Communication, or a relevant university discipline (Arts, Science, Commerce, Humanities).
+Bilingual Proficiency: Exceptional writing, editing, and proofreading skills in both English and Malayalam, with the ability to switch seamlessly between formal academic tones and conversational digital tones.
+Technical & Typing Skills: Fast, accurate Malayalam Unicode typing (Inscript / phonetic tools) alongside strong proficiency in Google Workspace and MS Office.
+Digital & SEO Knowledge: Solid understanding of basic SEO best practices, keyword research, readability formatting (headings, bullet points, meta descriptions), and digital storytelling.
+Collaboration: Ability to work closely with Subject Matter Experts (SMEs), video editors, graphic designers, and SEO specialists to meet publishing deadlines.
+Pay: ₹25,000.00 - ₹45,000.00 per month
+
+  │  Digital Marketing       ████████████████████  100.0%                                                                │                                    
+  │  SQL                     ████████████████░░░░   78.2%                                                                │                                    
+  │  Statistical Analysis    ███████████████░░░░░   77.4%                                                                │                                    
+  │  AI/ML                   ███████████████░░░░░   75.6%                                                                │                                    
+  │  Content Management Sys  █████████░░░░░░░░░░░   44.5%                                                                │                                    
+  │  UI/UX                   ████████░░░░░░░░░░░░   41.5%                                                                │                                    
+  │  SEO                     ████████░░░░░░░░░░░░   41.4%
+
+Customer Service Agent Thiruvananthapuram
+
+Company: GSEC INTERNATIONAL
+Job Location: Thiruvananthapuram, Keralam, India
+Employment Type: Full-time
+
+Company Description
+
+GSEC INTERNATIONAL LIMITED is a United Kingdombased company headquartered at 1 Wyecliffe Terrace Bath Street, Hereford. The organization operates in a qualified, customer-focused environment and values reliable, high-quality service delivery. Team members work with international stakeholders and are encouraged to contribute to continuous improvement of processes and customer interactions.
+
+The company offers opportunities for growth and development in a structured, supportive setting. Joining GSEC INTERNATIONAL LIMITED means being part of a team that prioritizes professionalism, accountability, and strong client relationships.
+
+About the Role
+
+Role Description This is a full time, in office Customer Service Agent role based in Thiruvananthapuram.
+
+Job Description
+
+The Customer Service
+
+Agent will handle incoming customer inquiries via phone, email, and other channels, providing timely and accurate information. The role includes resolving issues, logging interactions in the system, and following up to ensure customer satisfaction. The agent will collaborate with internal teams to address complex requests, escalate concerns when necessary, and maintain clear documentation of all cases. Day-to-day responsibilities also involve adhering to service standards, meeting performance targets, and contributing feedback to improve the overall customer experience.
+
+Qualifications
+
+ Candidates should possess skills in Customer Service and Customer Support, including handling inquiries and resolving issues effectively.
+ Candidates should possess skills related to Customer Experience and Customer Satisfaction, focusing on building positive, long-term relationships.
+ Candidates should be capable of working as Customer Service Representatives, managing multiple channels and maintaining professional communication.
+ Robust verbal and written communication skills in English and relevant local languages.
+ Ability to work on-site in Thiruvananthapuram, handle high volumes of interactions, and remain calm under pressure.
+ Basic computer literacy, familiarity with CRM or ticketing systems, and accurate data entry skills.
+ Previous experience in a customer-facing role is preferred; experience with international clients is an advantage.
+ Minimum of a high school diploma; a degree in business, communications, or a related field is beneficial. .
+Industry
+
+  │  Documentation           ████████████████████  100.0%                                                                │                                    
+  │  Customer Support        ████████████████████  100.0%                                                                │                                    
+  │  Customer Service        ████████████████████  100.0%                                                                │                                    
+  │  CRM                     ████████████████████  100.0%                                                                │                                    
+  │  SQL                     ██████████████░░░░░░   70.2%                                                                │                                    
+  │  Statistical Analysis    ████████████░░░░░░░░   62.0%                                                                │                                    
+  │  AI/ML                   ████████████░░░░░░░░   59.7%
+
+We are looking for energetic, enthusiastic and customer-focused candidates to join our team as Sales Executives.
+
+Job Responsibilities:
+
+Attend to customers and assist them in selecting products.
+Promote bakery products and special offers.
+Provide excellent customer service and ensure customer satisfaction.
+Maintain proper product display and counter arrangements.
+Check product availability and coordinate with the concerned staff.
+Handle customer enquiries and orders.
+Maintain cleanliness and hygiene in the sales area.
+Support daily outlet operations and achieve sales targets.
+Requirements:
+
+Plus Two / Degree preferred.
+Previous experience in sales or retail preferred.
+Good communication and customer-handling skills.
+Positive attitude and willingness to learn.
+Ability to work in a team.
+Punctual, presentable and responsible.
+Willingness to work rotational shifts.
+
+  │  Customer Service        ████████████████████  100.0%                                                                │                                    
+  │  SQL                     ███████████████░░░░░   77.4%                                                                │                                    
+  │  AI/ML                   ███████████████░░░░░   74.4%                                                                │                                    
+  │  Statistical Analysis    ███████████████░░░░░   73.9%
+
+Job Summary : Seeking an L1 Service Desk Analyst with strong English communication skills to provide first-level IT support to enterprise users. The role involves troubleshooting technical issues, managing incidents and service requests, and ensuring timely resolution in accordance with agreed SLAs and ITIL processes.
+
+Key Responsibilities
+Job Responsibilities : Provide L1 technical support through voice, email, chat, and ITSM portals. Troubleshoot Windows OS, Microsoft 365, Outlook, Teams, VPN, and connectivity issues. Handle password resets, account unlocks, and basic Active Directory support. Log, categorize, prioritize, and resolve incidents and service requests using ServiceNow. Perform initial diagnosis and escalate unresolved issues to L2/L3 teams. Ensure SLA compliance, timely ticket updates, and effective incident management. Follow ITIL processes and maintain accurate ticket documentation. Support user onboarding, application access, and basic endpoint troubleshooting. Maintain high customer satisfaction and first-call resolution rates. Adhere to customer security policies and operational procedures.
+
+Skill Requirements
+Skill Requirement : Excellent English communication skills (B2/C1 level). Strong understanding of IT Service Desk operations. Working knowledge of Windows 10/11 and Microsoft 365. Basic knowledge of Active Directory, VPN, networking, and remote troubleshooting. Familiarity with ITSM tools, preferably ServiceNow. Understanding of ITIL incident and request management. Strong customer-service and problem-solving skills.
+
+Must Have Skill
+English,ARABIC
+Good to Have Skill
+Other Requirements
+
+
+Other Requirement : Bachelor\'s degree or diploma in IT or a related field preferred. 1–3 years of relevant IT Service Desk experience. ITIL Foundation certification preferred. Willingness to work in 24×7 rotational shifts, including weekends and holidays. Experience supporting global enterprise customers preferred. Ability to handle high-volume support environments. Experience supporting BFSI or insurance-sector customers is advantageous. Familiarity with remote support tools and enterprise security policies. Strong ticket documentation and customer interaction skills. Ability to work independently and collaborate with resolver groups.
+
+  │  Technical Support       ████████████████████  100.0%                                                                │                                    
+  │  Servicenow              ████████████████████  100.0%                                                                │                                    
+  │  Onboarding              ████████████████████  100.0%                                                                │                                    
+  │  Itil                    ████████████████████  100.0%                                                                │                                    
+  │  Documentation           ████████████████████  100.0%                                                                │                                    
+  │  Security                █████████░░░░░░░░░░░   47.0%                                                                │                                    
+  │  Networking              ████████░░░░░░░░░░░░   42.1%                                                                │                                ▄▄  
+  │  AWS/Azure               ████████░░░░░░░░░░░░   37.7% 
+
+Build your supply chain analytics career at John Deere India as a Supply Chain Data Analyst in Thiruvananthapuram. This is a full-time position with genuine ownership from the first month — your own datasets, your own dashboards, and stakeholders who rely on them.
+
+About the role
+This Supply Chain Data Analyst role is hands-on and delivery-focused. Expect to spend your time analysing demand, inventory and logistics data across the supply chain, working primarily in Excel, SQL and ERP data. You will own your outputs end to end — from the data pull and the sanity checks to the final recommendation.
+
+Key responsibilities
+• Analyse demand patterns and build forecast inputs
+• Track inventory turns, fill rates, ageing and stock-outs
+• Measure logistics cost, transit time and vendor performance
+• Build supply chain dashboards for planning reviews
+• Identify and quantify cost-saving opportunities
+• Validate and reconcile numbers before they are published, and document known data caveats
+• Automate recurring reporting so the team spends its time on analysis rather than refreshes
+• Present findings to non-technical stakeholders in clear, plain language
+
+Required skills and tools
+• Advanced Excel
+• SQL
+• Demand Forecasting
+• Inventory Analytics
+• ERP (SAP/Oracle) Data
+• Power BI
+• Logistics KPIs
+• Statistics
+• Cost Analysis
+• Data Visualization
+• Problem Solving
+• Communication
+
+Eligibility criteria
+• Education: B.E./B.Tech (Mech/Industrial/Production)/BBA/MBA (Ops)/B.Sc or an equivalent degree. Candidates from any recognised university are welcome.
+• Graduation year: any, provided the experience requirement is met.
+• Minimum 60% / 6.0 CGPA in the highest qualification (indicative — strong practical skills can offset this).
+• Experience: 1–4 years in analytics, reporting, MIS or a closely related function.
+• Technical skills: Advanced Excel, SQL, Demand Forecasting, Inventory Analytics, ERP (SAP/Oracle) Data, Power BI.
+• Soft skills: structured thinking, attention to detail, stakeholder communication, ownership and the confidence to flag a number that looks wrong.
+
+Salary and compensation
+• Annual CTC: ₹4,00,000 – ₹8,80,000 per year (4 LPA – 8.8 LPA), an indicative market range for this role in Thiruvananthapuram.
+• Monthly equivalent: approximately ₹53,000 per month at the mid-point of the range.
+• Currency: INR (₹).
+• Performance bonus / variable pay as per John Deere India's policy, reviewed annually.
+• The exact offer is confirmed by John Deere India based on your interview performance and current compensation.
+
+Perks and benefits
+• Clear appraisal cycle and internal mobility
+• Employee wellness programmes
+• Team offsites and networking opportunities
+• Competitive salary as per market benchmarks
+• Annual performance bonus / variable pay
+• Health insurance for you and your dependants
+• Provident Fund and statutory benefits
+• Structured onboarding and mentorship
+
+Location, work mode and employment type
+• Location: Thiruvananthapuram, Kerala
+• Work mode: Work From Office
+• Employment type: Full-time, permanent
+• Working hours: 9:30 AM – 6:30 PM, Monday to Friday
+• Number of openings: 3
+• Joining: immediate to 60 days, as per your notice period
+
+Selection process
+• Round 1 — Resume screening and profile shortlisting by the talent acquisition team
+• Round 2 — Technical interview 2 — BI tooling, dashboard design and metric definition
+• Round 3 — HR discussion — compensation, notice period, joining date and offer roll-out
+
+Who should apply
+Candidates from B.E./B.Tech (Mech/Industrial/Production)/BBA/MBA (Ops)/B.Sc or an equivalent degree with 1 to 4 years of relevant experience who are based in Thiruvananthapuram or willing to relocate. You should be comfortable with Advanced Excel, SQL, Demand Forecasting and able to explain your analysis to someone who has never seen the data. Portfolio projects, Kaggle work, a GitHub repo or published dashboards strengthen an application, especially for early-career candidates.
+
+Why join John Deere India
+Working at John Deere India means modern tooling, clean processes and colleagues who will review your logic properly. Analysts here grow into senior, lead and specialist tracks. There is a clear progression path from Analyst to Senior Analyst, and onward into analytics leadership or a specialist data-science / data-engineering track. You will leave every year of this role with forecasts and inventory analysis that cut real working capital.
+
+About this employer — Established mid-size company
+John Deere India is an established company in Engineering (Ag-tech) — big enough to run a real data function with proper tooling, small enough that your work is visible to the people who use it. Interns here typically sit close to the team that owns the numbers and get answers without going through three layers.
+
+How to apply
+Click Apply Now. If you are not signed in you will be asked to log in or create a free MyInternships.in candidate account first, after which you will be taken directly to John Deere India's official careers page to submit your application. Applications close on 14 October 2026 and are reviewed on a rolling basis, so apply early.
+
+Additional information
+• Documents required at the interview stage: updated resume, degree certificates or provisional certificate, and government photo ID.
+• Experienced candidates should also carry recent payslips and a relieving or experience letter.
+• There is no service bond for this position, and no equipment deposit is taken.
+• A laptop and licensed analytics tooling are provided by John Deere India for office and hybrid roles.
+• John Deere India and MyInternships.in never charge a fee at any stage of the application, selection or onboarding process. If anyone asks you for money in the name of this job, do not pay — report it.
+
+  │  GitHub                  ████████████████████  100.0%                                                                │                                    
+  │  Power BI                ████████████████████  100.0%                                                                │                                    
+  │  Onboarding              ████████████████████  100.0%                                                                │                                    
+  │  Forecasting             ████████████████████  100.0%                                                                │                                    
+  │  Data Visualization      ████████████████████  100.0%                                                                │                                    
+  │  SQL                     ███████████░░░░░░░░░   55.5%                                                                │                                    
+  │  Erp                     ███████████░░░░░░░░░   53.2%                                                                │                                    
+  │  Supply Chain            ██████████░░░░░░░░░░   47.5%                                                                │                                    
+  │  AI/ML                   █████████░░░░░░░░░░░   46.0%                                                                │                                    
+  │  Statistical Analysis    ████████░░░░░░░░░░░░   41.1%                                                                │                                    
+  │  Networking              ████████░░░░░░░░░░░░   38.6% 
+
+Project Manager IT Infrastructure & IT Security (Thiruvananthapuram)
+Department: Enterprise Project Management & Innovation
+
+Reporting To: Portfolio Manager IT PMO
+
+Location: Middle East Onsite
+
+Role Overview
+The Project Manager IT Infrastructure & IT Security is responsible for planning, executing, and delivering IT infrastructure and IT security projects. This includes implementing infrastructure, security solutions, servers, storage, networking, and technology upgrade initiatives, ensuring projects are delivered on time, within scope, budget, and in compliance with governance and PMI standards.
+
+Key Responsibilities
+Project Management & Delivery
+Develop Project Charters and conduct Project Initiation Meetings
+Prepare detailed project plans and manage end-to-end project lifecycle
+Ensure solution delivery as per approved business requirements and design criteria
+Manage project implementation in line with PMI and Agile best practices
+Ensure adherence to change management and governance processes
+Testing & Quality Assurance
+Manage all testing phases including SIT, UAT, Performance Testing, and Security Testing
+Ensure acceptance criteria are met before project sign-off
+Risk, Issue & Change Management
+Identify, track, mitigate, and monitor project risks and issues
+Manage project changes through defined control processes
+Vendor & Stakeholder Management
+Review contracts, negotiate, and finalize agreements with vendors
+Coordinate with internal stakeholders, IT section heads, and senior management
+Conduct project steering committee meetings and regular status reviews
+Documentation & Reporting
+Ensure complete documentation of all project deliverables
+Prepare project status reports, dashboards, and progress updates
+Maintain traceability matrix and migration strategies
+Conduct project closure meetings and post-implementation reviews
+Team Leadership
+Form and manage project teams in coordination with senior management
+Set transparent expectations, provide feedback, and promote team motivation
+Resolve conflicts effectively within project teams
+Continuous Improvement
+Use project management tools for effective tracking and execution
+Contribute to development of project management capabilities within the organization
+Stay updated with latest IT infrastructure and security technologies
+Key Interactions
+StakeholderPurposeProject ManagersProgress review, planning, risk managementHead PMO & IT LeadershipProject initiation and governanceIT Section HeadsIssue escalation and resolutionVendorsProposals, contracts, delivery trackingBusiness Heads & ManagersRequirement alignment and approvalsAudit & IT SecurityCompliance and security alignment
+Qualifications & Experience
+Bachelors Degree in Information Technology or higher (MBA preferred)
+10+ years of experience in project/program management
+Strong experience in IT Infrastructure and IT Security implementations
+Banking domain experience (Conventional & Islamic banking)
+Strong understanding of SDLC and IT systems best practices
+Excellent communication, analytical, and leadership skills
+Proficient in project management tools
+Ability to adapt to evolving technologies
+
+  │  Migration               ████████████████████  100.0%                                                                │                                    
+  │  Documentation           ████████████████████  100.0%                                                                │                                    
+  │  Change Management       ████████████████████  100.0%                                                                │                                    
+  │  Agile                   ████████████████████  100.0%                                                                │                                    
+  │  Security                ████████████░░░░░░░░   60.1%                                                                │                                    
+  │  SQL                     ██████████░░░░░░░░░░   51.0%                                                                │                                    
+  │  Testing                 ██████████░░░░░░░░░░   48.2%                                                                │                                    
+  │  Governance              █████████░░░░░░░░░░░   43.9%                                                                │                                    
+  │  Networking              ████████░░░░░░░░░░░░   38.6%                                                                │                                    
+  │  AI/ML                   ███████░░░░░░░░░░░░░   36.3%
+
+Job Title: English Teacher (IGCSE & AS/A Levels)
+
+School Name: Trivandrum International School
+
+Location: Trivandrum, Kerala, India
+
+Job Description:
+Trivandrum International School is inviting applications for the position of English Teacher. The ideal candidate will be a passionate and knowledgeable educator in English Language and Literature, with proven experience teaching the IGCSE and AS/A Levels curriculum.
+
+As part of our commitment to academic excellence, we are looking for a dynamic individual who can engage students in high-quality learning experiences, inspire critical thinking, and nurture a love for literature and language.
+
+Key Responsibilities:
+Plan and deliver engaging lessons in English Language and Literature for IGCSE and AS/A Level students.
+Develop curriculum-aligned lesson plans, assessments, and classroom materials.
+Use a variety of teaching strategies and assessment techniques tailored to the Cambridge curriculum.
+Monitor and report on student progress, providing regular feedback to students and parents.
+Collaborate with fellow educators to enhance instructional practices and share resources.
+Participate in school events, professional development sessions, and extracurricular activities.
+Qualifications and Skills:
+Master’s degree in English.
+Bachelor of Education (B.Ed) is mandatory.
+Minimum 3 years of experience teaching IGCSE and/or A Level English.
+Strong understanding of Cambridge assessment criteria and exam techniques.
+Excellent communication and classroom management skills.
+A passion for student-centered teaching and continuous learning.
+Employment Type:
+Full-time
+
+Workplace Type:
+On-site
+
+  │  SQL                     ██████████████░░░░░░   71.4%                                                                │                                    
+  │  Statistical Analysis    ██████████████░░░░░░   71.2%                                                                │                                    
+  │  AI/ML                   ██████████████░░░░░░   70.6%
+
+Company Description Sravia is a full-service advertising agency based in Kerala with over 40 years of experience in branding, advertising, and digital marketing. The company has delivered more than 4,000 campaigns and earned 20+ awards, partnering with leading brands across India and beyond. Sravia offers end-to-end creative solutions, from concept development to execution, across TV, print, outdoor, social media, and digital platforms. The team combines strategic thinking with strong creative direction to build impactful brand stories and measurable results. Sravia continues to evolve with media trends, providing a dynamic environment for creative professionals.
+Role Description This is a full-time, on-site Graphic Designer role based in Trivandrum. The Graphic Designer will create visual concepts for branding and advertising campaigns, including logos, marketing collateral, social media assets, and digital creatives. Responsibilities include collaborating with copywriters and account teams, translating client briefs into compelling designs, and maintaining brand consistency across all platforms. The role involves preparing design files for print and digital production, refining concepts based on feedback, and ensuring high-quality, timely delivery. The Graphic Designer will also contribute to brainstorming sessions and support the development of integrated campaigns.
+Strong skills in Graphic Design and Graphics for print, digital, and social media assets.
+Proficiency in Logo Design and Branding to develop and maintain cohesive visual identities.
+Experience with industry-standard design tools (e.g., Adobe Photoshop, Illustrator, InDesign, or equivalent).
+Ability to interpret creative briefs, present design concepts, and incorporate constructive feedback.
+Portfolio demonstrating diverse design work across branding, campaigns, and digital media.
+Relevant diploma or degree in Graphic Design, Visual Communication, or a related field is preferred.
+
+  │  Digital Marketing       ████████████████████  100.0%                                                                │                                    
+  │  Branding                ████████████████████  100.0%                                                                │                                    
+  │  Adobe                   ████████████████████  100.0%                                                                │                                    
+  │  SQL                     ████████████░░░░░░░░   61.7%                                                                │                                    
+  │  AI/ML                   ███████████░░░░░░░░░   56.3%                                                                │                                    
+  │  Statistical Analysis    ██████████░░░░░░░░░░   51.0%                                                                │                                    
+  │  Indesign                █████████░░░░░░░░░░░   47.0%                                                                │                                    
+  │  Illustrator             ████████░░░░░░░░░░░░   42.0%                                                                │                                    
+  │  Adobe Photoshop         ███████░░░░░░░░░░░░░   35.6%
+
+As a Healthcare Administrator, you will be responsible for managing healthcare programs and ensuring compliance with relevant regulations. This role requires you to coordinate staff activities and implement strategies that enhance operational efficiency and patient care.
+
+Your strong leadership skills and commitment to improving healthcare services will be essential. You will collaborate closely with a dedicated team, fostering an environment that supports professional development and teamwork.
+
+The hiring company is looking for an individual who is passionate about making a difference in the healthcare sector and is eager to contribute to the enhancement of patient services.
+
+What you'll do
+Oversee healthcare programs and initiatives
+Coordinate staff and improve service delivery
+Ensure compliance with relevant regulations
+Analyze operational efficiency and implement improvements
+What you'll need
+Degree in healthcare administration or related field
+Strong leadership and communication skills
+Experience in healthcare management
+Skills
+Excellent organizational skills
+Strong problem-solving abilities
+Familiarity with healthcare regulations
+Good to have
+Experience with healthcare software
+Knowledge of patient care standards
+
+  │  SQL                     ████████████░░░░░░░░   61.9%                                                                │                                    
+  │  AI/ML                   ██████████░░░░░░░░░░   51.9%                                                                │                                    
+  │  Statistical Analysis    ██████████░░░░░░░░░░   49.0%
+
+Job Requirements
+Quest Global is a global engineering services company that supports customers across a range of industries, including Aerospace & Defence, Automotive, Energy, Hi-Tech, MedTech & Healthcare, Rail, and Semiconductors. The company operates across multiple countries with engineering and delivery centres worldwide.
+
+We believe the hardest engineering problems need polymaths: curious minds who see engineering everywhere and bring different perspectives, experiences and ideas to their work. At Quest Global, we celebrate engineers who question, explore and look beyond the obvious to find better answers.
+
+Description
+
+Job Requirements
+ 
+
+ 
+
+Minimum 3-5 years’ experience in medical device industry
+
+·         Hands-on experience in all phases of medical device life cycle (NPD, sustenance)
+
+·         Proficiency in Plastic, Sheetmetal and machined part design
+
+Proficiency in 3D tools like Solid works, Creo, etc.
+
+Concept Design and Complete Engineering design
+
+Good mechanical design skills with GD&T and tolerance stack up
+
+Good knowledge of manufacturing processes
+
+Material selection proficiency. Assess the impact of alternate material and finalization with Supplier.
+
+·         Design for compliance with regulatory standards
+
+·         Regulatory standards knowledge like IEC 60601-1, MDR 2017/745 or MDR 2017/746, QSR per 21 CFR Part 820, particular standards, collateral standards, etc.
+
+·         Provide key inputs to the team, take proactive initiatives and thorough knowledge on RCA/troubleshooting.
+
+·         Knowledge on Quality Management System as per ISO 13485
+
+·         Risk management documentation as per ISO 14971
+
+·         DFMEA, PFMEA and SFMEA document preparation and control
+
+·         Document and change management process in medical device industry using PDM/PLM software.
+
+·         Experience in Obsolescence management.
+
+·         Manage complete system Bill of materials.
+
+·         Prototype development and supplier management and detailed DFM reviews.
+
+·         Support for Pilot lot assembly & production support
+
+·         Support for maintenance of Design History file, Device History Record and Device Master Record documents
+
+Labelling and Packaging design experience
+
+
+ 
+
+
+
+Work Experience
+Work Experience
+ 
+
+Mechanical Design Engineer with 6-10 Years of experience
+
+Minimum 3-5 years’ experience in medical device industry
+
+·         Hands-on experience in all phases of medical device life cycle (NPD, sustenance)
+
+·         Proficiency in Plastic, Sheetmetal and machined part design
+
+Proficiency in 3D tools like Solid works, Creo, etc.
+
+Concept Design and Complete Engineering design
+
+Good mechanical design skills with GD&T and tolerance stack up
+
+Good knowledge of manufacturing processes
+
+Material selection proficiency. Assess the impact of alternate material and finalization with Supplier.
+
+·         Design for compliance with regulatory standards
+
+·         Regulatory standards knowledge like IEC 60601-1, MDR 2017/745 or MDR 2017/746, QSR per 21 CFR Part 820, particular standards, collateral standards, etc.
+
+·         Provide key inputs to the team, take proactive initiatives and thorough knowledge on RCA/troubleshooting.
+
+·         Knowledge on Quality Management System as per ISO 13485
+
+·         Risk management documentation as per ISO 14971
+
+·         DFMEA, PFMEA and SFMEA document preparation and control
+
+·         Document and change management process in medical device industry using PDM/PLM software.
+
+·         Experience in Obsolescence management.
+
+·         Manage complete system Bill of materials.
+
+·         Prototype development and supplier management and detailed DFM reviews.
+
+·         Support for Pilot lot assembly & production support
+
+·         Support for maintenance of Design History file, Device History Record and Device Master Record documents
+
+Labelling and Packaging design experience
+
+  │  Change Management       ████████████████████  100.0%                                                                │                                    
+  │  Gd&t                    ███████████████░░░░░   74.1%                                                                │                                    
+  │  Mechanical Design       █████████████░░░░░░░   67.1%                                                                │                                    
+  │  Material Selection      ████████████░░░░░░░░   62.5%                                                                │                                    
+  │  SQL                     ██████████░░░░░░░░░░   51.1%                                                                │                                    
+  │  AI/ML                   █████████░░░░░░░░░░░   47.4%                                                                │                                    
+  │  Documentation           █████████░░░░░░░░░░░   46.8%                                                                │                                    
+  │  Assembly                █████████░░░░░░░░░░░   42.6%                                                                │                                    
+  │  Statistical Analysis    ████████░░░░░░░░░░░░   41.1%                                                                │                                    
+  │  Risk Management         ███████░░░░░░░░░░░░░   36.7% 
+
+Job Summary
+
+We are looking for an experienced and technically competent Senior Civil Engineer to join our engineering and project execution team. The ideal candidate must possess a B.Tech or B.E. degree in Civil Engineering and have strong experience in construction management, site supervision, project planning, quality control and execution of civil engineering works.
+
+The selected candidate will be responsible for overseeing construction activities, coordinating with contractors and consultants, ensuring compliance with approved drawings and technical specifications, monitoring project progress and maintaining quality and safety standards.
+
+The candidate should demonstrate strong leadership, problem-solving, communication and project management skills, along with the ability to independently manage site activities and deliver projects within stipulated timelines and budgets.
+
+Key Responsibilities
+
+Plan, coordinate and supervise day-to-day civil construction activities at project sites.
+Ensure execution of construction work in accordance with approved drawings, specifications and engineering standards.
+Review structural, architectural and civil drawings and identify discrepancies or technical issues.
+Monitor project progress and ensure timely completion of assigned activities.
+Coordinate with architects, structural consultants, MEP engineers, contractors, subcontractors and vendors.
+Supervise RCC works, foundations, structural works, masonry, plastering, flooring and finishing activities.
+Ensure proper utilization of manpower, materials, machinery and other project resources.
+Conduct regular site inspections to ensure quality workmanship and compliance with project specifications.
+Prepare and review BOQs, quantity estimates, material requirements and project progress reports.
+Monitor construction costs and assist in budget management and cost control.
+Ensure adherence to quality assurance and quality control (QA/QC) procedures.
+Implement health, safety and environmental practices at the construction site.
+Identify site-related challenges and recommend effective technical solutions.
+Maintain site documentation, daily progress reports, measurement books and other project records.
+Coordinate inspections, testing and approvals with clients, consultants and relevant authorities.
+Guide and supervise junior engineers, supervisors and site execution teams.
+Mandatory Qualifications
+
+B.Tech / B.E. in Civil Engineering from a recognised university or institution.
+Minimum 2 years of relevant professional experience in civil construction and project execution.
+Strong knowledge of construction methodologies, structural engineering principles and site management.
+Ability to read and interpret civil, structural and architectural drawings.
+Good understanding of construction materials, specifications, estimation and quantity surveying.
+Proficiency in AutoCAD and MS Office.
+Strong leadership, coordination and problem-solving abilities.
+Ability to independently manage site operations and coordinate with multiple stakeholders.
+Preferred Skills and Additional Qualifications
+
+Experience in KWA projects, railways, industrial or infrastructure construction projects.
+Knowledge of project planning and scheduling tools such as MS Project or Primavera.
+Familiarity with IS codes, relevant construction standards and safety regulations.
+Experience in preparing BOQs, billing, contractor measurements and material reconciliation.
+Knowledge of quality management systems and construction documentation.
+Strong written and verbal communication skills.
+
+  │  RCC                     ████████████████████  100.0%                                                                │                                    
+  │  Construction Managemen  ████████████████████  100.0%                                                                │                                    
+  │  Quality Engineering     ████████████████████  100.0%                                                                │                                    
+  │  Documentation           █████████░░░░░░░░░░░   46.8% 
+
+You will assess, design, and support the implementation of IT controls, security measures, and risk solutions.
+
+Conduct IT general control (ITGC) reviews and application controls testing. Review SOC reports and audit key reports for SOX compliance. Identify control weaknesses and propose actionable recommendations to management. Review ITGC and ITAC across various ERP systems. Document audit findings and communicate required actions to IT clients at all levels.
+
+Required Skills
+4+ years of experience in IT general control reviews and application controls testing.
+Experience auditing key reports for SOX compliance and reviewing SOC reports.
+Knowledge of IT risk and security frameworks such as COBIT, ISO, NIST, or COSO.
+Understanding of IT datacenter operations and diverse technology platforms.
+Strong documentation and technical report writing skills.
+Bachelor or Master’s degree in a related field.
+2-10 years of total related work experience.
+Preferred Skills
+Relevant industry certifications such as CISA, CISSP, CISM, CEH, or ISO 27001 LA/IA.
+
+  │  Sox                     ████████████████████  100.0%                                                                │                                    
+  │  Itgc                    ████████████████████  100.0%                                                                │                                    
+  │  Erp                     ████████████████████  100.0%                                                                │                                    
+  │  Documentation           ████████████████████  100.0%                                                                │                                    
+  │  Cobit                   ████████████████████  100.0%                                                                │                                    
+  │  SQL                     ██████████████░░░░░░   70.6%                                                                │                                    
+  │  AI/ML                   █████████████░░░░░░░   62.6%                                                                │                                    
+  │  Statistical Analysis    ████████████░░░░░░░░   61.8%                                                                │                                    
+  │  Governance              ██████████░░░░░░░░░░   52.0%                                                                │                                    
+  │  Risk Management         ██████████░░░░░░░░░░   48.2%                                                                │                                    
+  │  Cisa                    █████████░░░░░░░░░░░   47.0%                                                                │                                    
+  │  Security                █████████░░░░░░░░░░░   46.9%                                                                │                                    
+  │  Testing                 ████████░░░░░░░░░░░░   40.6%                                                                │                                    
+  │  Cism                    ███████░░░░░░░░░░░░░   37.3%                                                                │                                    
+  │  Cissp                   ███████░░░░░░░░░░░░░   37.1%
+
+We are looking for an experienced Senior Organic Growth Specialist with strong expertise in SEO, AEO, GEO, and organic growth strategies. The candidate will be responsible for improving organic search visibility, driving website traffic, increasing qualified leads, and strengthening brand presence across traditional search engines and AI-powered platforms.
+
+The ideal candidate should have a strong understanding of search optimization, content performance, technical SEO, and data-driven growth strategies to improve organic acquisition and business outcomes.
+
+Key Responsibilities
+Develop and execute organic growth strategies across SEO, AEO, and GEO.
+Identify growth opportunities through keyword research, competitor analysis, and search intent analysis.
+Manage on-page, off-page, and technical SEO activities to improve search performance.
+Optimize website content for Google Search, Google AI Overviews, ChatGPT, Gemini, and Perplexity.
+Conduct comprehensive website SEO audits and implement improvements to enhance organic visibility.
+Improve website indexing, crawling, site architecture, internal linking, and overall search performance.
+Build topical authority through content clustering, semantic SEO, and strategic content optimization.
+Develop strategies to improve organic traffic, qualified leads, and website conversions.
+Optimize landing pages and website content to improve user engagement and conversion rates.
+Implement structured data, schema markup, and FAQ optimization.
+Build quality backlinks and improve domain authority through ethical link-building practices.
+Optimize content for featured snippets, People Also Ask, and conversational search queries.
+Monitor organic traffic, keyword rankings, search visibility, conversions, and acquisition performance.
+Analyze website performance using GA4, Google Search Console, and other SEO analytics tools.
+Prepare performance reports, identify growth opportunities, and recommend actionable improvements.
+Collaborate with content writers, developers, and marketing teams to execute organic growth initiatives.
+Stay updated with Google algorithm changes, SEO developments, and emerging AI search trends.
+Required Skills & Qualifications
+Minimum 4 years of hands-on experience in SEO and organic growth.
+Strong understanding of SEO, AEO, and GEO methodologies.
+Proven experience in improving organic traffic, search rankings, and website visibility.
+Expertise in technical SEO, on-page SEO, and off-page SEO.
+Experience with Google Analytics 4 and Google Search Console.
+Proficiency in Ahrefs, SEMrush, Screaming Frog, or similar SEO tools.
+Knowledge of keyword research, competitor analysis, search intent, and content optimization.
+Understanding of schema markup, structured data, semantic SEO, and topical authority.
+Familiarity with AI-powered search platforms and LLM-based content discovery.
+Basic knowledge of HTML, website architecture, and CMS platforms.
+Understanding of conversion optimization and organic acquisition metrics.
+Strong analytical, communication, and problem-solving skills.
+Preferred Qualifications
+Experience working with SaaS or technology-based products.
+Proven track record of driving organic growth and generating qualified leads.
+Practical experience improving brand visibility across AI-powered search platforms.
+Knowledge of content clustering, entity SEO, and topical authority.
+Experience developing and executing data-driven organic acquisition strategies.
+
+  │  Perplexity              ████████████████████  100.0%                                                                │                                    
+  │  GEO                     ████████████████████  100.0%                                                                │                                    
+  │  Competitor Analysis     ████████████████████  100.0%                                                                │                                    
+  │  AEO                     ████████████████████  100.0%                                                                │                                    
+  │  SEO                     ████████████████░░░░   82.1%                                                                │                                    
+  │  Google Analytics        ████████████████░░░░   79.7%                                                                │                                    
+  │  Schema Markup           █████████████░░░░░░░   67.2%                                                                │                                    
+  │  AI/ML                   █████████████░░░░░░░   64.4%                                                                │                                    
+  │  SQL                     ████████████░░░░░░░░   59.6%                                                                │                                    
+  │  HTML                    ███████████░░░░░░░░░   53.8%                                                                │                                    
+  │  Structured Data         ██████████░░░░░░░░░░   51.8%                                                                │                                    
+  │  Content Management Sys  ██████████░░░░░░░░░░   50.5%                                                                │                                    
+  │  Statistical Analysis    █████████░░░░░░░░░░░   45.5%                                                                │                                    
+  │  SaaS                    █████████░░░░░░░░░░░   44.2%                                                                │                                    
+  │  AI Tooling              ████████░░░░░░░░░░░░   38.0%                                                                │                                    
+  │  Vector DB               ███████░░░░░░░░░░░░░   36.9%
+
+Talent Acquisition Specialist (KERALITES only - NON IT)
+
+Company: Cosmos Sports
+Job Location: Kozhikode, Keralam, India
+Employment Type: Full-time
+Experience Required: 2+ years
+
+Job Description
+
+Drive end-to-end recruitment for Sales, Retail, Corporate and support functions.
+
+Handle high-volume sales & frontline hiringPartner with hiring managers to understand requirements and close positions within timelines.
+
+Conduct candidate screening, interviews, salary discussions and offer coordination.
+
+Conduct new employee induction and onboarding programs.
+
+Plan and execute employee engagement activities and initiatives.
+
+Support employee communication and day-to-day HR activities.
+
+Maintain recruitment MIS, trackers and HR records.
+
+Support HR projects related to training, performance management and employee development.
+
+Requirement
+
+ 2+ years of HR experience, with strong exposure to non-IT recruitment.
+ Experience in Sales / Retail / Frontline hiring will be an advantage.
+ Excellent communication and interpersonal skills.
+ Ability to manage multiple positions and priorities independently.
+ Energetic, proactive and people-oriented approach.
+ Good working knowledge of Excel/Google Sheets and HRMS.MBA/PGDM in HR or equivalent qualification preferred. 
+
+  │  Training                ████████████████████  100.0%                                                                │                                    
+  │  Onboarding              ████████████████████  100.0%                                                                │                                    
+  │  Interviews              ████████████████████  100.0%                                                                │                                    
+  │  Hrms                    ████████████████████  100.0%                                                                │                                    
+  │  SQL                     ██████████████░░░░░░   68.5%                                                                │                                    
+  │  AI/ML                   █████████████░░░░░░░   67.2%                                                                │                                    
+  │  Statistical Analysis    ████████████░░░░░░░░   59.5%
+
+Global trade runs on coordination, and as a Logistics Coordinator, you will be at the centre of it. You will bring carriers, freight forwarders, warehouses and your own team together, so goods move across borders and across town without delay. Every booking, document and follow-up you handle keeps customers’ promises on track. It’s a role for someone organised, proactive and comfortable working with people across the supply chain. You will build real expertise in international freight and shipping, with room to grow into senior logistics, supply chain or operations roles as your experience deepens.
+
+You will also receive company-sponsored health insurance and an International Life & Accident Insurance policy, while being part of a Great Place to Work-Certified™ organisation that encourages learning, performance and career advancement.
+
+Key Responsibilities
+
+Manage all logistic movements in line with business requirements and working closely with the rest of the team
+Liaising with transport companies and freight forwarders to negotiate shipping rates for domestic and international freight shipments, making and monitoring bookings.
+Coordinate and prepare the necessary documentation for the efficient completion of all import/export activities.
+Review import and export documents and Bills of Lading.
+Liaise with partner warehouses to book inbound and outbound loads.
+Update warehouse stock files
+Follow-up of pending matters.
+Required Skills & Experience
+•Proven experience in sales, business development, or account management.
+•Excellent communication and negotiation skills.
+•Ability to build rapport and develop long-term client relationships.
+•Domain knowledge on Travel industry is good to have but not mandatory.
+•Self-motivated with the ability to work independently.
+•Experience 2-4 Years.
+
+Benefits:
+
+Health insurance
+Life insurance
+Work Location: In person
+
+  │  Shipping                ████████████████████  100.0%                                                                │                                    
+  │  Room                    ████████████████████  100.0%                                                                │                                    
+  │  Documentation           ████████████████████  100.0%                                                                │                                    
+  │  Statistical Analysis    █████████████░░░░░░░   67.4%                                                                │                                    
+  │  SQL                     █████████████░░░░░░░   66.9%                                                                │                                    
+  │  AI/ML                   █████████████░░░░░░░   64.4%                                                                │                                    
+  │  Supply Chain            █████████░░░░░░░░░░░   45.7% 
+
+About the role
+As an UX Researcher Intern at Finvu, your core focus will be talking to users properly and turning what they say into design decisions. You are attached to a named mentor, join the team's stand-ups and reviews, and are trusted with work that matters rather than filler tasks. Questions are encouraged, your output is reviewed properly, and you get the feedback you need to actually improve.
+
+What you'll do day to day
+• Work on talking to users properly and turning what they say into design decisions alongside the core team
+• Use Usability Testing, User Interviews, Heuristic Evaluation, Journey Mapping, Survey Design on live, production-facing problems
+• Turn your work into clear documentation, notes or decks for reviewers
+• Take part in reviews and act on the feedback you receive
+• Collaborate across functions — engineering, product, design or business as the work demands
+• Follow the team's quality, testing and documentation standards
+• Track and report your own progress against an agreed plan
+
+Skills you'll build
+You will build practical, demonstrable experience in Usability Testing, User Interviews, Heuristic Evaluation, Journey Mapping, Survey Design, Qualitative Coding & Synthesis, Persona Development, Research Repository Hygiene, Statistical Literacy, Insight Presentation — the exact toolkit that separates a hireable fresher from a CV full of coursework. No prior work experience is required. Curiosity, problem-solving ability and a willingness to learn matter far more here than a polished résumé, and every one of these skills is taught on the job.
+
+Who should apply
+Students in their final year or recent graduates from B.Des/M.Des, B.A./M.A. (Psychology / Sociology / HCI), B.E./B.Tech or MBA based in or willing to work from Thiruvananthapuram. You should be willing to learn Usability Testing, User Interviews, Heuristic Evaluation and able to communicate clearly in writing. Personal projects, coursework, certifications or open-source contributions strengthen your application, but none of them are mandatory.
+
+Internship details
+This is a 6-month internship in Thiruvananthapuram, Kerala, with a stipend of ₹26,000 per month. You will be given a defined project so that you leave with a research report that changed what the team decided to build. Working hours follow the team's normal business hours and the internship includes a certificate on successful completion.
+
+Expect to leave with real project experience, exposure to professional tooling and process, and mentorship that helps you plan a concrete next step in your career. Outstanding interns can convert to a full-time offer at the end of the internship.
+
+How to apply
+Click Apply Now. If you are not logged in you will be asked to sign in and register first, after which you will be taken to Finvu's official careers page to complete your application. Applications are reviewed on a rolling basis and seats are limited, so apply early
+
+  │  Interviews              ████████████████████  100.0%                                                                │                                    
+  │  Documentation           ████████████████████  100.0%                                                                │                                    
+  │  AI/ML                   █████████████░░░░░░░   66.2%                                                                │                                    
+  │  Testing                 ████████░░░░░░░░░░░░   40.7% 
+
