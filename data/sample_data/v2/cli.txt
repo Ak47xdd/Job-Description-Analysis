@@ -230,7 +230,7 @@ Keys :
   │  Testing                 ████████░░░░░░░░░░░░   37.8%
 
 Predicted :
-  AWS/Azure, Kubernetes, CI/CD, Python, JavaScript, TypeScript, GitHub, Git, SQL, Security, DevOps, Testing, Event-Driven Engineering, Cloud
+  AWS/Azure, Python, JavaScript, TypeScript, GitHub, Git, SQL, Security, DevOps, Testing, Event-Driven Engineering, Cloud
  (13/13)
 
 Job Title - Cloud Architect - Associate Manager - ACS SONG 
