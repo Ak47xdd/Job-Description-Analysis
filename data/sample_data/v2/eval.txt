@@ -1,92 +1,150 @@
 SBERT training run started. Full output is being saved to: C:\Portfolio-Projects\Job-Description-Analysis\data\sample_data\v2\eval.txt
 Cleaned training dataset is current: 4,349 rows (raw source: 4,349 rows)
-Loss: class-weighted BCEWithLogitsLoss (sqrt inverse prevalence, pos_weight range=1.00-20.00, mean=16.58)
+Loss: class-weighted BCEWithLogitsLoss (sqrt inverse prevalence, pos_weight range=1.00-20.00, mean=16.02)
 SBERT input dimension: 384
-Labels: 770 | Train: 3471 | Test: 878
-Epoch 001/170 | train_loss=0.3637 | test_loss=0.2291
-Epoch 010/170 | train_loss=0.2025 | test_loss=0.2088
-Epoch 020/170 | train_loss=0.1901 | test_loss=0.1964
-Epoch 030/170 | train_loss=0.1812 | test_loss=0.1881
-Epoch 040/170 | train_loss=0.1759 | test_loss=0.1843
-Epoch 050/170 | train_loss=0.1745 | test_loss=0.1821
-Epoch 060/170 | train_loss=0.1728 | test_loss=0.1815
-Epoch 070/170 | train_loss=0.1719 | test_loss=0.1807
-Epoch 080/170 | train_loss=0.1711 | test_loss=0.1797
-Epoch 090/170 | train_loss=0.1721 | test_loss=0.1797
-Epoch 100/170 | train_loss=0.1718 | test_loss=0.1797
-Epoch 110/170 | train_loss=0.1712 | test_loss=0.1794
-Epoch 120/170 | train_loss=0.1705 | test_loss=0.1793
-Epoch 130/170 | train_loss=0.1706 | test_loss=0.1795
-Epoch 140/170 | train_loss=0.1708 | test_loss=0.1792
-Epoch 150/170 | train_loss=0.1704 | test_loss=0.1786
-Epoch 160/170 | train_loss=0.1698 | test_loss=0.1789
-Epoch 170/170 | train_loss=0.1704 | test_loss=0.1793
+Labels: 588 | Train: 3449 | Test: 900
+Epoch 001/800 | train_loss=0.3705 | test_loss=0.2323
+Epoch 010/800 | train_loss=0.2148 | test_loss=0.2130
+Epoch 020/800 | train_loss=0.1992 | test_loss=0.1986
+Epoch 030/800 | train_loss=0.1887 | test_loss=0.1906
+Epoch 040/800 | train_loss=0.1834 | test_loss=0.1866
+Epoch 050/800 | train_loss=0.1807 | test_loss=0.1850
+Epoch 060/800 | train_loss=0.1797 | test_loss=0.1840
+Epoch 070/800 | train_loss=0.1782 | test_loss=0.1835
+Epoch 080/800 | train_loss=0.1781 | test_loss=0.1829
+Epoch 090/800 | train_loss=0.1781 | test_loss=0.1828
+Epoch 100/800 | train_loss=0.1772 | test_loss=0.1824
+Epoch 110/800 | train_loss=0.1768 | test_loss=0.1822
+Epoch 120/800 | train_loss=0.1765 | test_loss=0.1823
+Epoch 130/800 | train_loss=0.1759 | test_loss=0.1820
+Epoch 140/800 | train_loss=0.1760 | test_loss=0.1824
+Epoch 150/800 | train_loss=0.1768 | test_loss=0.1821
+Epoch 160/800 | train_loss=0.1759 | test_loss=0.1820
+Epoch 170/800 | train_loss=0.1765 | test_loss=0.1820
+Epoch 180/800 | train_loss=0.1762 | test_loss=0.1821
+Epoch 190/800 | train_loss=0.1765 | test_loss=0.1819
+Epoch 200/800 | train_loss=0.1759 | test_loss=0.1821
+Epoch 210/800 | train_loss=0.1764 | test_loss=0.1820
+Epoch 220/800 | train_loss=0.1756 | test_loss=0.1818
+Epoch 230/800 | train_loss=0.1756 | test_loss=0.1815
+Epoch 240/800 | train_loss=0.1759 | test_loss=0.1831
+Epoch 250/800 | train_loss=0.1761 | test_loss=0.1817
+Epoch 260/800 | train_loss=0.1764 | test_loss=0.1817
+Epoch 270/800 | train_loss=0.1758 | test_loss=0.1818
+Epoch 280/800 | train_loss=0.1747 | test_loss=0.1815
+Epoch 290/800 | train_loss=0.1760 | test_loss=0.1815
+Epoch 300/800 | train_loss=0.1763 | test_loss=0.1818
+Epoch 310/800 | train_loss=0.1763 | test_loss=0.1815
+Epoch 320/800 | train_loss=0.1749 | test_loss=0.1815
+Epoch 330/800 | train_loss=0.1757 | test_loss=0.1817
+Epoch 340/800 | train_loss=0.1753 | test_loss=0.1815
+Epoch 350/800 | train_loss=0.1751 | test_loss=0.1815
+Epoch 360/800 | train_loss=0.1760 | test_loss=0.1814
+Epoch 370/800 | train_loss=0.1752 | test_loss=0.1816
+Epoch 380/800 | train_loss=0.1765 | test_loss=0.1815
+Epoch 390/800 | train_loss=0.1757 | test_loss=0.1816
+Epoch 400/800 | train_loss=0.1764 | test_loss=0.1815
+Epoch 410/800 | train_loss=0.1765 | test_loss=0.1813
+Epoch 420/800 | train_loss=0.1754 | test_loss=0.1817
+Epoch 430/800 | train_loss=0.1773 | test_loss=0.1817
+Epoch 440/800 | train_loss=0.1743 | test_loss=0.1814
+Epoch 450/800 | train_loss=0.1758 | test_loss=0.1816
+Epoch 460/800 | train_loss=0.1749 | test_loss=0.1813
+Epoch 470/800 | train_loss=0.1758 | test_loss=0.1817
+Epoch 480/800 | train_loss=0.1760 | test_loss=0.1820
+Epoch 490/800 | train_loss=0.1751 | test_loss=0.1813
+Epoch 500/800 | train_loss=0.1753 | test_loss=0.1814
+Epoch 510/800 | train_loss=0.1747 | test_loss=0.1814
+Epoch 520/800 | train_loss=0.1761 | test_loss=0.1819
+Epoch 530/800 | train_loss=0.1756 | test_loss=0.1818
+Epoch 540/800 | train_loss=0.1756 | test_loss=0.1813
+Epoch 550/800 | train_loss=0.1751 | test_loss=0.1812
+Epoch 560/800 | train_loss=0.1751 | test_loss=0.1813
+Epoch 570/800 | train_loss=0.1758 | test_loss=0.1815
+Epoch 580/800 | train_loss=0.1749 | test_loss=0.1816
+Epoch 590/800 | train_loss=0.1760 | test_loss=0.1819
+Epoch 600/800 | train_loss=0.1762 | test_loss=0.1818
+Epoch 610/800 | train_loss=0.1754 | test_loss=0.1815
+Epoch 620/800 | train_loss=0.1750 | test_loss=0.1820
+Epoch 630/800 | train_loss=0.1758 | test_loss=0.1814
+Epoch 640/800 | train_loss=0.1766 | test_loss=0.1813
+Epoch 650/800 | train_loss=0.1753 | test_loss=0.1814
+Epoch 660/800 | train_loss=0.1758 | test_loss=0.1816
+Epoch 670/800 | train_loss=0.1752 | test_loss=0.1814
+Epoch 680/800 | train_loss=0.1754 | test_loss=0.1814
+Epoch 690/800 | train_loss=0.1763 | test_loss=0.1812
+Epoch 700/800 | train_loss=0.1754 | test_loss=0.1813
+Epoch 710/800 | train_loss=0.1752 | test_loss=0.1812
+Epoch 720/800 | train_loss=0.1749 | test_loss=0.1812
+Epoch 730/800 | train_loss=0.1747 | test_loss=0.1815
+Epoch 740/800 | train_loss=0.1757 | test_loss=0.1815
+Epoch 750/800 | train_loss=0.1751 | test_loss=0.1813
+Epoch 760/800 | train_loss=0.1756 | test_loss=0.1813
+Epoch 770/800 | train_loss=0.1749 | test_loss=0.1812
+Epoch 780/800 | train_loss=0.1748 | test_loss=0.1815
+Epoch 790/800 | train_loss=0.1753 | test_loss=0.1812
+Epoch 800/800 | train_loss=0.1758 | test_loss=0.1810
 Refreshing per-skill thresholds from the new checkpoint...
 Refreshing SBERT artifact prerequisite: model\eval_sbert.py
-WARNING: explicitly force-enabled label 'MCP' is below its precision floor (0.071 < 0.250) at threshold 0.30. It remains active by configuration.
-WARNING: explicitly force-enabled label 'Vector DB' is below its precision floor (0.246 < 0.250) at threshold 0.30. It remains active by configuration.
+WARNING: explicitly force-enabled label 'MCP' is below its precision floor (0.074 < 0.250) at threshold 0.30. It remains active by configuration.
 
 SBERT Model Evaluation � Constrained Per-Skill Thresholds
 
-Embedding shape: (878, 384)
+Embedding shape: (900, 384)
 Default minimum precision constraint: 0.30
 Label-specific precision floors: Linux=0.25, MCP=0.25, Vector DB=0.25
 Minimum threshold floor: 0.25
 Rare-label fixed threshold (dataset support <= 5): 0.25
-Infeasible labels disabled: 617
-Disabled labels: .NET, 2d Drawings, 3d Cad, 3d Modeling, 3d Printing, 8d, A/B Testing, Accessibility, Accounting, Accounting Principles, Additive Manufacturing, Adobe, Adobe Analytics, Adobe Lightroom, Adobe Xd, Agentic AI, Agile, AI Governance, AI-Assisted Development, AI-Assisted Workflows, AI-Powered Tools, Air Export, Aml, Amplitude, Analytical Skills, Analytics Platforms, Android, Android Jetpack, Android SDK, Android Studio, Angular, Anthropic, Apache Kafka, Appium, Applicant Tracking System, Applicant Tracking Systems, Application Modernization, Architecture Tools, Asana, Ashby, Assembled, Assembly, Atlas, Ats, Attribution, Audit, Audit Management Software, Audit Methodologies, Audit Processes, Audit Reporting, Audit Trails, Aurora, Auth, Automation Scripts, Backend, Backlink Acquisition, Backlink Strategy, Backup, Bazel, Bdd, Benchmarking, Big Data, Bigquery, Billing, Billing Systems, Bim, Bitrise, Ble, Blender, Blockchain, Bloomberg, Branding, Budget Management, Budget Tracking, Budgeting, Build Systems, Business Requirements Gathering, C, Cad Software, Capcut, Cdn, Cfd, Change Management, Chat, Chatgpt, Clari, Clean Architecture, Clickhouse, Clickup, Client Communication, Client Libraries, Cloud Functions, Cloud Messaging, Cloud Migration, Cloud-Native Platform, Cloudflare, Cloudfront, Cms, Cobit, Command Line, Communication, Competition Analysis, Competitive Analysis, Compute, Computer Vision, Conditional Access, Configuration, Configuration Management, Construction Management, Content Creation, Content Writing, Contextual Inquiries, Control Testing, Controls, Conversational AI, Conversion Optimization, Copywriting, Coroutines, Cost Optimization, Coupa, Cpa, Cpq, Crash Analytics, Crashlytics, Crawlability, CRM, Cro, Cross-Functional Collaboration, Crowdstrike, Crypto, Cryptography, Csat, Cucumber, Cuda, Customer Service, Customer Success, Customer Support, Cypress, Dagger, Dart, Dashboard, Dashboarding, Dast, Data, Data Analysis Tools, Data Engineering, Data Governance, Data Integration, Data Loss Prevention, Data Modeling, Data Models, Data Protection, Data Quality, Data Science, Data Transformation, Data Visualization, Databricks Data Intelligence Platform, Datadog, Dbt, Debugging, Delta Lake, Design For Manufacturability, Design Reviews, Design System, Design Systems, Design Thinking, Detection Engineering, DevOps Transformation, Dfm, Dfx, Dhcp, Diary Studies, Digital Forensics, Digital Operations, Digital Transformation, Docs, Documentation, Documentation Tools, Doe, Domain Driven Development, Domain Monitoring, Ecs, Edge Functions, Editing, Edr, Ehr, Elasticsearch, Elixir, Email, Email Protection Tooling, Embedded Linux, Encryption, End-To-End Testing, Endpoint Tooling, English, Erp, Erp Systems, Espresso, Etabs, Ethernet, Experimentation, Facebook, Facebook Ads, Fea, Fedramp, Field Studies, Financial Analysis, Financial Modeling, Financial Reporting, Financial Statement Analysis, Fine-Tuning, Fintech, Firebase, Firestore, Firmware, Flink, Fluid Dynamics, Flutter, Fraud Detection, Fraud Detection Tools, Freight Management, Frontend, Frontend Development, Full-Stack, Gd&t, Gem, Geolocation, Gint, Gis, GitHub, Gmail, Google Gemini, Google Play, Governance, Gps, Gpu, Grading, Gradle, Grafana, Grc, Greenhouse, Groovy, Gst, Hadoop, Hardware, Hardware Integration, Heat Exchangers, Hex, Hexagonal Architecture, Highly Available Systems, Hipaa, Hotjar, Hris, Hrms, HTML/CSS, HTTPS, Hubspot, Hvac, Hyper-V, I2c, IaaS, Idea, Identity, Identity And Access Management, Ids, In-App Messaging, Indexing, Inference, Infiniband, Infrastructure, Injection Molding, Instagram Ads, Integrations, Internal Controls, Interviews, Intune, Inventory Audit, Inventory Management, Invision, Ios, Iot, Ips, Ironclad, Iso, Iso 27001, Iso 9001, Istio, It Audit, It Audit Methodologies, Itil, Jetpack Compose, Jmeter, Journey Maps, JSON, Junit, Kanban, Kernel, Kibana, Kotlin, Kubeflow, Kyc, Lakehouse, Landing Page Optimization, Leadership, Linkedin, Linkedin Ads, Linkedin Recruiter, Linkerd, Load Balancing, Logistics, Logistics Coordination, Logistics Management Software, Low-Code, Lpile, Lucidchart, Machining, Macos, Mailchimp, Manual Testing, Manufacturing Processes, Markdown, Market Analysis, Market Research, Marketing Automation, Marketo, Mat 3d, Matlab, Maze, Mechatronics, Medallia, Meta, Meta Descriptions, Metadata, Mfa, Microsoft Clarity, Microsoft Copilot, Microsoft Defender, Microsoft Outlook, Microsoft Teams, Migration, Miro, Mitre Att&ck, Mixpanel, Mobile, Mobile Development, Mobile Testing, Ms Project, MVP, Mvvm, N8n, Nccl, Nessus, Netsuite, New Relic, Next.js, Nist, Nist Csf, NLP, Notion, Npm, Nps, Objective-C, Oci, Okta, On-Call Rotation, On-Premise Infrastructure, Onboarding, Onshape, Oop, Open Source, OpenAI, Opensearch, Openshift, Openstack, Opentelemetry, Operating Systems, Oracle Fusion, Outreach, Owasp Top 10, PaaS, Pagerduty, Partner Integrations, Patch Management, Payment Processing, Payments, Payroll, Pci Dss, Penetration Testing, Performance Marketing, Performance Tuning, Persona Creation, Personas, Pfmea, Php, Pivot Tables, Plaxis, Playwright, Plm, Policy Design, Policy Development, Power Apps, Power Automate, Premiere Pro, Presentation, Pre-Sales, Privacy, Problem Solving, Process Analysis, Process Automation, Process Improvement, Process Optimization, Procurement, Product Analytics, Product Development, Product Management, Product Strategy, Production Operations, Project Management, Project Planning, Prometheus, Proofreading, Protopie, Prototype Development, Prototyping, Push Notifications, Pypi, Pyspark, PyTorch, Qradar, Qualitative Research, Quality Engineering, Qualtrics, Quantitative Research, Query Optimization, Quickbooks, R, Rapid Prototyping, Rcc, Rcdc, React, Real-Time Systems, Realtime, Record Keeping, Recruitment Software, Redis, Redshift, Replication, Reporting Tools, Requirements Management, Research, Research Synthesis, Responsive Design, REST Assured, Retool, Retrofit, Revit, Risk Analysis, Rls, Robotics, Robots.txt, Room, Root Cause Analysis, Route Optimization, Ruby, Ruby On Rails, Runbooks, Rust, SaaS, Safe, Salesforce.com, Sap, Sap Ariba, Sap Mm, Sap S/4hana, Sast, Scala, Scalable Architecture, Scalable Services, Scheduling, Scim, SDK, Secrets Management, Secure Coding, Secure Coding Practices, Security+, Segmentation, Selenium, Sensors, Sentinelone, Service Mesh, Service-Oriented Architecture, Servicenow, Sharepoint, Sheet Metal, Sheet Metal Design, Shell, Shipping, Shipping Documentation, Shopify, Siemens Nx, Six Sigma, Sketch, Slack, Slope/W, Snmp, Soc, Social Media, Social Media Marketing, Social Media Platforms, Software Engineering, Sox, Spark, Splunk, Sprinklr, Spss, Staad, Stakeholder Communication, Stakeholder Management, Statistical Tools, Storage, Storytelling, Strategic Planning, Structural Analysis, Structural Design, Subscription Management, Supplier Management, Supply Chain, Supply Chain Management, Surveys, Swift, Swiftui, Switching, System Architecture, System Design, Tally, TCP/IP, Tdd, Teamcenter, Technical Documentation, Technical Support, Technical Writing, Technical Writing Tools, Telemetry, Telephone, Temporal, TensorFlow, Test Automation Frameworks, Testing, Testrail, Thermal Design, Thermal Management, Thermodynamics, Threat Detection, Threat Hunting, Threat Intelligence, Threat Modeling, Time Series, Tls, Training, Transaction Monitoring, Transportation, Twitter, Uart, Uat, Ubuntu, UI Testing, UI/UX, Uikit, Uml, Unity, Unity Catalog, Unix, Us Gaap, Usability Testing, User Interviews, User Manuals, User Research, User Stories, Usertesting, UX, UX Audits, UX Design, UX Research, Vba, Vendor Coordination, Vendor Management, Vessel Operations, Virtualization, Vllm, Vlookup, Vmware, Vue, Vulnerability Assessment, Vulnerability Management, Waf, Wcag, Web Applications, Web Development, Webpack, Welding, Windows, Windows Server, Wireframes, Wms, Workday, Workflow Automation, Writing, X, Xamarin, Xcode, Xctest, Xdr, XML, Zapier, Zendesk, Zero Trust, Zoom
-Global 0.65 threshold: Micro-F1=0.255 | Macro-F1=0.010
-Constrained per-skill: Micro-F1=0.472 | Macro-F1=0.088
+Infeasible labels disabled: 453
+Disabled labels: .NET, 2d Drawings, 3d Printing, 8d, A/B Testing, Accessibility, Accounting, Additive Manufacturing, Adobe, Adobe Analytics, Adobe Lightroom, AEO, Agentic AI, AI Governance, AI-Assisted Development, AI-Assisted Workflows, AI-Powered Tools, Air Export, Amplitude, Analytical Skills, Analytics Platforms, Android Jetpack, Android SDK, Android Studio, Ansys, Anthropic, Apache Kafka, Appium, Applicant Tracking System, Applicant Tracking Systems, Application Modernization, Architecture Tools, Asana, Ashby, Assembled, Assembly, Atlas, Ats, Attribution, Aurora, Auth, Automation Scripts, Backend, Backlink Acquisition, Backlink Building, Backlink Strategy, Backup, Bazel, Bdd, Benchmarking, Big Data, Bigquery, Billing, Billing Systems, Bim, Ble, Blockchain, Bloomberg, Branding, Budget Management, Budget Tracking, Budgeting, Build Systems, Business Requirements Gathering, C, Capcut, Cdn, Change Management, Cia, Clari, Clean Architecture, Clickhouse, Clickup, Client Communication, Client Libraries, Cloud Functions, Cloud Messaging, Cloud Migration, Cloud-Native Platform, Cloudflare, Cloudfront, Cobit, Command Line, Communication, Competitor Analysis, Compute, Computer Vision, Conditional Access, Configuration, Configuration Management, Construction Management, Content Marketing, Conversational AI, Coroutines, Cost Optimization, Coupa, Cpa, Crashlytics, CRM, Cro, Cross-Functional Collaboration, Crypto, Cryptography, Csat, CSS, Cucumber, Cuda, Customer Service, Customer Success, Customer Support, Cypress, Dagger, Dart, Data, Data Analysis Tools, Data Engineering, Data Governance, Data Integration, Data Loss Prevention, Data Modeling, Data Protection, Data Science, Databricks Data Intelligence Platform, Dbt, Debugging, Delta Lake, Design For Manufacturability, DevOps Transformation, Dhcp, Diary Studies, Digital Marketing, Digital Operations, Digital Transformation, Docs, Documentation, Documentation Tools, Doe, Domain Driven Development, Ecs, Edge Functions, Ehr, Elasticsearch, Elixir, Email Marketing, Embedded Linux, Encryption, Etabs, Ethernet, Field Studies, Financial Analysis, Financial Modeling, Financial Reporting, Financial Statement Analysis, Fine-Tuning, Fintech, Firebase, Firestore, Firmware, Flink, Fluid Dynamics, Flutter, Forecasting, Fraud Detection, Frontend Development, Full-Stack, Gem, Generative Engine Optimization, GEO, Geolocation, Gint, Gis, Gmail, Google Business Profile, Google Gemini, Google Keyword Planner, Google My Business, Google Play, Google Tag Manager, Google Trends, Gps, Gpu, Grading, Grafana, Greenhouse, Groovy, Hadoop, Hardware, Hardware Integration, Heat Exchangers, Hex, Hexagonal Architecture, Hipaa, Hotjar, Hris, Hrms, HTML/CSS, Hubspot, Hvac, Hyper-V, I2c, IaaS, Idea, Identity, Identity And Access Management, Ids, Image Optimization, In-App Messaging, Inference, Infiniband, Infrastructure, Injection Molding, Integrations, Internal Controls, Interviews, Intune, Inventory Management, Invision, Invoicing, Iot, Ips, Ironclad, Istio, Itil, Jetpack Compose, Jmeter, JSON, Junit, Kanban, Kernel, Kibana, Kubeflow, Kyc, Lakehouse, Leadership, Linkerd, Load Balancing, Logistics Management Software, Looker Studio, Low-Code, Lpile, Lucidchart, Machining, Macos, Magento, Mailchimp, Markdown, Market Research, Marketing Automation, Marketo, Mat 3d, Material Selection, Matlab, Maze, Mechatronics, Medallia, Meta Ads, Metadata, Mfa, Microsoft Clarity, Microsoft Defender, Microsoft Outlook, Microsoft Teams, Migration, Miro, Mitre Att&ck, Mixpanel, MLOps, Mobile Testing, Ms Project, MVP, Mvvm, N8n, Nccl, Netsuite, New Relic, Notion, Npm, Nps, Objective-C, Oci, Okta, On-Call Rotation, On-Premise Infrastructure, Onboarding, Oop, Open Source, Opensearch, Openshift, Opentelemetry, Operating Systems, Oracle Fusion, Owasp Top 10, PaaS, Pagerduty, Partner Integrations, Payment Processing, Payroll, Penetration Testing, Performance Marketing, Performance Tuning, Php, Pivot Tables, Plaxis, Playwright, Policy Design, Policy Development, Power Apps, Power Automate, Ppc, Premiere Pro, Pre-Sales, Privacy, Problem Solving, Process Analysis, Process Automation, Process Improvement, Process Optimization, Product Analytics, Product Development, Product Strategy, Production Operations, Project Planning, Prometheus, Protopie, Pypi, Pyspark, PyTorch, Qualitative Research, Quality Engineering, Qualtrics, Quantitative Research, Query Optimization, Quickbooks, Rank Math, RCC, Rcdc, Real-Time Systems, Realtime, Record Keeping, Recruitment Software, Redis, Redshift, Replication, Reporting Tools, Requirements Management, Retool, Retrofit, Revit, Rls, Robotics, Room, Root Cause Analysis, Route Optimization, Ruby On Rails, Rust, Safe, Sap Ariba, Scala, Scalable Architecture, Scalable Services, Scheduling, Scim, SDK, Secrets Management, Secure Coding, Secure Coding Practices, Security+, Segmentation, Selenium, Sem, Sensors, Service Mesh, Service-Oriented Architecture, Servicenow, Sharepoint, Sheet Metal, Shell, Shipping, Shipping Documentation, Shopify, Site Speed Optimization, Six Sigma, Sketch, Slack, Slope/W, Snmp, Social Media Marketing, Software Engineering, Spark, Sprinklr, Spss, Statistical Tools, Strategic Planning, Structural Analysis, Structural Design, Subscription Management, Surveys, Swiftui, Switching, System Architecture, System Design, Tally, TCP/IP, Teamcenter, Technical Documentation, Technical Support, Telephone, Temporal, TensorFlow, Test Automation Frameworks, Testrail, Thermal Design, Thermal Management, Thermodynamics, Time Series, Training, Transportation, Uart, Ubersuggest, Ubuntu, UI Testing, Uikit, Uml, Unity, Unity Catalog, Unix, Us Gaap, User Manuals, Usertesting, Vba, Vessel Operations, Virtualization, Vllm, Vlookup, Vmware, Vpc, Waf, Web Analytics, Web Applications, Web Development, Webpack, Welding, Windows Server, Wms, Workday, Xamarin, Xcode, Xctest, XML, Zapier, Zendesk, Zero Trust, Zoom
+Global 0.65 threshold: Micro-F1=0.268 | Macro-F1=0.013
+Constrained per-skill: Micro-F1=0.490 | Macro-F1=0.098
 Thresholds saved to: C:\Portfolio-Projects\Job-Description-Analysis\model_out\v2_sentence_transformer\per_skill_thresholds.json
 
 label                    threshold   support   precision   recall    f1    
 .NET                     1.0000      7         0.00        0.00      0.00
 2d Drawings              1.0000      1         0.00        0.00      0.00
-3d Cad                   1.0000      2         0.00        0.00      0.00
-3d Modeling              1.0000      2         0.00        0.00      0.00
 3d Printing              1.0000      3         0.00        0.00      0.00
 8d                       1.0000      2         0.00        0.00      0.00
 A/B Testing              1.0000      14        0.00        0.00      0.00
 Accessibility            1.0000      5         0.00        0.00      0.00
-Accounting               1.0000      2         0.00        0.00      0.00
-Accounting Principles    1.0000      1         0.00        0.00      0.00
+Accounting               1.0000      5         0.00        0.00      0.00
 Additive Manufacturing   1.0000      1         0.00        0.00      0.00
 Adobe                    1.0000      2         0.00        0.00      0.00
-Adobe After Effects      0.5000      8         0.33        0.12      0.18
+Adobe After Effects      0.5282      8         0.50        0.12      0.20
 Adobe Analytics          1.0000      2         0.00        0.00      0.00
-Adobe Creative Suite     0.4500      6         0.67        0.33      0.44
-Adobe Illustrator        0.6147      15        0.90        0.60      0.72
-Adobe Indesign           0.5829      8         1.00        0.38      0.55
+Adobe Creative Suite     0.4000      7         0.33        0.14      0.20
+Adobe Illustrator        0.4735      12        0.64        0.75      0.69
+Adobe Indesign           0.5000      6         1.00        0.17      0.29
 Adobe Lightroom          1.0000      1         0.00        0.00      0.00
-Adobe Photoshop          0.6427      21        0.83        0.48      0.61
-Adobe Premiere Pro       0.4500      4         0.33        0.25      0.29
-Adobe Xd                 1.0000      3         0.00        0.00      0.00
-Aeo                      0.5310      4         0.50        0.25      0.33
+Adobe Photoshop          0.3427      21        0.50        0.76      0.60
+Adobe Premiere Pro       0.4000      5         0.50        0.20      0.29
+Adobe Xd                 0.3267      3         0.50        0.33      0.40
+AEO                      1.0000      5         0.00        0.00      0.00
 Agentic AI               1.0000      1         0.00        0.00      0.00
-Agents                   0.4410      22        0.50        0.64      0.56
-Agile                    1.0000      16        0.00        0.00      0.00
+Agents                   0.4718      22        0.30        0.59      0.40
+Agile                    0.3056      20        0.36        0.25      0.29
 AI Governance            1.0000      2         0.00        0.00      0.00
-AI Tooling               0.3377      33        0.38        0.61      0.47
+AI Tooling               0.4194      44        0.43        0.50      0.46
 AI-Assisted Development  1.0000      1         0.00        0.00      0.00
 AI-Assisted Workflows    1.0000      1         0.00        0.00      0.00
 AI-Powered Tools         1.0000      1         0.00        0.00      0.00
-AI/ML                    0.4184      443       0.59        0.86      0.70
+AI/ML                    0.4967      442       0.63        0.76      0.69
 Air Export               1.0000      1         0.00        0.00      0.00
-Aml                      1.0000      2         0.00        0.00      0.00
+Aml                      0.2926      2         1.00        0.50      0.67
 Amplitude                1.0000      2         0.00        0.00      0.00
 Analytical Skills        1.0000      6         0.00        0.00      0.00
 Analytics Platforms      1.0000      1         0.00        0.00      0.00
-Anaplan                  0.2944      2         1.00        0.50      0.67
-Android                  1.0000      23        0.00        0.00      0.00
+Anaplan                  0.3201      2         1.00        0.50      0.67
+Android                  0.2775      24        0.31        0.62      0.42
 Android Jetpack          1.0000      1         0.00        0.00      0.00
 Android SDK              1.0000      3         0.00        0.00      0.00
 Android Studio           1.0000      1         0.00        0.00      0.00
-Angular                  1.0000      4         0.00        0.00      0.00
-Ansys                    0.4500      5         0.33        0.20      0.25
+Ansys                    1.0000      3         0.00        0.00      0.00
 Anthropic                1.0000      1         0.00        0.00      0.00
 Apache Kafka             1.0000      1         0.00        0.00      0.00
-APIs                     0.3541      133       0.36        0.65      0.47
-Appium                   1.0000      5         0.00        0.00      0.00
+APIs                     0.4148      129       0.45        0.52      0.48
+Appium                   1.0000      4         0.00        0.00      0.00
 Applicant Tracking System1.0000      1         0.00        0.00      0.00
 Applicant Tracking Systems1.0000      2         0.00        0.00      0.00
 Application Modernization1.0000      2         0.00        0.00      0.00
@@ -98,212 +156,159 @@ Assembly                 1.0000      1         0.00        0.00      0.00
 Atlas                    1.0000      1         0.00        0.00      0.00
 Ats                      1.0000      1         0.00        0.00      0.00
 Attribution              1.0000      1         0.00        0.00      0.00
-Audit                    1.0000      7         0.00        0.00      0.00
-Audit Management Software1.0000      1         0.00        0.00      0.00
-Audit Methodologies      1.0000      2         0.00        0.00      0.00
-Audit Processes          1.0000      1         0.00        0.00      0.00
-Audit Reporting          1.0000      3         0.00        0.00      0.00
-Audit Software           0.3538      3         0.43        1.00      0.60
-Audit Trails             1.0000      1         0.00        0.00      0.00
 Aurora                   1.0000      1         0.00        0.00      0.00
 Auth                     1.0000      2         0.00        0.00      0.00
-Autocad                  0.4618      10        0.40        0.60      0.48
-Automation               0.4260      33        0.50        0.06      0.11
-Automation Scripts       1.0000      18        0.00        0.00      0.00
-AWS/Azure                0.4693      185       0.57        0.61      0.59
-Backend                  1.0000      11        0.00        0.00      0.00
+Automation               0.3843      33        0.50        0.03      0.06
+Automation Scripts       1.0000      20        0.00        0.00      0.00
+AWS/Azure                0.3697      185       0.47        0.74      0.57
+Backend                  1.0000      9         0.00        0.00      0.00
 Backlink Acquisition     1.0000      1         0.00        0.00      0.00
-Backlink Building        0.3416      2         0.50        0.50      0.50
+Backlink Building        1.0000      2         0.00        0.00      0.00
 Backlink Strategy        1.0000      1         0.00        0.00      0.00
 Backup                   1.0000      3         0.00        0.00      0.00
-Bash                     0.4675      29        1.00        0.03      0.07
-Bazel                    1.0000      1         0.00        0.00      0.00
-Bdd                      1.0000      2         0.00        0.00      0.00
-Benchmarking             1.0000      2         0.00        0.00      0.00
+Bazel                    1.0000      2         0.00        0.00      0.00
+Bdd                      1.0000      1         0.00        0.00      0.00
+Benchmarking             1.0000      1         0.00        0.00      0.00
 Big Data                 1.0000      3         0.00        0.00      0.00
 Bigquery                 1.0000      10        0.00        0.00      0.00
 Billing                  1.0000      5         0.00        0.00      0.00
 Billing Systems          1.0000      1         0.00        0.00      0.00
 Bim                      1.0000      1         0.00        0.00      0.00
-Bitrise                  1.0000      2         0.00        0.00      0.00
+Bitrise                  0.2534      2         0.50        0.50      0.50
 Ble                      1.0000      1         0.00        0.00      0.00
-Blender                  1.0000      2         0.00        0.00      0.00
+Blender                  0.3071      2         0.33        0.50      0.40
 Blockchain               1.0000      2         0.00        0.00      0.00
 Bloomberg                1.0000      1         0.00        0.00      0.00
-Bom                      0.2746      1         0.50        1.00      0.67
-Branding                 1.0000      4         0.00        0.00      0.00
+Branding                 1.0000      3         0.00        0.00      0.00
 Budget Management        1.0000      2         0.00        0.00      0.00
 Budget Tracking          1.0000      1         0.00        0.00      0.00
 Budgeting                1.0000      3         0.00        0.00      0.00
 Build Systems            1.0000      2         0.00        0.00      0.00
 Business Requirements Gathering1.0000      2         0.00        0.00      0.00
 C                        1.0000      5         0.00        0.00      0.00
-C#                       0.4448      18        0.75        0.17      0.27
-C++                      0.3223      33        0.38        0.55      0.44
-C/C++                    0.4500      6         1.00        0.50      0.67
-Cad                      0.5814      11        0.67        0.91      0.77
-Cad Software             1.0000      1         0.00        0.00      0.00
-Canonical Tags           0.2780      1         0.50        1.00      0.67
-Canva                    0.5080      12        0.33        0.25      0.29
-Capcut                   1.0000      4         0.00        0.00      0.00
-Catia                    0.5001      2         1.00        0.50      0.67
+C#                       0.4115      18        0.43        0.33      0.38
+C++                      0.5271      33        0.67        0.12      0.21
+C/C++                    0.5799      6         1.00        0.50      0.67
+Cad                      0.5137      25        0.59        0.68      0.63
+Canva                    0.4428      12        0.50        0.25      0.33
+Capcut                   1.0000      3         0.00        0.00      0.00
 Cdn                      1.0000      2         0.00        0.00      0.00
-Cfd                      1.0000      1         0.00        0.00      0.00
-Change Management        1.0000      4         0.00        0.00      0.00
-Chat                     1.0000      1         0.00        0.00      0.00
-Chatgpt                  1.0000      10        0.00        0.00      0.00
-CI/CD                    0.5304      51        0.43        0.06      0.10
-Cia                      0.2712      1         1.00        1.00      1.00
-Cisa                     0.5000      4         1.00        0.50      0.67
-Cism                     0.3349      2         0.50        1.00      0.67
-Cissp                    0.3163      3         0.67        0.67      0.67
+Cfd                      0.3615      1         0.33        1.00      0.50
+Change Management        1.0000      7         0.00        0.00      0.00
+Cia                      1.0000      1         0.00        0.00      0.00
+Cisa                     0.5000      4         0.67        0.50      0.57
+Cism                     0.3942      2         0.67        1.00      0.80
+Cissp                    0.4154      3         1.00        0.67      0.80
 Clari                    1.0000      1         0.00        0.00      0.00
 Clean Architecture       1.0000      2         0.00        0.00      0.00
 Clickhouse               1.0000      2         0.00        0.00      0.00
 Clickup                  1.0000      1         0.00        0.00      0.00
-Client Communication     1.0000      3         0.00        0.00      0.00
+Client Communication     1.0000      2         0.00        0.00      0.00
 Client Libraries         1.0000      1         0.00        0.00      0.00
-Cloud                    0.3425      64        0.30        0.61      0.40
+Cloud                    0.4354      56        0.33        0.23      0.27
 Cloud Functions          1.0000      1         0.00        0.00      0.00
 Cloud Messaging          1.0000      1         0.00        0.00      0.00
 Cloud Migration          1.0000      3         0.00        0.00      0.00
 Cloud-Native Platform    1.0000      1         0.00        0.00      0.00
 Cloudflare               1.0000      2         0.00        0.00      0.00
 Cloudfront               1.0000      1         0.00        0.00      0.00
-Cms                      1.0000      4         0.00        0.00      0.00
 Cobit                    1.0000      1         0.00        0.00      0.00
-Color Theory             0.3422      2         0.40        1.00      0.57
 Command Line             1.0000      1         0.00        0.00      0.00
-Communication            1.0000      9         0.00        0.00      0.00
-Competition Analysis     1.0000      1         0.00        0.00      0.00
-Competitive Analysis     1.0000      1         0.00        0.00      0.00
-Competitor Analysis      0.4500      4         0.33        0.25      0.29
-Compute                  1.0000      3         0.00        0.00      0.00
+Communication            1.0000      19        0.00        0.00      0.00
+Competitor Analysis      1.0000      6         0.00        0.00      0.00
+Compute                  1.0000      2         0.00        0.00      0.00
 Computer Vision          1.0000      5         0.00        0.00      0.00
 Conditional Access       1.0000      2         0.00        0.00      0.00
 Configuration            1.0000      2         0.00        0.00      0.00
 Configuration Management 1.0000      2         0.00        0.00      0.00
 Construction Management  1.0000      1         0.00        0.00      0.00
-Containers               0.4576      107       0.43        0.50      0.47
-Content Creation         1.0000      4         0.00        0.00      0.00
-Content Management Systems0.3199      3         0.50        0.33      0.40
-Content Marketing        0.3250      3         0.50        0.33      0.40
-Content Optimization     0.4500      5         0.50        0.20      0.29
-Content Strategy         0.4026      3         0.50        0.33      0.40
-Content Writing          1.0000      4         0.00        0.00      0.00
-Contextual Inquiries     1.0000      1         0.00        0.00      0.00
-Control Testing          1.0000      2         0.00        0.00      0.00
-Controls                 1.0000      2         0.00        0.00      0.00
+Content Management Systems0.4456      17        0.53        0.53      0.53
+Content Marketing        1.0000      3         0.00        0.00      0.00
+Content Writing          0.4038      15        0.47        0.47      0.47
+Control Testing          0.3883      2         0.40        1.00      0.57
 Conversational AI        1.0000      2         0.00        0.00      0.00
-Conversion Optimization  1.0000      1         0.00        0.00      0.00
-Copywriting              1.0000      3         0.00        0.00      0.00
-Core Web Vitals          0.5000      4         0.50        0.25      0.33
-Coreldraw                0.5906      6         0.60        0.50      0.55
+Core Web Vitals          0.5670      4         0.50        0.25      0.33
+Coreldraw                0.5000      6         0.67        0.33      0.44
 Coroutines               1.0000      2         0.00        0.00      0.00
 Cost Optimization        1.0000      8         0.00        0.00      0.00
 Coupa                    1.0000      3         0.00        0.00      0.00
 Cpa                      1.0000      1         0.00        0.00      0.00
-Cpq                      1.0000      2         0.00        0.00      0.00
-Crash Analytics          1.0000      1         0.00        0.00      0.00
 Crashlytics              1.0000      1         0.00        0.00      0.00
-Crawlability             1.0000      1         0.00        0.00      0.00
-Creo                     0.5553      2         1.00        0.50      0.67
-Crisc                    0.3865      3         0.67        0.67      0.67
-CRM                      1.0000      12        0.00        0.00      0.00
-Cro                      1.0000      2         0.00        0.00      0.00
-Cross-Functional Collaboration1.0000      4         0.00        0.00      0.00
-Crowdstrike              1.0000      1         0.00        0.00      0.00
+Crisc                    0.4486      3         0.67        0.67      0.67
+CRM                      1.0000      10        0.00        0.00      0.00
+Cro                      1.0000      4         0.00        0.00      0.00
+Cross-Functional Collaboration1.0000      10        0.00        0.00      0.00
 Crypto                   1.0000      1         0.00        0.00      0.00
 Cryptography             1.0000      1         0.00        0.00      0.00
 Csat                     1.0000      2         0.00        0.00      0.00
-CSS                      0.4076      19        0.33        0.26      0.29
+CSS                      1.0000      19        0.00        0.00      0.00
 Cucumber                 1.0000      2         0.00        0.00      0.00
 Cuda                     1.0000      2         0.00        0.00      0.00
 Customer Service         1.0000      2         0.00        0.00      0.00
 Customer Success         1.0000      2         0.00        0.00      0.00
 Customer Support         1.0000      2         0.00        0.00      0.00
-Cypress                  1.0000      7         0.00        0.00      0.00
+Cypress                  1.0000      5         0.00        0.00      0.00
 Dagger                   1.0000      1         0.00        0.00      0.00
 Dart                     1.0000      1         0.00        0.00      0.00
-Dashboard                1.0000      3         0.00        0.00      0.00
-Dashboarding             1.0000      1         0.00        0.00      0.00
-Dast                     1.0000      1         0.00        0.00      0.00
 Data                     1.0000      3         0.00        0.00      0.00
 Data Analysis Tools      1.0000      2         0.00        0.00      0.00
-Data Analytics           0.5165      46        0.50        0.02      0.04
-Data Engineering         1.0000      30        0.00        0.00      0.00
+Data Analytics           0.4382      43        0.38        0.07      0.12
+Data Engineering         1.0000      33        0.00        0.00      0.00
 Data Governance          1.0000      2         0.00        0.00      0.00
-Data Integration         1.0000      4         0.00        0.00      0.00
+Data Integration         1.0000      2         0.00        0.00      0.00
 Data Loss Prevention     1.0000      2         0.00        0.00      0.00
-Data Modeling            1.0000      8         0.00        0.00      0.00
-Data Models              1.0000      1         0.00        0.00      0.00
-Data Protection          1.0000      2         0.00        0.00      0.00
-Data Quality             1.0000      2         0.00        0.00      0.00
+Data Modeling            1.0000      9         0.00        0.00      0.00
+Data Protection          1.0000      7         0.00        0.00      0.00
+Data Quality             0.2764      3         0.50        0.33      0.40
 Data Science             1.0000      5         0.00        0.00      0.00
-Data Transformation      1.0000      1         0.00        0.00      0.00
-Data Visualization       1.0000      7         0.00        0.00      0.00
+Data Transformation      0.2763      1         0.33        1.00      0.50
+Data Visualization       0.4688      15        1.00        0.07      0.12
 Databricks Data Intelligence Platform1.0000      2         0.00        0.00      0.00
-Datadog                  1.0000      46        0.00        0.00      0.00
+Datadog                  0.4588      46        0.50        0.02      0.04
 Dbt                      1.0000      6         0.00        0.00      0.00
 Debugging                1.0000      2         0.00        0.00      0.00
-Deep Learning            0.4024      16        0.34        0.75      0.47
+Deep Learning            0.5001      16        0.53        0.62      0.57
 Delta Lake               1.0000      4         0.00        0.00      0.00
-Design For Manufacturability1.0000      1         0.00        0.00      0.00
-Design Reviews           1.0000      1         0.00        0.00      0.00
-Design System            1.0000      1         0.00        0.00      0.00
-Design Systems           1.0000      4         0.00        0.00      0.00
-Design Thinking          1.0000      2         0.00        0.00      0.00
-Detection Engineering    1.0000      2         0.00        0.00      0.00
-DevOps                   0.2534      160       0.38        0.82      0.51
+Design For Manufacturability1.0000      4         0.00        0.00      0.00
+Detection Engineering    0.2810      2         0.50        0.50      0.50
+DevOps                   0.4081      127       0.40        0.55      0.46
 DevOps Transformation    1.0000      2         0.00        0.00      0.00
-Devsecops                0.3008      33        0.34        0.48      0.40
-Dfm                      1.0000      3         0.00        0.00      0.00
-Dfx                      1.0000      1         0.00        0.00      0.00
+Devsecops                0.4646      33        0.89        0.52      0.65
 Dhcp                     1.0000      2         0.00        0.00      0.00
 Diary Studies            1.0000      1         0.00        0.00      0.00
-Digital Forensics        1.0000      4         0.00        0.00      0.00
-Digital Marketing        0.3190      2         0.50        0.50      0.50
+Digital Forensics        0.4000      4         1.00        0.25      0.40
+Digital Marketing        1.0000      6         0.00        0.00      0.00
 Digital Operations       1.0000      1         0.00        0.00      0.00
 Digital Transformation   1.0000      2         0.00        0.00      0.00
-Distributed Systems      0.4306      16        0.67        0.25      0.36
+Distributed Systems      0.4528      16        0.71        0.31      0.43
 Docs                     1.0000      1         0.00        0.00      0.00
-Documentation            1.0000      5         0.00        0.00      0.00
+Documentation            1.0000      11        0.00        0.00      0.00
 Documentation Tools      1.0000      3         0.00        0.00      0.00
 Doe                      1.0000      1         0.00        0.00      0.00
 Domain Driven Development1.0000      1         0.00        0.00      0.00
-Domain Monitoring        1.0000      2         0.00        0.00      0.00
+Domain Monitoring        0.3095      2         1.00        0.50      0.67
 Ecs                      1.0000      3         0.00        0.00      0.00
 Edge Functions           1.0000      2         0.00        0.00      0.00
-Editing                  1.0000      2         0.00        0.00      0.00
-Edr                      1.0000      7         0.00        0.00      0.00
 Ehr                      1.0000      1         0.00        0.00      0.00
 Elasticsearch            1.0000      7         0.00        0.00      0.00
 Elixir                   1.0000      1         0.00        0.00      0.00
-Email                    1.0000      3         0.00        0.00      0.00
-Email Marketing          0.4451      3         0.50        0.33      0.40
-Email Protection Tooling 1.0000      2         0.00        0.00      0.00
+Email Marketing          1.0000      7         0.00        0.00      0.00
+Email Protection Tooling 0.3095      2         1.00        0.50      0.67
 Embedded Linux           1.0000      2         0.00        0.00      0.00
 Encryption               1.0000      2         0.00        0.00      0.00
-End-To-End Testing       1.0000      2         0.00        0.00      0.00
-Endpoint Tooling         1.0000      2         0.00        0.00      0.00
-Engineering Drawings     0.3389      3         0.67        0.67      0.67
-English                  1.0000      4         0.00        0.00      0.00
-Erp                      1.0000      7         0.00        0.00      0.00
-Erp Systems              1.0000      2         0.00        0.00      0.00
-Espresso                 1.0000      2         0.00        0.00      0.00
+Endpoint Tooling         0.3095      2         1.00        0.50      0.67
+Engineering Drawings     0.4547      2         0.50        0.50      0.50
+Erp                      0.5342      16        1.00        0.06      0.12
+Espresso                 0.2745      3         0.50        0.33      0.40
 Etabs                    1.0000      1         0.00        0.00      0.00
 Ethernet                 1.0000      1         0.00        0.00      0.00
-Event-Driven Architecture0.4047      31        0.40        0.26      0.31
-Experimentation          1.0000      36        0.00        0.00      0.00
-Facebook                 1.0000      4         0.00        0.00      0.00
-Facebook Ads             1.0000      2         0.00        0.00      0.00
-Fea                      1.0000      4         0.00        0.00      0.00
-Fedramp                  1.0000      3         0.00        0.00      0.00
+Event-Driven Architecture0.3999      31        0.31        0.26      0.28
+Experimentation          0.3616      36        0.31        0.14      0.19
+Fea                      0.5000      4         0.40        0.50      0.44
 Field Studies            1.0000      2         0.00        0.00      0.00
-Figma                    0.3737      24        0.30        0.54      0.39
 Financial Analysis       1.0000      3         0.00        0.00      0.00
 Financial Modeling       1.0000      6         0.00        0.00      0.00
-Financial Reporting      1.0000      2         0.00        0.00      0.00
+Financial Reporting      1.0000      3         0.00        0.00      0.00
 Financial Statement Analysis1.0000      1         0.00        0.00      0.00
 Fine-Tuning              1.0000      1         0.00        0.00      0.00
 Fintech                  1.0000      2         0.00        0.00      0.00
@@ -313,252 +318,200 @@ Firmware                 1.0000      1         0.00        0.00      0.00
 Flink                    1.0000      1         0.00        0.00      0.00
 Fluid Dynamics           1.0000      1         0.00        0.00      0.00
 Flutter                  1.0000      3         0.00        0.00      0.00
-Forecasting              0.2693      3         1.00        0.33      0.50
+Forecasting              1.0000      4         0.00        0.00      0.00
 Fraud Detection          1.0000      2         0.00        0.00      0.00
-Fraud Detection Tools    1.0000      1         0.00        0.00      0.00
-Freight Management       1.0000      2         0.00        0.00      0.00
-Frontend                 1.0000      5         0.00        0.00      0.00
-Frontend Development     1.0000      2         0.00        0.00      0.00
+Fraud Detection Tools    0.2697      1         1.00        1.00      1.00
+Frontend Development     1.0000      38        0.00        0.00      0.00
 Full-Stack               1.0000      4         0.00        0.00      0.00
-Gd&t                     1.0000      6         0.00        0.00      0.00
-Gdpr                     0.3591      25        0.40        0.08      0.13
+Gd&t                     0.5085      12        0.55        0.50      0.52
+Gdpr                     0.4010      25        1.00        0.04      0.08
 Gem                      1.0000      2         0.00        0.00      0.00
-GenAI                    0.3226      48        0.48        0.65      0.55
-Generative Engine Optimization0.2698      1         0.50        1.00      0.67
-Geo                      0.4899      3         0.50        0.33      0.40
+GenAI                    0.3188      45        0.41        0.64      0.50
+Generative Engine Optimization1.0000      1         0.00        0.00      0.00
+GEO                      1.0000      3         0.00        0.00      0.00
 Geolocation              1.0000      1         0.00        0.00      0.00
 Gint                     1.0000      1         0.00        0.00      0.00
 Gis                      1.0000      2         0.00        0.00      0.00
-Git                      0.3637      121       0.32        0.66      0.43
-GitHub                   1.0000      1         0.00        0.00      0.00
+Git                      0.3997      121       0.41        0.59      0.48
 Gmail                    1.0000      2         0.00        0.00      0.00
-Go                       0.3291      164       0.34        0.57      0.42
-Google Ads               0.6660      7         0.33        0.14      0.20
-Google Analytics         0.5422      32        0.95        0.62      0.75
-Google Business Profile  0.3328      1         0.50        1.00      0.67
+Go                       0.3556      164       0.33        0.52      0.40
+Google Ads               0.5404      7         0.33        0.43      0.38
+Google Analytics         0.2800      32        0.59        0.62      0.61
+Google Business Profile  1.0000      1         0.00        0.00      0.00
 Google Gemini            1.0000      1         0.00        0.00      0.00
-Google Keyword Planner   0.4500      4         0.50        0.25      0.33
-Google My Business       0.3050      2         0.50        0.50      0.50
+Google Keyword Planner   1.0000      3         0.00        0.00      0.00
+Google My Business       1.0000      2         0.00        0.00      0.00
 Google Play              1.0000      2         0.00        0.00      0.00
-Google Tag Manager       0.4678      3         0.50        0.33      0.40
-Google Trends            0.2784      1         0.50        1.00      0.67
-Governance               1.0000      19        0.00        0.00      0.00
+Google Tag Manager       1.0000      3         0.00        0.00      0.00
+Google Trends            1.0000      1         0.00        0.00      0.00
+Governance               0.3383      54        0.33        0.35      0.34
 Gps                      1.0000      2         0.00        0.00      0.00
 Gpu                      1.0000      6         0.00        0.00      0.00
 Grading                  1.0000      1         0.00        0.00      0.00
-Gradle                   1.0000      2         0.00        0.00      0.00
+Gradle                   0.2818      2         1.00        0.50      0.67
 Grafana                  1.0000      26        0.00        0.00      0.00
-Graphic Design           0.3308      3         1.00        0.33      0.50
-Grc                      1.0000      14        0.00        0.00      0.00
 Greenhouse               1.0000      3         0.00        0.00      0.00
 Groovy                   1.0000      1         0.00        0.00      0.00
-Gst                      1.0000      1         0.00        0.00      0.00
+Gst                      0.2906      2         0.33        0.50      0.40
 Hadoop                   1.0000      6         0.00        0.00      0.00
 Hardware                 1.0000      2         0.00        0.00      0.00
 Hardware Integration     1.0000      2         0.00        0.00      0.00
-Headings                 0.2626      1         0.50        1.00      0.67
 Heat Exchangers          1.0000      1         0.00        0.00      0.00
 Hex                      1.0000      4         0.00        0.00      0.00
 Hexagonal Architecture   1.0000      1         0.00        0.00      0.00
-Highly Available Systems 1.0000      2         0.00        0.00      0.00
+Highly Available Systems 0.3131      2         0.67        1.00      0.80
 Hipaa                    1.0000      3         0.00        0.00      0.00
 Hotjar                   1.0000      2         0.00        0.00      0.00
 Hris                     1.0000      1         0.00        0.00      0.00
 Hrms                     1.0000      2         0.00        0.00      0.00
-HTML                     0.4440      22        0.35        0.27      0.31
-HTML/CSS                 1.0000      3         0.00        0.00      0.00
-HTTPS                    1.0000      2         0.00        0.00      0.00
+HTML                     0.4167      26        0.30        0.27      0.29
+HTML/CSS                 1.0000      2         0.00        0.00      0.00
 Hubspot                  1.0000      6         0.00        0.00      0.00
-Hugging Face             0.3046      3         0.67        0.67      0.67
+Hugging Face             0.3944      3         0.67        0.67      0.67
 Hvac                     1.0000      2         0.00        0.00      0.00
 Hyper-V                  1.0000      2         0.00        0.00      0.00
 I2c                      1.0000      1         0.00        0.00      0.00
 IaaS                     1.0000      1         0.00        0.00      0.00
 Idea                     1.0000      1         0.00        0.00      0.00
 Identity                 1.0000      2         0.00        0.00      0.00
-Identity And Access Management1.0000      20        0.00        0.00      0.00
+Identity And Access Management1.0000      21        0.00        0.00      0.00
 Ids                      1.0000      4         0.00        0.00      0.00
-Illustrator              0.4500      8         0.33        0.12      0.18
-Image Optimization       0.2754      1         0.50        1.00      0.67
+Illustrator              0.4912      6         0.50        0.17      0.25
+Image Optimization       1.0000      1         0.00        0.00      0.00
 In-App Messaging         1.0000      2         0.00        0.00      0.00
-Indesign                 0.5000      6         0.33        0.17      0.22
-Indexing                 1.0000      3         0.00        0.00      0.00
-Inference                1.0000      3         0.00        0.00      0.00
+Indesign                 0.5000      5         0.50        0.20      0.29
+Inference                1.0000      2         0.00        0.00      0.00
 Infiniband               1.0000      1         0.00        0.00      0.00
 Infrastructure           1.0000      12        0.00        0.00      0.00
-Injection Molding        1.0000      4         0.00        0.00      0.00
-Instagram                0.4000      4         0.33        0.25      0.29
-Instagram Ads            1.0000      1         0.00        0.00      0.00
+Injection Molding        1.0000      2         0.00        0.00      0.00
 Integrations             1.0000      4         0.00        0.00      0.00
-Internal Audit           0.3287      2         0.40        1.00      0.57
 Internal Controls        1.0000      2         0.00        0.00      0.00
-Internal Linking         0.4500      4         0.50        0.25      0.33
-Interviews               1.0000      4         0.00        0.00      0.00
-Intune                   1.0000      3         0.00        0.00      0.00
-Inventory Audit          1.0000      1         0.00        0.00      0.00
+Interviews               1.0000      3         0.00        0.00      0.00
+Intune                   1.0000      2         0.00        0.00      0.00
 Inventory Management     1.0000      5         0.00        0.00      0.00
 Invision                 1.0000      1         0.00        0.00      0.00
-Invoicing                0.2638      3         0.40        0.67      0.50
-Ios                      1.0000      13        0.00        0.00      0.00
+Invoicing                1.0000      4         0.00        0.00      0.00
+Ios                      0.4808      13        0.30        0.23      0.26
 Iot                      1.0000      6         0.00        0.00      0.00
 Ips                      1.0000      2         0.00        0.00      0.00
 Ironclad                 1.0000      1         0.00        0.00      0.00
-Iso                      1.0000      2         0.00        0.00      0.00
-Iso 27001                1.0000      14        0.00        0.00      0.00
-Iso 9001                 1.0000      1         0.00        0.00      0.00
 Istio                    1.0000      5         0.00        0.00      0.00
-It Audit                 1.0000      2         0.00        0.00      0.00
-It Audit Methodologies   1.0000      1         0.00        0.00      0.00
-It Governance            0.2909      2         1.00        0.50      0.67
-Itgc                     0.3448      2         0.40        1.00      0.57
+It Governance            0.3205      2         0.40        1.00      0.57
+Itgc                     0.4385      2         0.33        0.50      0.40
 Itil                     1.0000      2         0.00        0.00      0.00
-Java                     0.4146      68        0.35        0.46      0.39
-JavaScript               0.4439      58        0.33        0.02      0.03
+Java                     0.5153      71        0.48        0.15      0.23
+JavaScript               0.4458      58        0.33        0.05      0.09
 Jetpack Compose          1.0000      2         0.00        0.00      0.00
-Jmeter                   1.0000      3         0.00        0.00      0.00
-Journey Maps             1.0000      1         0.00        0.00      0.00
-JSON                     1.0000      5         0.00        0.00      0.00
-Junit                    1.0000      1         0.00        0.00      0.00
+Jmeter                   1.0000      2         0.00        0.00      0.00
+JSON                     1.0000      4         0.00        0.00      0.00
+Junit                    1.0000      2         0.00        0.00      0.00
 Kanban                   1.0000      2         0.00        0.00      0.00
 Kernel                   1.0000      1         0.00        0.00      0.00
-Keyword Research         0.5058      15        0.78        0.93      0.85
 Kibana                   1.0000      3         0.00        0.00      0.00
-Kotlin                   1.0000      19        0.00        0.00      0.00
+Kotlin                   0.3873      21        0.37        0.33      0.35
 Kubeflow                 1.0000      1         0.00        0.00      0.00
-Kubernetes               0.4934      13        1.00        0.08      0.14
 Kyc                      1.0000      1         0.00        0.00      0.00
 Lakehouse                1.0000      2         0.00        0.00      0.00
-Landing Page Optimization1.0000      1         0.00        0.00      0.00
-Layout Design            0.3609      2         0.33        0.50      0.40
-Leadership               1.0000      3         0.00        0.00      0.00
-Link Building            0.5881      7         0.75        0.43      0.55
-Linkedin                 1.0000      6         0.00        0.00      0.00
-Linkedin Ads             1.0000      2         0.00        0.00      0.00
-Linkedin Recruiter       1.0000      3         0.00        0.00      0.00
+Leadership               1.0000      4         0.00        0.00      0.00
+Link Building            0.6047      7         0.44        0.57      0.50
 Linkerd                  1.0000      2         0.00        0.00      0.00
-Linux                    0.3011      73        0.33        0.53      0.41
-LLMs                     0.3830      42        0.53        0.67      0.59
+Linux                    0.4864      67        0.48        0.34      0.40
+LLMs                     0.3316      39        0.56        0.79      0.66
 Load Balancing           1.0000      2         0.00        0.00      0.00
-Logistics                1.0000      3         0.00        0.00      0.00
-Logistics Coordination   1.0000      1         0.00        0.00      0.00
 Logistics Management Software1.0000      1         0.00        0.00      0.00
-Logistics Software       0.2941      3         0.33        0.67      0.44
-Looker                   0.3163      20        0.33        0.20      0.25
-Looker Studio            0.4407      3         0.50        0.33      0.40
+Logistics Software       0.2877      3         0.40        0.67      0.50
+Looker                   0.3318      20        0.50        0.30      0.38
+Looker Studio            1.0000      4         0.00        0.00      0.00
 Low-Code                 1.0000      1         0.00        0.00      0.00
 Lpile                    1.0000      1         0.00        0.00      0.00
 Lucidchart               1.0000      1         0.00        0.00      0.00
-Machining                1.0000      3         0.00        0.00      0.00
+Machining                1.0000      2         0.00        0.00      0.00
 Macos                    1.0000      6         0.00        0.00      0.00
-Magento                  0.2563      1         0.50        1.00      0.67
+Magento                  1.0000      1         0.00        0.00      0.00
 Mailchimp                1.0000      1         0.00        0.00      0.00
-Manual Testing           1.0000      2         0.00        0.00      0.00
-Manufacturing Processes  1.0000      2         0.00        0.00      0.00
 Markdown                 1.0000      1         0.00        0.00      0.00
-Market Analysis          1.0000      1         0.00        0.00      0.00
-Market Research          1.0000      1         0.00        0.00      0.00
+Market Research          1.0000      6         0.00        0.00      0.00
 Marketing Automation     1.0000      2         0.00        0.00      0.00
 Marketo                  1.0000      4         0.00        0.00      0.00
 Mat 3d                   1.0000      1         0.00        0.00      0.00
-Material Selection       0.3987      3         1.00        0.33      0.50
+Material Selection       1.0000      4         0.00        0.00      0.00
 Matlab                   1.0000      2         0.00        0.00      0.00
 Maze                     1.0000      2         0.00        0.00      0.00
-MCP                      0.3000      5         0.07        0.20      0.11
-Mechanical Design        0.5000      6         0.67        0.33      0.44
+MCP                      0.3000      5         0.07        0.40      0.12
+Mechanical Design        0.5537      6         0.40        0.33      0.36
 Mechatronics             1.0000      1         0.00        0.00      0.00
 Medallia                 1.0000      2         0.00        0.00      0.00
-Meta                     1.0000      3         0.00        0.00      0.00
-Meta Ads                 0.4500      4         0.50        0.25      0.33
-Meta Descriptions        1.0000      1         0.00        0.00      0.00
-Meta Tags                0.4682      3         0.50        0.33      0.40
+Meta Ads                 1.0000      8         0.00        0.00      0.00
 Metadata                 1.0000      1         0.00        0.00      0.00
 Mfa                      1.0000      2         0.00        0.00      0.00
-Microservices            0.4490      37        0.36        0.14      0.20
+Microservices            0.4894      37        0.38        0.14      0.20
 Microsoft Clarity        1.0000      2         0.00        0.00      0.00
-Microsoft Copilot        1.0000      2         0.00        0.00      0.00
+Microsoft Copilot        0.2512      2         1.00        0.50      0.67
 Microsoft Defender       1.0000      1         0.00        0.00      0.00
 Microsoft Outlook        1.0000      2         0.00        0.00      0.00
-Microsoft Sentinel       0.2571      2         1.00        0.50      0.67
 Microsoft Teams          1.0000      2         0.00        0.00      0.00
 Migration                1.0000      1         0.00        0.00      0.00
 Miro                     1.0000      2         0.00        0.00      0.00
 Mitre Att&ck             1.0000      1         0.00        0.00      0.00
 Mixpanel                 1.0000      2         0.00        0.00      0.00
-MLOps                    0.4185      31        1.00        0.03      0.06
-Mobile                   1.0000      3         0.00        0.00      0.00
-Mobile Development       1.0000      3         0.00        0.00      0.00
+MLOps                    1.0000      31        0.00        0.00      0.00
+Mobile Development       0.4000      9         1.00        0.11      0.20
 Mobile Testing           1.0000      2         0.00        0.00      0.00
-MongoDB Atlas            0.4438      10        0.67        0.20      0.31
-Motion Graphics          0.3322      3         0.33        0.33      0.33
-Ms Project               1.0000      2         0.00        0.00      0.00
+MongoDB Atlas            0.4067      10        0.33        0.30      0.32
+Motion Graphics          0.3109      3         0.50        0.33      0.40
+Ms Project               1.0000      1         0.00        0.00      0.00
 MVP                      1.0000      1         0.00        0.00      0.00
-Mvvm                     1.0000      3         0.00        0.00      0.00
+Mvvm                     1.0000      4         0.00        0.00      0.00
 N8n                      1.0000      5         0.00        0.00      0.00
 Nccl                     1.0000      1         0.00        0.00      0.00
-Nessus                   1.0000      1         0.00        0.00      0.00
 Netsuite                 1.0000      5         0.00        0.00      0.00
-Networking               0.3530      90        0.31        0.41      0.35
+Networking               0.3851      88        0.34        0.33      0.33
 New Relic                1.0000      7         0.00        0.00      0.00
-Next.js                  1.0000      6         0.00        0.00      0.00
-Nist                     1.0000      14        0.00        0.00      0.00
-Nist Csf                 1.0000      2         0.00        0.00      0.00
-NLP                      1.0000      15        0.00        0.00      0.00
-Node.js                  0.4406      19        0.75        0.16      0.26
+NLP                      0.4133      16        0.32        0.50      0.39
+Node.js                  0.4837      19        0.45        0.26      0.33
 Notion                   1.0000      2         0.00        0.00      0.00
 Npm                      1.0000      2         0.00        0.00      0.00
 Nps                      1.0000      2         0.00        0.00      0.00
-Nx                       0.5022      3         0.50        0.33      0.40
+Nx                       0.5484      3         1.00        0.33      0.50
 Objective-C              1.0000      2         0.00        0.00      0.00
-Observability            0.3935      52        0.30        0.25      0.27
+Observability            0.4127      48        0.31        0.23      0.26
 Oci                      1.0000      2         0.00        0.00      0.00
-Off-Page Optimization    0.4000      4         0.67        0.50      0.57
-Office Productivity      0.3438      76        0.30        0.28      0.29
+Off-Page Optimization    0.5000      4         0.33        0.25      0.29
+Office Productivity      0.3625      77        0.30        0.23      0.26
 Okta                     1.0000      3         0.00        0.00      0.00
 On-Call Rotation         1.0000      2         0.00        0.00      0.00
-On-Page Optimization     0.4000      4         0.50        0.50      0.50
 On-Premise Infrastructure1.0000      2         0.00        0.00      0.00
 Onboarding               1.0000      1         0.00        0.00      0.00
-Onshape                  1.0000      2         0.00        0.00      0.00
 Oop                      1.0000      2         0.00        0.00      0.00
 Open Source              1.0000      2         0.00        0.00      0.00
-OpenAI                   1.0000      10        0.00        0.00      0.00
 Opensearch               1.0000      2         0.00        0.00      0.00
 Openshift                1.0000      1         0.00        0.00      0.00
-Openstack                1.0000      3         0.00        0.00      0.00
+Openstack                0.2527      3         1.00        0.33      0.50
 Opentelemetry            1.0000      3         0.00        0.00      0.00
-Operating Systems        1.0000      1         0.00        0.00      0.00
+Operating Systems        1.0000      10        0.00        0.00      0.00
 Oracle Fusion            1.0000      1         0.00        0.00      0.00
-Outreach                 1.0000      2         0.00        0.00      0.00
 Owasp Top 10             1.0000      1         0.00        0.00      0.00
 PaaS                     1.0000      2         0.00        0.00      0.00
 Pagerduty                1.0000      1         0.00        0.00      0.00
 Partner Integrations     1.0000      1         0.00        0.00      0.00
-Patch Management         1.0000      1         0.00        0.00      0.00
 Payment Processing       1.0000      2         0.00        0.00      0.00
-Payments                 1.0000      5         0.00        0.00      0.00
-Payroll                  1.0000      2         0.00        0.00      0.00
-Pci Dss                  1.0000      5         0.00        0.00      0.00
-Penetration Testing      1.0000      4         0.00        0.00      0.00
+Payments                 0.4000      5         0.50        0.20      0.29
+Payroll                  1.0000      3         0.00        0.00      0.00
+Penetration Testing      1.0000      6         0.00        0.00      0.00
 Performance Marketing    1.0000      1         0.00        0.00      0.00
 Performance Tuning       1.0000      5         0.00        0.00      0.00
-Perplexity               0.3514      3         0.50        0.33      0.40
-Persona Creation         1.0000      1         0.00        0.00      0.00
-Personas                 1.0000      2         0.00        0.00      0.00
-Pfmea                    1.0000      1         0.00        0.00      0.00
 Php                      1.0000      2         0.00        0.00      0.00
 Pivot Tables             1.0000      2         0.00        0.00      0.00
-Platform Engineering     0.4181      71        0.47        0.44      0.45
+Platform Engineering     0.4056      128       0.44        0.64      0.52
 Plaxis                   1.0000      1         0.00        0.00      0.00
-Playwright               1.0000      8         0.00        0.00      0.00
-Plm                      1.0000      2         0.00        0.00      0.00
+Playwright               1.0000      6         0.00        0.00      0.00
 Policy Design            1.0000      1         0.00        0.00      0.00
 Policy Development       1.0000      1         0.00        0.00      0.00
 Power Apps               1.0000      2         0.00        0.00      0.00
 Power Automate           1.0000      2         0.00        0.00      0.00
-Power BI                 0.3672      26        0.33        0.08      0.12
-Ppc                      0.4318      2         0.50        0.50      0.50
+Power BI                 0.3899      26        1.00        0.04      0.07
+Ppc                      1.0000      3         0.00        0.00      0.00
 Premiere Pro             1.0000      4         0.00        0.00      0.00
-Presentation             1.0000      2         0.00        0.00      0.00
 Pre-Sales                1.0000      1         0.00        0.00      0.00
 Privacy                  1.0000      2         0.00        0.00      0.00
 Problem Solving          1.0000      3         0.00        0.00      0.00
@@ -566,260 +519,187 @@ Process Analysis         1.0000      2         0.00        0.00      0.00
 Process Automation       1.0000      3         0.00        0.00      0.00
 Process Improvement      1.0000      3         0.00        0.00      0.00
 Process Optimization     1.0000      1         0.00        0.00      0.00
-Procurement              1.0000      2         0.00        0.00      0.00
 Product Analytics        1.0000      2         0.00        0.00      0.00
 Product Development      1.0000      1         0.00        0.00      0.00
-Product Management       1.0000      2         0.00        0.00      0.00
-Product Strategy         1.0000      2         0.00        0.00      0.00
-Production Operations    1.0000      1         0.00        0.00      0.00
-Project Management       1.0000      10        0.00        0.00      0.00
-Project Planning         1.0000      2         0.00        0.00      0.00
-Prometheus               1.0000      20        0.00        0.00      0.00
-Prompt Engineering       0.5696      13        0.33        0.23      0.27
-Proofreading             1.0000      2         0.00        0.00      0.00
+Product Strategy         1.0000      3         0.00        0.00      0.00
+Production Operations    1.0000      4         0.00        0.00      0.00
+Project Planning         1.0000      13        0.00        0.00      0.00
+Prometheus               1.0000      21        0.00        0.00      0.00
+Prompt Engineering       0.5209      13        0.80        0.31      0.44
 Protopie                 1.0000      1         0.00        0.00      0.00
-Prototype Development    1.0000      2         0.00        0.00      0.00
-Prototyping              1.0000      5         0.00        0.00      0.00
-Push Notifications       1.0000      2         0.00        0.00      0.00
 Pypi                     1.0000      2         0.00        0.00      0.00
 Pyspark                  1.0000      2         0.00        0.00      0.00
-Python                   0.4289      542       0.63        0.99      0.77
-PyTorch                  1.0000      6         0.00        0.00      0.00
-Qradar                   1.0000      1         0.00        0.00      0.00
-Qualitative Research     1.0000      8         0.00        0.00      0.00
-Quality Engineering      1.0000      1         0.00        0.00      0.00
-Qualtrics                1.0000      2         0.00        0.00      0.00
-Quantitative Research    1.0000      9         0.00        0.00      0.00
+Python                   0.3318      540       0.60        1.00      0.75
+PyTorch                  1.0000      7         0.00        0.00      0.00
+Qualitative Research     1.0000      7         0.00        0.00      0.00
+Quality Engineering      1.0000      8         0.00        0.00      0.00
+Qualtrics                1.0000      3         0.00        0.00      0.00
+Quantitative Research    1.0000      8         0.00        0.00      0.00
 Query Optimization       1.0000      3         0.00        0.00      0.00
 Quickbooks               1.0000      2         0.00        0.00      0.00
-R                        1.0000      47        0.00        0.00      0.00
-RAG                      0.3711      20        0.33        0.80      0.46
-Rank Math                0.3216      1         0.50        1.00      0.67
-Rapid Prototyping        1.0000      1         0.00        0.00      0.00
-Rcc                      1.0000      1         0.00        0.00      0.00
+R                        0.2810      47        0.38        0.11      0.17
+RAG                      0.3897      20        0.37        0.85      0.52
+Rank Math                1.0000      1         0.00        0.00      0.00
+RCC                      1.0000      1         0.00        0.00      0.00
 Rcdc                     1.0000      1         0.00        0.00      0.00
-React                    1.0000      31        0.00        0.00      0.00
 Real-Time Systems        1.0000      1         0.00        0.00      0.00
 Realtime                 1.0000      2         0.00        0.00      0.00
 Record Keeping           1.0000      2         0.00        0.00      0.00
-Recruitment Software     1.0000      2         0.00        0.00      0.00
+Recruitment Software     1.0000      4         0.00        0.00      0.00
 Redis                    1.0000      14        0.00        0.00      0.00
-Redshift                 1.0000      1         0.00        0.00      0.00
+Redshift                 1.0000      2         0.00        0.00      0.00
 Replication              1.0000      3         0.00        0.00      0.00
-Reporting Tools          1.0000      3         0.00        0.00      0.00
-Requirements Management  1.0000      2         0.00        0.00      0.00
-Research                 1.0000      5         0.00        0.00      0.00
-Research Synthesis       1.0000      1         0.00        0.00      0.00
-Responsive Design        1.0000      2         0.00        0.00      0.00
-REST Assured             1.0000      3         0.00        0.00      0.00
+Reporting Tools          1.0000      4         0.00        0.00      0.00
+Requirements Management  1.0000      3         0.00        0.00      0.00
+REST Assured             0.2539      3         1.00        0.33      0.50
 Retool                   1.0000      1         0.00        0.00      0.00
 Retrofit                 1.0000      2         0.00        0.00      0.00
-Revit                    1.0000      2         0.00        0.00      0.00
-Risk Analysis            1.0000      2         0.00        0.00      0.00
-Risk Assessment          0.4164      16        0.50        0.25      0.33
-Risk Management          0.4500      9         1.00        0.11      0.20
+Revit                    1.0000      1         0.00        0.00      0.00
+Risk Management          0.3703      25        0.40        0.24      0.30
 Rls                      1.0000      1         0.00        0.00      0.00
 Robotics                 1.0000      2         0.00        0.00      0.00
-Robots.txt               1.0000      2         0.00        0.00      0.00
 Room                     1.0000      2         0.00        0.00      0.00
-Root Cause Analysis      1.0000      4         0.00        0.00      0.00
+Root Cause Analysis      1.0000      6         0.00        0.00      0.00
 Route Optimization       1.0000      1         0.00        0.00      0.00
-Ruby                     1.0000      7         0.00        0.00      0.00
+Ruby                     0.4500      7         0.50        0.14      0.22
 Ruby On Rails            1.0000      1         0.00        0.00      0.00
-Runbooks                 1.0000      2         0.00        0.00      0.00
+Runbooks                 0.3469      2         1.00        0.50      0.67
 Rust                     1.0000      8         0.00        0.00      0.00
-SaaS                     1.0000      17        0.00        0.00      0.00
-Safe                     1.0000      2         0.00        0.00      0.00
-Salesforce               0.3947      23        1.00        0.04      0.08
-Salesforce.com           1.0000      1         0.00        0.00      0.00
-Sap                      1.0000      9         0.00        0.00      0.00
+SaaS                     0.4247      12        1.00        0.08      0.15
+Safe                     1.0000      1         0.00        0.00      0.00
+Salesforce               0.3778      26        0.44        0.15      0.23
 Sap Ariba                1.0000      1         0.00        0.00      0.00
-Sap Mm                   1.0000      2         0.00        0.00      0.00
-Sap S/4hana              1.0000      2         0.00        0.00      0.00
-Sast                     1.0000      2         0.00        0.00      0.00
 Scala                    1.0000      12        0.00        0.00      0.00
 Scalable Architecture    1.0000      3         0.00        0.00      0.00
 Scalable Services        1.0000      1         0.00        0.00      0.00
-Scalable Systems         0.4000      4         1.00        0.75      0.86
+Scalable Systems         0.5000      4         1.00        0.75      0.86
 Scheduling               1.0000      2         0.00        0.00      0.00
-Schema                   0.3044      1         0.50        1.00      0.67
-Schema Markup            0.5606      4         0.50        0.25      0.33
+Schema Markup            0.5984      5         0.50        0.20      0.29
 Scim                     1.0000      3         0.00        0.00      0.00
 SDK                      1.0000      2         0.00        0.00      0.00
-Secrets Management       1.0000      4         0.00        0.00      0.00
+Secrets Management       1.0000      3         0.00        0.00      0.00
 Secure Coding            1.0000      1         0.00        0.00      0.00
 Secure Coding Practices  1.0000      1         0.00        0.00      0.00
-Security                 0.4021      224       0.60        0.65      0.62
+Security                 0.3620      236       0.57        0.71      0.63
 Security+                1.0000      1         0.00        0.00      0.00
-Segmentation             1.0000      2         0.00        0.00      0.00
+Segmentation             1.0000      1         0.00        0.00      0.00
 Selenium                 1.0000      6         0.00        0.00      0.00
-Sem                      0.3192      3         0.50        0.33      0.40
+Sem                      1.0000      2         0.00        0.00      0.00
 Sensors                  1.0000      2         0.00        0.00      0.00
-Sentinelone              1.0000      1         0.00        0.00      0.00
-SEO                      0.4969      36        0.96        0.72      0.83
+SEO                      0.3035      42        0.86        0.71      0.78
 Service Mesh             1.0000      2         0.00        0.00      0.00
 Service-Oriented Architecture1.0000      1         0.00        0.00      0.00
 Servicenow               1.0000      5         0.00        0.00      0.00
 Sharepoint               1.0000      3         0.00        0.00      0.00
-Sheet Metal              1.0000      4         0.00        0.00      0.00
-Sheet Metal Design       1.0000      2         0.00        0.00      0.00
-Shell                    1.0000      2         0.00        0.00      0.00
+Sheet Metal              1.0000      3         0.00        0.00      0.00
+Shell                    1.0000      31        0.00        0.00      0.00
 Shipping                 1.0000      2         0.00        0.00      0.00
 Shipping Documentation   1.0000      1         0.00        0.00      0.00
 Shopify                  1.0000      4         0.00        0.00      0.00
-Siem                     0.6012      24        1.00        0.04      0.08
-Siemens Nx               1.0000      1         0.00        0.00      0.00
-Simulation               0.4373      3         0.50        0.33      0.40
-Site Speed Optimization  0.3141      1         0.50        1.00      0.67
+Simulation               0.4900      3         0.50        0.33      0.40
+Site Speed Optimization  1.0000      1         0.00        0.00      0.00
 Six Sigma                1.0000      2         0.00        0.00      0.00
 Sketch                   1.0000      4         0.00        0.00      0.00
 Slack                    1.0000      8         0.00        0.00      0.00
 Slope/W                  1.0000      1         0.00        0.00      0.00
-Smo                      0.3614      2         0.50        1.00      0.67
-Snmp                     1.0000      2         0.00        0.00      0.00
-Soar                     0.4027      12        1.00        0.08      0.15
-Soc                      1.0000      2         0.00        0.00      0.00
-Soc 2                    0.4380      16        0.50        0.06      0.11
-Social Media             1.0000      6         0.00        0.00      0.00
-Social Media Marketing   1.0000      2         0.00        0.00      0.00
-Social Media Platforms   1.0000      1         0.00        0.00      0.00
+Smo                      0.3933      2         0.33        0.50      0.40
+Snmp                     1.0000      1         0.00        0.00      0.00
+Social Media Marketing   1.0000      13        0.00        0.00      0.00
 Software Engineering     1.0000      17        0.00        0.00      0.00
-Software Tools           0.3551      28        0.30        0.11      0.16
-Solidworks               0.4330      10        0.38        0.90      0.53
-Sox                      1.0000      4         0.00        0.00      0.00
+Software Tools           0.3810      28        0.31        0.14      0.20
+Sox                      0.4000      4         0.33        0.25      0.29
 Spark                    1.0000      31        0.00        0.00      0.00
-Splunk                   1.0000      19        0.00        0.00      0.00
 Sprinklr                 1.0000      2         0.00        0.00      0.00
 Spss                     1.0000      2         0.00        0.00      0.00
-SQL                      0.4968      498       0.66        0.86      0.75
-Staad                    1.0000      4         0.00        0.00      0.00
-Stakeholder Communication1.0000      2         0.00        0.00      0.00
-Stakeholder Management   1.0000      5         0.00        0.00      0.00
-Statistical Analysis     0.4072      345       0.66        0.87      0.75
+SQL                      0.3965      508       0.59        0.98      0.74
+Staad                    0.5000      4         0.50        0.25      0.33
+Statistical Analysis     0.4043      345       0.63        0.83      0.72
 Statistical Tools        1.0000      1         0.00        0.00      0.00
-Storage                  1.0000      7         0.00        0.00      0.00
-Storytelling             1.0000      2         0.00        0.00      0.00
-Strategic Planning       1.0000      1         0.00        0.00      0.00
+Strategic Planning       1.0000      2         0.00        0.00      0.00
 Structural Analysis      1.0000      4         0.00        0.00      0.00
 Structural Design        1.0000      1         0.00        0.00      0.00
-Structured Data          0.4973      3         0.50        0.33      0.40
+Structured Data          0.3996      3         0.50        0.33      0.40
 Subscription Management  1.0000      1         0.00        0.00      0.00
-Supplier Management      1.0000      1         0.00        0.00      0.00
-Supply Chain             1.0000      2         0.00        0.00      0.00
-Supply Chain Management  1.0000      2         0.00        0.00      0.00
+Supply Chain             0.4607      10        1.00        0.30      0.46
 Surveys                  1.0000      4         0.00        0.00      0.00
-Swift                    1.0000      8         0.00        0.00      0.00
+Swift                    0.5560      8         0.50        0.12      0.20
 Swiftui                  1.0000      2         0.00        0.00      0.00
 Switching                1.0000      1         0.00        0.00      0.00
-System Architecture      1.0000      4         0.00        0.00      0.00
+System Architecture      1.0000      3         0.00        0.00      0.00
 System Design            1.0000      3         0.00        0.00      0.00
-Tableau                  0.4398      29        1.00        0.10      0.19
+Tableau                  0.4010      29        0.33        0.10      0.16
 Tally                    1.0000      2         0.00        0.00      0.00
-TCP/IP                   1.0000      4         0.00        0.00      0.00
-Tdd                      1.0000      2         0.00        0.00      0.00
+TCP/IP                   1.0000      5         0.00        0.00      0.00
+Tdd                      0.3271      2         1.00        0.50      0.67
 Teamcenter               1.0000      2         0.00        0.00      0.00
-Technical Documentation  1.0000      4         0.00        0.00      0.00
+Technical Documentation  1.0000      6         0.00        0.00      0.00
 Technical Support        1.0000      2         0.00        0.00      0.00
-Technical Writing        1.0000      3         0.00        0.00      0.00
-Technical Writing Tools  1.0000      1         0.00        0.00      0.00
-Telemetry                1.0000      2         0.00        0.00      0.00
 Telephone                1.0000      1         0.00        0.00      0.00
 Temporal                 1.0000      2         0.00        0.00      0.00
 TensorFlow               1.0000      6         0.00        0.00      0.00
 Test Automation Frameworks1.0000      1         0.00        0.00      0.00
-Testing                  1.0000      22        0.00        0.00      0.00
+Testing                  0.3575      22        0.39        0.32      0.35
 Testrail                 1.0000      2         0.00        0.00      0.00
-Thermal Analysis         0.4243      3         0.50        0.33      0.40
+Thermal Analysis         0.3921      2         0.50        0.50      0.50
 Thermal Design           1.0000      1         0.00        0.00      0.00
-Thermal Management       1.0000      3         0.00        0.00      0.00
+Thermal Management       1.0000      1         0.00        0.00      0.00
 Thermodynamics           1.0000      1         0.00        0.00      0.00
-Threat Detection         1.0000      2         0.00        0.00      0.00
-Threat Hunting           1.0000      8         0.00        0.00      0.00
-Threat Intelligence      1.0000      2         0.00        0.00      0.00
-Threat Modeling          1.0000      4         0.00        0.00      0.00
-Tiktok                   0.2685      3         0.50        0.33      0.40
 Time Series              1.0000      2         0.00        0.00      0.00
-Tls                      1.0000      1         0.00        0.00      0.00
-Tolerance Analysis       0.4831      2         1.00        0.50      0.67
 Training                 1.0000      2         0.00        0.00      0.00
-Transaction Monitoring   1.0000      2         0.00        0.00      0.00
+Transaction Monitoring   0.2587      2         1.00        0.50      0.67
 Transportation           1.0000      1         0.00        0.00      0.00
-Twitter                  1.0000      1         0.00        0.00      0.00
-TypeScript               0.4113      50        0.31        0.18      0.23
-Typography               0.4262      3         0.33        0.33      0.33
+TypeScript               0.4994      50        0.33        0.06      0.10
 Uart                     1.0000      1         0.00        0.00      0.00
-Uat                      1.0000      2         0.00        0.00      0.00
-Ubersuggest              0.3968      3         0.50        0.33      0.40
+Ubersuggest              1.0000      2         0.00        0.00      0.00
 Ubuntu                   1.0000      8         0.00        0.00      0.00
 UI Testing               1.0000      2         0.00        0.00      0.00
-UI/UX                    1.0000      5         0.00        0.00      0.00
+UI/UX                    0.3773      47        0.47        0.57      0.51
 Uikit                    1.0000      1         0.00        0.00      0.00
 Uml                      1.0000      2         0.00        0.00      0.00
 Unity                    1.0000      2         0.00        0.00      0.00
 Unity Catalog            1.0000      2         0.00        0.00      0.00
 Unix                     1.0000      2         0.00        0.00      0.00
 Us Gaap                  1.0000      2         0.00        0.00      0.00
-Usability Testing        1.0000      8         0.00        0.00      0.00
-User Interviews          1.0000      3         0.00        0.00      0.00
 User Manuals             1.0000      1         0.00        0.00      0.00
-User Research            1.0000      5         0.00        0.00      0.00
-User Stories             1.0000      2         0.00        0.00      0.00
 Usertesting              1.0000      2         0.00        0.00      0.00
-UX                       1.0000      2         0.00        0.00      0.00
-UX Audits                1.0000      1         0.00        0.00      0.00
-UX Design                1.0000      1         0.00        0.00      0.00
-UX Research              1.0000      2         0.00        0.00      0.00
 Vba                      1.0000      4         0.00        0.00      0.00
-Vector DB                0.3000      19        0.25        0.74      0.37
-Vendor Coordination      1.0000      1         0.00        0.00      0.00
-Vendor Management        1.0000      2         0.00        0.00      0.00
+Vector DB                0.3000      17        0.28        0.82      0.42
 Vessel Operations        1.0000      1         0.00        0.00      0.00
-Video Editing            0.4000      5         0.50        0.20      0.29
+Video Editing            0.4500      6         0.50        0.17      0.25
 Virtualization           1.0000      2         0.00        0.00      0.00
 Vllm                     1.0000      1         0.00        0.00      0.00
 Vlookup                  1.0000      1         0.00        0.00      0.00
 Vmware                   1.0000      4         0.00        0.00      0.00
-Vpc                      0.4500      8         1.00        0.12      0.22
-Vue                      1.0000      2         0.00        0.00      0.00
-Vulnerability Assessment 1.0000      1         0.00        0.00      0.00
-Vulnerability Management 1.0000      12        0.00        0.00      0.00
+Vpc                      1.0000      9         0.00        0.00      0.00
 Waf                      1.0000      2         0.00        0.00      0.00
-Wcag                     1.0000      3         0.00        0.00      0.00
-Web Analytics            0.4032      2         0.50        0.50      0.50
+Web Analytics            1.0000      2         0.00        0.00      0.00
 Web Applications         1.0000      1         0.00        0.00      0.00
 Web Development          1.0000      1         0.00        0.00      0.00
-Webflow                  0.3288      3         0.33        0.33      0.33
+Webflow                  0.3215      2         0.33        0.50      0.40
 Webpack                  1.0000      1         0.00        0.00      0.00
 Welding                  1.0000      2         0.00        0.00      0.00
-Windows                  1.0000      8         0.00        0.00      0.00
 Windows Server           1.0000      3         0.00        0.00      0.00
-Wireframes               1.0000      2         0.00        0.00      0.00
 Wms                      1.0000      3         0.00        0.00      0.00
-WordPress                0.4734      11        0.38        0.55      0.44
-Workday                  1.0000      8         0.00        0.00      0.00
-Workflow Automation      1.0000      4         0.00        0.00      0.00
-Writing                  1.0000      1         0.00        0.00      0.00
-X                        1.0000      2         0.00        0.00      0.00
+Workday                  1.0000      7         0.00        0.00      0.00
+Workflow Automation      0.4000      4         1.00        0.25      0.40
 Xamarin                  1.0000      1         0.00        0.00      0.00
 Xcode                    1.0000      1         0.00        0.00      0.00
 Xctest                   1.0000      1         0.00        0.00      0.00
-Xdr                      1.0000      6         0.00        0.00      0.00
-XML                      1.0000      4         0.00        0.00      0.00
-Youtube                  0.2934      3         0.33        0.33      0.33
+XML                      1.0000      5         0.00        0.00      0.00
 Zapier                   1.0000      2         0.00        0.00      0.00
 Zendesk                  1.0000      4         0.00        0.00      0.00
 Zero Trust               1.0000      1         0.00        0.00      0.00
 Zoom                     1.0000      2         0.00        0.00      0.00
 
-Micro-F1: 0.472 | Macro-F1: 0.088
-Hamming Loss: 0.0101
-Jaccard Micro: 0.309
-Jaccard Macro: 0.060
-Precision@3: 0.613 | Precision@5: 0.525
+Micro-F1: 0.490 | Macro-F1: 0.098
+Hamming Loss: 0.0117
+Jaccard Micro: 0.325
+Jaccard Macro: 0.067
+Precision@3: 0.597 | Precision@5: 0.528
 
 === BASELINE ===
-Baseline Micro-F1: 0.350
-Baseline Macro-F1: 0.004
+Baseline Micro-F1: 0.366
+Baseline Macro-F1: 0.005
 
 VERDICT
 Constrained per-skill thresholds improve over the global 0.65 threshold.
@@ -827,7 +707,7 @@ SBERT meaningfully beats the naive baseline.
 Refreshing the Render-safe NumPy classifier artifact...
 Refreshing SBERT artifact prerequisite: model\export_sbert_classifier_numpy.py
 Wrote C:\Portfolio-Projects\Job-Description-Analysis\model_out\v2_sentence_transformer\skill_classifier_sbert_v2.npz
-Validated classifier: input=384, hidden=128, labels=770
-Synchronized C:\Portfolio-Projects\Job-Description-Analysis\model_out\v2_sentence_transformer\model_config.json: labels=770, input_dim=384, hidden_dim=128
+Validated classifier: input=384, hidden=128, labels=588
+Synchronized C:\Portfolio-Projects\Job-Description-Analysis\model_out\v2_sentence_transformer\model_config.json: labels=588, input_dim=384, hidden_dim=128
 Saved synchronized SBERT artifacts to C:\Portfolio-Projects\Job-Description-Analysis\model_out\v2_sentence_transformer
-Final artifact dimensions: input=384, labels=770
+Final artifact dimensions: input=384, labels=588
