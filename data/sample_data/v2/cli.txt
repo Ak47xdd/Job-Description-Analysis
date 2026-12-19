@@ -128,7 +128,7 @@ Working knowledge of Python, APIGEE and Kubernetes deployment
 Excellent problem-solving and analytical skills and the ability to work well in a team
 
 Keys :
-  .NET, Agile, JavaScript, SQL, GitHub, Git, Python, AWS/Azure, Microservices, C#, Software Engineering
+  .NET, Agile, JavaScript, SQL, GitHub, Git, Python, AWS/Azure, Microservices, C#, Software Engineering, Project Planning
   (14)
 
   │  GitHub                  ████████████████████  100.0%                                                                │                                    
@@ -149,7 +149,7 @@ Keys :
   │  Agile                   ███████░░░░░░░░░░░░░   32.6%                                                                 │
 
 predicted :
-  .NET, Agile, JavaScript, SQL, GitHub, Git, Python, AWS/Azure, Microservices, C#, Software Engineering
+  .NET, Agile, JavaScript, SQL, GitHub, Git, Python, AWS/Azure, Microservices, C#, Software Engineering, Project Planning
   (13/14)
 
 
