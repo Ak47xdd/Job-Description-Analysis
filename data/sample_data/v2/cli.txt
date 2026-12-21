@@ -558,7 +558,6 @@ UST is a global digital transformation solutions provider. For more than 20 year
   │  Testing                 ████████░░░░░░░░░░░░   37.8% 
 
 
-
 We are looking for an experienced Lead Business Analyst to support the ongoing development, enhancement, and operational evolution of the client platform. The ideal candidate should have strong business analysis capabilities, experience working with enterprise applications, and the ability to operate effectively within an agile engineering environment.
 Business & Functional Analysis
 
@@ -624,12 +623,11 @@ Experience in qualified services, accounting, financial services, or similar bus
   │  Documentation           ████████████████████  100.0%                                                                │                                    
   │  Agentic AI              ████████████████████  100.0%                                                                │                                    
   │  Accounting              ████████████████████  100.0%                                                                │                                    
-  │  SQL                     ████████████░░░░░░░░   59.2%                                                                │                                    
-  │  AI/ML                   ██████████░░░░░░░░░░   50.5%                                                                │                                    
-  │  Statistical Analysis    ████████░░░░░░░░░░░░   41.2%                                                                │                                    
-  │  Automation              ███████░░░░░░░░░░░░░   36.0%                                                                │                                    
-  │  DevOps                  ███████░░░░░░░░░░░░░   33.5%                                                                │                                    
-  │  Testing                 ██████░░░░░░░░░░░░░░   31.7%
+  │  AI/ML                   ███████████░░░░░░░░░   52.6%                                                                │                                    
+  │  DevOps                  █████████░░░░░░░░░░░   42.8%                                                                │                                    
+  │  Automation              ████████░░░░░░░░░░░░   40.4%                                                                │                                    
+  │  Testing                 ████████░░░░░░░░░░░░   37.8%                                                                │                                    
+  │  Agile                   ███████░░░░░░░░░░░░░   32.6% 
 
 Mobile Application Developer (Android & iOS)
 
