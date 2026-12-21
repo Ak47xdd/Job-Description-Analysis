@@ -553,12 +553,9 @@ UST is a global digital transformation solutions provider. For more than 20 year
   │  Digital Transformation  ████████████████████  100.0%                                                                │                                    
   │  CRM                     ████████████████████  100.0%                                                                │                                    
   │  Configuration           ████████████████████  100.0%                                                                │                                    
-  │  Automation              ████████████████████  100.0%                                                                │                                    
-  │  SQL                     ████████████░░░░░░░░   61.7%                                                                │                                    
-  │  AI/ML                   ███████████░░░░░░░░░   53.7%                                                                │                                    
-  │  Testing                 ██████████░░░░░░░░░░   49.4%                                                                │                                    
-  │  Salesforce              ████████░░░░░░░░░░░░   40.0%                                                                │                                    
-  │  CI/CD                   ████████░░░░░░░░░░░░   38.8% 
+  │  Automation              ████████░░░░░░░░░░░░   40.4%                                                                │                                    
+  │  Salesforce              ████████░░░░░░░░░░░░   39.8%                                                                │                                    
+  │  Testing                 ████████░░░░░░░░░░░░   37.8% 
 
 
 
