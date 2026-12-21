@@ -488,24 +488,18 @@ Skills
 
 CI/CD, AWS, GitLab
 
-Keys :
- DevOps, CI/CD, Root Cause Analysis, Git, GitHub, AWS/Azure, APIs, Observability, Automation, Agile, Kubernetes, Python
 
   │  Root Cause Analysis     ████████████████████  100.0%                                                                │                                    
-  │  Kubernetes              ████████████████████  100.0%                                                                │                                    
   │  Debugging               ████████████████████  100.0%                                                                │                                    
-  │  Agile                   ████████████████████  100.0%                                                                │                                    
-  │  Python                  █████████████░░░░░░░   64.3%                                                                │                                    
-  │  AWS/Azure               ███████████░░░░░░░░░   56.4%                                                                │                                    
-  │  DevOps                  ██████████░░░░░░░░░░   52.0%                                                                │                                    
-  │  Platform Engineering    ██████████░░░░░░░░░░   51.9%                                                                │                                    
-  │  Security                █████████░░░░░░░░░░░   47.0%                                                                │                                    
-  │  Automation              █████████░░░░░░░░░░░   45.9%                                                                │                                    
-  │  Git                     █████████░░░░░░░░░░░   45.9%                                                                │                                    
-  │  SQL                     █████████░░░░░░░░░░░   43.3%                                                                │                                    
-  │  APIs                    ████████░░░░░░░░░░░░   41.2%                                                                │                                    
-  │  CI/CD                   ████████░░░░░░░░░░░░   39.4%                                                                │                                    
-  │  Observability           ████████░░░░░░░░░░░░   38.0% 
+  │  Python                  ██████████████░░░░░░   68.7%                                                                │                                    
+  │  AWS/Azure               █████████░░░░░░░░░░░   45.1%                                                                │                                    
+  │  Observability           █████████░░░░░░░░░░░   43.3%                                                                │                                    
+  │  DevOps                  █████████░░░░░░░░░░░   42.8%                                                                │                                    
+  │  Platform Engineering    █████████░░░░░░░░░░░   42.6%                                                                │                                    
+  │  APIs                    ████████░░░░░░░░░░░░   42.4%                                                                │                                    
+  │  Automation              ████████░░░░░░░░░░░░   40.4%                                                                │                                    
+  │  Security                ████████░░░░░░░░░░░░   38.2%                                                                │                                    
+  │  Agile                   ███████░░░░░░░░░░░░░   32.6%
 
 Senior Full Stack Developer
 Not specified Full-time 7-10 years
