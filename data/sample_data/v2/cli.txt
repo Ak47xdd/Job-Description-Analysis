@@ -374,16 +374,15 @@ Keys :
   SQL, Python, Power BI, Tableau, Data Analysis, Statistical Analysis, A/B Testing, Data Engineering
   (8)
 
-  │  Power BI                ████████████████████  100.0%                                                                │                                    
+  │  Data Engineering        ████████████████████  100.0%                                                                │                                    
   │  A/B Testing             ████████████████████  100.0%                                                                │                                    
-  │  Python                  ███████████████░░░░░   74.3%                                                                │                                    
-  │  SQL                     ██████████████░░░░░░   69.9%                                                                │                                    
-  │  AI/ML                   ████████████░░░░░░░░   60.5%                                                                │                                    
-  │  Statistical Analysis    ███████████░░░░░░░░░   56.5%                                                                │                                    
-  │  Data Analytics          █████████░░░░░░░░░░░   43.3%                                                                │                                    
-  │  Data Engineering        ████████░░░░░░░░░░░░   41.6%                                                                │                                    
-  │  Tableau                 ████████░░░░░░░░░░░░   40.6%                                                                │                                    
-  │  Testing                 ██████░░░░░░░░░░░░░░   30.8%
+  │  SQL                     ██████████████░░░░░░   70.6%                                                                │                                    
+  │  Python                  █████████████░░░░░░░   67.4%                                                                │                                    
+  │  Statistical Analysis    ███████████░░░░░░░░░   54.7%                                                                │                                    
+  │  Data Analytics          █████████░░░░░░░░░░░   45.8%                                                                │                                    
+  │  Tableau                 ████████░░░░░░░░░░░░   42.1%                                                                │                                    
+  │  Power BI                ████████░░░░░░░░░░░░   41.0%                                                                │                                    
+  │  Testing                 ████████░░░░░░░░░░░░   37.8% 
 
 Predicted :
   SQL, Python, Power BI, Tableau, Data Analysis, Statistical Analysis, A/B Testing, Data Engineering
