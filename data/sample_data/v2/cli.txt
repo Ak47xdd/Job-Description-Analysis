@@ -264,9 +264,6 @@ Lead technicians, developers, operations, and DevOps teams; delegate tasks, reso
 Track infrastructure risks, assumptions, issues, and dependencies, and provide updates to the project RAID log.
 Support internal initiatives and represent the company at relevant industry events.
 
-Keys :
-  AWS/Azure, Web Applications, Microservices, Security, DevOps
-  (5)
 
   │  Web Applications        ████████████████████  100.0%                                                                │                                    
   │  AWS/Azure               ███████████░░░░░░░░░   56.8%                                                                │                                    
@@ -274,8 +271,7 @@ Keys :
   │  DevOps                  █████████░░░░░░░░░░░   42.8%                                                                │                                ▄▄  
   │  Security                ████████░░░░░░░░░░░░   38.2%                                                                
 
-Predicted :
-  AWS/Azure, Web Applications, Microservices, Security, Devops
+
 
 We are seeking a hands-on and results-driven Data Science Specialist with 5-10 years of experience in designing and implementing advanced analytical solutions. The ideal candidate will have strong statistical foundations, demonstrated expertise in solving real-world business problems using Machine Learning, Data Science, and a track record of building and deploying data products. Exposure to NLP and Generative AI will be considered an advantage.
 
@@ -311,9 +307,6 @@ Exposure to Natural Language Processing (NLP) methods (e.g., tokenization, embed
 Familiarity with Generative AI technologies (e.g., LLMs, transformers, prompt engineering).
 Experience with MLOps tools, pipeline orchestration (e.g., MLflow, Airflow), or cloud platforms (AWS, GCP, Azure).
 
-Keys :
-  Python, SQL, R, Scala, NLP, GenAI, AI/ML, Git, GitHub, MLOps, AWS/Azure, LLMs
-  (11)
 
   │  GitHub                  ████████████████████  100.0%                                                                │                                    
   │  Scala                   ████████████████████  100.0%                                                                │                                    
@@ -330,8 +323,6 @@ Keys :
   │  LLMs                    ███████░░░░░░░░░░░░░   35.2%                                                                │                                    
   │  R                       ██████░░░░░░░░░░░░░░   30.1% 
 
-Predicted :
-  Python, SQL, R, Scala, NLP, AI/ML, Git, GitHub, MLOps, LLMs
 
 Abbott India is hiring a Senior Data Analyst in Thiruvananthapuram. This is a full-time, permanent role for candidates who want to work on real data analytics problems — owning datasets, numbers and reporting that the business actually makes decisions on, not practice exercises.
 
@@ -370,9 +361,6 @@ Eligibility criteria
 • Technical skills: Advanced SQL, Python, Power BI, Tableau, Data Modelling, Statistical Analysis.
 • Soft skills: structured thinking, attention to detail, stakeholder communication, ownership and the confidence to flag a number that looks wrong.
 
-Keys :
-  SQL, Python, Power BI, Tableau, Data Analysis, Statistical Analysis, A/B Testing, Data Engineering
-  (8)
 
   │  Data Engineering        ████████████████████  100.0%                                                                │                                    
   │  A/B Testing             ████████████████████  100.0%                                                                │                                    
