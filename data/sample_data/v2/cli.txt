@@ -986,22 +986,22 @@ Minimum 4 years of experience in digital marketing. Experience in SaaS or techno
   │  Meta Ads                ████████████████████  100.0%                                                                │                                ▃▃  
   │  Marketing Automation    ████████████████████  100.0%                                                                │                                    
   │  Market Research         ████████████████████  100.0%                                                                │                                    
-  │  Google Ads              ████████████████████  100.0%                                                                │                                    
+  │  GEO                     ████████████████████  100.0%                                                                │                                    
   │  Email Marketing         ████████████████████  100.0%                                                                │                                    
   │  Digital Marketing       ████████████████████  100.0%                                                                │                                    
   │  Content Marketing       ████████████████████  100.0%                                                                │                                    
   │  Competitor Analysis     ████████████████████  100.0%                                                                │                                    
-  │  Aeo                     ████████████████████  100.0%                                                                │                                    
-  │  SEO                     █████████████████░░░   85.5%                                                                │                                    
-  │  AI/ML                   ████████████████░░░░   80.0%                                                                │                                    
-  │  Google Analytics        ████████████████░░░░   77.6%                                                                │                                    
-  │  SQL                     ███████████████░░░░░   76.8%                                                                │                                    
-  │  Statistical Analysis    ███████████████░░░░░   76.3%                                                                │                                    
-  │  Keyword Research        ███████████████░░░░░   73.5%                                                                │                                    
-  │  Off-Page Optimization   ██████████████░░░░░░   70.2%                                                                │                                    
-  │  HTML                    ████████████░░░░░░░░   59.6%                                                                │                                    
-  │  CSS                     ██████████░░░░░░░░░░   50.4%                                                                │                                    
-  │  SaaS                    █████████░░░░░░░░░░░   43.1%
+  │  AEO                     ████████████████████  100.0%                                                                │                                    
+  │  SEO                     ████████████████░░░░   82.3%                                                                │                                    
+  │  AI/ML                   ████████████████░░░░   79.1%                                                                │                                    
+  │  Google Analytics        ████████████████░░░░   78.8%                                                                │                                    
+  │  HTML                    █████████████░░░░░░░   65.9%                                                                │                                    
+  │  Link Building           ████████████░░░░░░░░   61.0%                                                                │                                    
+  │  Content Management Sys  ████████████░░░░░░░░   60.2%                                                                │                                    
+  │  Google Ads              ███████████░░░░░░░░░   56.4%                                                                │                                    
+  │  Content Writing         ██████████░░░░░░░░░░   52.5%                                                                │                                    
+  │  Off-Page Optimization   ██████████░░░░░░░░░░   52.0%                                                                │                                    
+  │  SaaS                    █████████░░░░░░░░░░░   44.5%
 
 We are looking for a versatile Bilingual Academic & Digital Content Writer (English & Malayalam) to join our Digital Team. You will be responsible for creating, adapting, and optimizing university-level educational and web content across both languages. The ideal candidate combines strong higher-education subject comprehension with modern digital writing skills—translating dense academic topics into engaging, easy-to-digest digital formats for university students.
 
