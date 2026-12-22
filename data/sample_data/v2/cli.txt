@@ -895,10 +895,7 @@ Ensure compliance with regulatory requirements and internal policies.
   │  Financial Analysis      ████████████████████  100.0%                                                                │                                    
   │  Data Analysis Tools     ████████████████████  100.0%                                                                │                                    
   │  Budgeting               ████████████████████  100.0%                                                                │                                    
-  │  Analytical Skills       ████████████████████  100.0%                                                                │                                    
-  │  SQL                     ███████████████░░░░░   75.0%                                                                │                                    
-  │  AI/ML                   ██████████████░░░░░░   72.1%                                                                │                                    
-  │  Statistical Analysis    █████████████░░░░░░░   64.0%
+  │  Analytical Skills       ████████████████████  100.0%
 
 The HR Generalist will be responsible for overseeing and managing the HR functions within the organization. This includes manpower planning, recruitments, IR, performance appraisal, benefits and compensation administration, compliance with labour laws and statutory provisions, and fostering a positive organizational culture. This role collaborates closely with leadership to align HR strategies with organizational goals and ensure that employee needs are met.
 
