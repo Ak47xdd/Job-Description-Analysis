@@ -678,21 +678,18 @@ Benefits:
 Work from home
 Work Location: In person
 
-  │  Swift                   ████████████████████  100.0%                                                                │                                    
-  │  React                   ████████████████████  100.0%                                                                │                                    
   │  Privacy                 ████████████████████  100.0%                                                                │                                    
-  │  Mobile Development      ████████████████████  100.0%                                                                │                                    
-  │  Kotlin                  ████████████████████  100.0%                                                                │                                    
   │  Flutter                 ████████████████████  100.0%                                                                │                                    
-  │  SQL                     ████████████░░░░░░░░   62.0%                                                                │                                    
-  │  Ios                     ███████████░░░░░░░░░   56.2%                                                                │                                    
-  │  CI/CD                   ███████████░░░░░░░░░   54.2%                                                                │                                    
-  │  Android                 ███████████░░░░░░░░░   53.9%                                                                │                                    
-  │  AI/ML                   ██████████░░░░░░░░░░   51.7%                                                                │                                    
-  │  UX Design               ██████████░░░░░░░░░░   51.6%                                                                │                                    
-  │  Statistical Analysis    ██████████░░░░░░░░░░   48.9%                                                                │                                    
-  │  Security                █████████░░░░░░░░░░░   47.1%                                                                │                                    
-  │  APIs                    █████████░░░░░░░░░░░   46.4%
+  │  Android                 ████████████░░░░░░░░   62.1%                                                                │                                    
+  │  Ios                     ████████████░░░░░░░░   57.9%                                                                │                                    
+  │  Swift                   ████████████░░░░░░░░   57.6%                                                                │                                    
+  │  UI/UX                   ███████████░░░░░░░░░   55.8%                                                                │                                    
+  │  Kotlin                  ███████████░░░░░░░░░   55.3%                                                                │                                    
+  │  APIs                    ██████████░░░░░░░░░░   52.3%                                                                │                                    
+  │  Testing                 █████████░░░░░░░░░░░   47.0%                                                                │                                    
+  │  Mobile Development      ████████░░░░░░░░░░░░   42.0%                                                                │                                    
+  │  Security                ████████░░░░░░░░░░░░   38.2%                                                                │                                    
+  │  Agile                   ██████░░░░░░░░░░░░░░   31.5% 
 
 This role ensures cybersecurity efforts are not only executed effectively, but also measurable, traceable, and defensible. The Cyber Security Analyst will help structure and maintain the processes, data, and documentation required to support security operations, risk and remediation tracking, control validation, and compliance readiness.
 
