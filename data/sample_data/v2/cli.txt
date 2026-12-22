@@ -818,10 +818,10 @@ Proactive Execution: Clear communication on timelines, early escalation of block
 
   │  Documentation           ████████████████████  100.0%                                                                │                                    
   │  Cross-Functional Colla  ████████████████████  100.0%                                                                │                                    
-  │  Copywriting             ████████████████████  100.0%                                                                │                                    
   │  Accessibility           ████████████████████  100.0%                                                                │                                    
-  │  UI/UX                   ██████████░░░░░░░░░░   50.5%                                                                │                                    
-  │  AI Tooling              ███████░░░░░░░░░░░░░   36.9%   
+  │  UI/UX                   ██████████░░░░░░░░░░   51.6%                                                                │                                    
+  │  AI Tooling              █████████░░░░░░░░░░░   42.9%                                                                │                                    
+  │  Adobe Photoshop         ███████░░░░░░░░░░░░░   34.5%   
 
 Accountant fresher
 
