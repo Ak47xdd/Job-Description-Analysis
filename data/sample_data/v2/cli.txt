@@ -967,10 +967,7 @@ Pay: ₹15,000.00 - ₹30,000.00 per month
   │  Training                ████████████████████  100.0%                                                                │                                    
   │  Surveys                 ████████████████████  100.0%                                                                │                                    
   │  Interviews              ████████████████████  100.0%                                                                │                                    
-  │  Hris                    ████████████████████  100.0%                                                                │                                    
-  │  SQL                     ███████████████░░░░░   73.6%                                                                │                                    
-  │  AI/ML                   ██████████████░░░░░░   70.2%                                                                │                                    
-  │  Statistical Analysis    █████████████░░░░░░░   67.4%
+  │  Hris                    ████████████████████  100.0% 
 
 Digital Marketing Specialist  SEO & Organic Growth
 Full Time Onsite Active Posting IBO-E4hidden_mobile
