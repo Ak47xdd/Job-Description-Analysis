@@ -866,13 +866,10 @@ Compensation: 12,000.00 - 15,000.00 per month
 Work Location: In person .
 
   │  Tally                   ████████████████████  100.0%                                                                │                                    
-  │  Gst                     ████████████████████  100.0%                                                                │                                    
   │  Documentation           ████████████████████  100.0%                                                                │                                    
   │  Analytical Skills       ████████████████████  100.0%                                                                │                                    
   │  Accounting              ████████████████████  100.0%                                                                │                                    
-  │  SQL                     ████████████████░░░░   81.2%                                                                │                                    
-  │  AI/ML                   ████████████████░░░░   78.8%                                                                │                                    
-  │  Statistical Analysis    ███████████████░░░░░   76.6%
+  │  Gst                     ██████░░░░░░░░░░░░░░   31.1% 
 
 Planify is seeking a highly skilled Financial Analyst to support strategic decision-making through in-depth financial analysis. The role includes preparing detailed financial models and forecasts, assessing investment opportunities and their risks and returns, and contributing to financial planning and budgeting with cross-functional teams.
 
