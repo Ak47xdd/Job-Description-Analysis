@@ -1455,16 +1455,14 @@ Material selection proficiency. Assess the impact of alternate material and fina
 
 Labelling and Packaging design experience
 
+  │  Material Selection      ████████████████████  100.0%                                                                │                                    
+  │  Documentation           ████████████████████  100.0%                                                                │                                    
   │  Change Management       ████████████████████  100.0%                                                                │                                    
-  │  Gd&t                    ███████████████░░░░░   74.1%                                                                │                                    
-  │  Mechanical Design       █████████████░░░░░░░   67.1%                                                                │                                    
-  │  Material Selection      ████████████░░░░░░░░   62.5%                                                                │                                    
-  │  SQL                     ██████████░░░░░░░░░░   51.1%                                                                │                                    
-  │  AI/ML                   █████████░░░░░░░░░░░   47.4%                                                                │                                    
-  │  Documentation           █████████░░░░░░░░░░░   46.8%                                                                │                                    
-  │  Assembly                █████████░░░░░░░░░░░   42.6%                                                                │                                    
-  │  Statistical Analysis    ████████░░░░░░░░░░░░   41.1%                                                                │                                    
-  │  Risk Management         ███████░░░░░░░░░░░░░   36.7% 
+  │  Assembly                ████████████████████  100.0%                                                                │                                    
+  │  Cad                     ████████████░░░░░░░░   62.1%                                                                │                                    
+  │  Mechanical Design       ███████████░░░░░░░░░   57.4%                                                                │                                    
+  │  Gd&t                    ███████████░░░░░░░░░   52.9%                                                                │                                ▄▄  
+  │  Risk Management         ████████░░░░░░░░░░░░   39.0% 
 
 Job Summary
 
