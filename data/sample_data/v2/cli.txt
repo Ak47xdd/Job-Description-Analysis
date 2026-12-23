@@ -1305,9 +1305,7 @@ Full-time
 Workplace Type:
 On-site
 
-  │  SQL                     ██████████████░░░░░░   71.4%                                                                │                                    
-  │  Statistical Analysis    ██████████████░░░░░░   71.2%                                                                │                                    
-  │  AI/ML                   ██████████████░░░░░░   70.6%
+ No skills predicted above threshold (0.30).
 
 Company Description Sravia is a full-service advertising agency based in Kerala with over 40 years of experience in branding, advertising, and digital marketing. The company has delivered more than 4,000 campaigns and earned 20+ awards, partnering with leading brands across India and beyond. Sravia offers end-to-end creative solutions, from concept development to execution, across TV, print, outdoor, social media, and digital platforms. The team combines strategic thinking with strong creative direction to build impactful brand stories and measurable results. Sravia continues to evolve with media trends, providing a dynamic environment for creative professionals.
 Role Description This is a full-time, on-site Graphic Designer role based in Trivandrum. The Graphic Designer will create visual concepts for branding and advertising campaigns, including logos, marketing collateral, social media assets, and digital creatives. Responsibilities include collaborating with copywriters and account teams, translating client briefs into compelling designs, and maintaining brand consistency across all platforms. The role involves preparing design files for print and digital production, refining concepts based on feedback, and ensuring high-quality, timely delivery. The Graphic Designer will also contribute to brainstorming sessions and support the development of integrated campaigns.
