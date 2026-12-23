@@ -1090,10 +1090,7 @@ Ability to work in a team.
 Punctual, presentable and responsible.
 Willingness to work rotational shifts.
 
-  │  Customer Service        ████████████████████  100.0%                                                                │                                    
-  │  SQL                     ███████████████░░░░░   77.4%                                                                │                                    
-  │  AI/ML                   ███████████████░░░░░   74.4%                                                                │                                    
-  │  Statistical Analysis    ███████████████░░░░░   73.9%
+  │  Customer Service        ████████████████████  100.0% 
 
 Job Summary : Seeking an L1 Service Desk Analyst with strong English communication skills to provide first-level IT support to enterprise users. The role involves troubleshooting technical issues, managing incidents and service requests, and ensuring timely resolution in accordance with agreed SLAs and ITIL processes.
 
