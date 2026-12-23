@@ -1319,12 +1319,9 @@ Relevant diploma or degree in Graphic Design, Visual Communication, or a related
   │  Digital Marketing       ████████████████████  100.0%                                                                │                                    
   │  Branding                ████████████████████  100.0%                                                                │                                    
   │  Adobe                   ████████████████████  100.0%                                                                │                                    
-  │  SQL                     ████████████░░░░░░░░   61.7%                                                                │                                    
-  │  AI/ML                   ███████████░░░░░░░░░   56.3%                                                                │                                    
-  │  Statistical Analysis    ██████████░░░░░░░░░░   51.0%                                                                │                                    
-  │  Indesign                █████████░░░░░░░░░░░   47.0%                                                                │                                    
-  │  Illustrator             ████████░░░░░░░░░░░░   42.0%                                                                │                                    
-  │  Adobe Photoshop         ███████░░░░░░░░░░░░░   35.6%
+  │  Indesign                ██████████░░░░░░░░░░   52.0%                                                                │                                    
+  │  Illustrator             ██████████░░░░░░░░░░   51.1%                                                                │                                    
+  │  Adobe Photoshop         ███████░░░░░░░░░░░░░   36.3% 
 
 As a Healthcare Administrator, you will be responsible for managing healthcare programs and ensuring compliance with relevant regulations. This role requires you to coordinate staff activities and implement strategies that enhance operational efficiency and patient care.
 
