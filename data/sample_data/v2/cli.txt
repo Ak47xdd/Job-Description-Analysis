@@ -1124,7 +1124,7 @@ This Supply Chain Data Analyst role is hands-on and delivery-focused. Expect to 
 Key responsibilities
 • Analyse demand patterns and build forecast inputs
 • Track inventory turns, fill rates, ageing and stock-outs
-• Measure logistics cost, transit time and vendor performance
+• Measure logistics cost, transit time and vendor performance         
 • Build supply chain dashboards for planning reviews
 • Identify and quantify cost-saving opportunities
 • Validate and reconcile numbers before they are published, and document known data caveats
@@ -1203,16 +1203,15 @@ Additional information
 • John Deere India and MyInternships.in never charge a fee at any stage of the application, selection or onboarding process. If anyone asks you for money in the name of this job, do not pay — report it.
 
   │  GitHub                  ████████████████████  100.0%                                                                │                                    
-  │  Power BI                ████████████████████  100.0%                                                                │                                    
   │  Onboarding              ████████████████████  100.0%                                                                │                                    
   │  Forecasting             ████████████████████  100.0%                                                                │                                    
-  │  Data Visualization      ████████████████████  100.0%                                                                │                                    
-  │  SQL                     ███████████░░░░░░░░░   55.5%                                                                │                                    
-  │  Erp                     ███████████░░░░░░░░░   53.2%                                                                │                                    
-  │  Supply Chain            ██████████░░░░░░░░░░   47.5%                                                                │                                    
-  │  AI/ML                   █████████░░░░░░░░░░░   46.0%                                                                │                                    
-  │  Statistical Analysis    ████████░░░░░░░░░░░░   41.1%                                                                │                                    
-  │  Networking              ████████░░░░░░░░░░░░   38.6% 
+  │  SQL                     ████████████░░░░░░░░   60.9%                                                                │                                    
+  │  Erp                     ███████████░░░░░░░░░   55.4%                                                                │                                    
+  │  Data Visualization      ██████████░░░░░░░░░░   48.9%                                                                │                                    
+  │  Supply Chain            ██████████░░░░░░░░░░   48.1%                                                                │                                    
+  │  Statistical Analysis    █████████░░░░░░░░░░░   47.5%                                                                │                                    
+  │  Power BI                ████████░░░░░░░░░░░░   41.0%                                                                │                                    
+  │  Networking              ████████░░░░░░░░░░░░   40.5%  
 
 Project Manager IT Infrastructure & IT Security (Thiruvananthapuram)
 Department: Enterprise Project Management & Innovation
