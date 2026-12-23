@@ -1113,9 +1113,8 @@ Other Requirement : Bachelor\'s degree or diploma in IT or a related field prefe
   │  Onboarding              ████████████████████  100.0%                                                                │                                    
   │  Itil                    ████████████████████  100.0%                                                                │                                    
   │  Documentation           ████████████████████  100.0%                                                                │                                    
-  │  Security                █████████░░░░░░░░░░░   47.0%                                                                │                                    
-  │  Networking              ████████░░░░░░░░░░░░   42.1%                                                                │                                ▄▄  
-  │  AWS/Azure               ████████░░░░░░░░░░░░   37.7% 
+  │  Networking              ████████░░░░░░░░░░░░   40.5%                                                                │                                    
+  │  Security                ████████░░░░░░░░░░░░   38.2%  
 
 Build your supply chain analytics career at John Deere India as a Supply Chain Data Analyst in Thiruvananthapuram. This is a full-time position with genuine ownership from the first month — your own datasets, your own dashboards, and stakeholders who rely on them.
 
