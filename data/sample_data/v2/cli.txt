@@ -1346,9 +1346,7 @@ Good to have
 Experience with healthcare software
 Knowledge of patient care standards
 
-  │  SQL                     ████████████░░░░░░░░   61.9%                                                                │                                    
-  │  AI/ML                   ██████████░░░░░░░░░░   51.9%                                                                │                                    
-  │  Statistical Analysis    ██████████░░░░░░░░░░   49.0%
+No skills predicted above threshold (0.30)
 
 Job Requirements
 Quest Global is a global engineering services company that supports customers across a range of industries, including Aerospace & Defence, Automotive, Energy, Hi-Tech, MedTech & Healthcare, Rail, and Semiconductors. The company operates across multiple countries with engineering and delivery centres worldwide.
