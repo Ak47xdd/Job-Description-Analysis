@@ -1268,13 +1268,11 @@ Ability to adapt to evolving technologies
   │  Migration               ████████████████████  100.0%                                                                │                                    
   │  Documentation           ████████████████████  100.0%                                                                │                                    
   │  Change Management       ████████████████████  100.0%                                                                │                                    
-  │  Agile                   ████████████████████  100.0%                                                                │                                    
-  │  Security                ████████████░░░░░░░░   60.1%                                                                │                                    
-  │  SQL                     ██████████░░░░░░░░░░   51.0%                                                                │                                    
-  │  Testing                 ██████████░░░░░░░░░░   48.2%                                                                │                                    
-  │  Governance              █████████░░░░░░░░░░░   43.9%                                                                │                                    
-  │  Networking              ████████░░░░░░░░░░░░   38.6%                                                                │                                    
-  │  AI/ML                   ███████░░░░░░░░░░░░░   36.3%
+  │  Networking              ████████░░░░░░░░░░░░   40.5%                                                                │                                    
+  │  Security                ████████░░░░░░░░░░░░   38.2%                                                                │                                    
+  │  Testing                 ████████░░░░░░░░░░░░   37.8%                                                                │                                    
+  │  Governance              ███████░░░░░░░░░░░░░   35.8%                                                                │                                    
+  │  Agile                   ███████░░░░░░░░░░░░░   32.6% 
 
 Job Title: English Teacher (IGCSE & AS/A Levels)
 
