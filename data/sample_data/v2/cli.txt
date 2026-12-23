@@ -1066,10 +1066,7 @@ Industry
   │  Documentation           ████████████████████  100.0%                                                                │                                    
   │  Customer Support        ████████████████████  100.0%                                                                │                                    
   │  Customer Service        ████████████████████  100.0%                                                                │                                    
-  │  CRM                     ████████████████████  100.0%                                                                │                                    
-  │  SQL                     ██████████████░░░░░░   70.2%                                                                │                                    
-  │  Statistical Analysis    ████████████░░░░░░░░   62.0%                                                                │                                    
-  │  AI/ML                   ████████████░░░░░░░░   59.7%
+  │  CRM                     ████████████████████  100.0%   
 
 We are looking for energetic, enthusiastic and customer-focused candidates to join our team as Sales Executives.
 
