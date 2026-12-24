@@ -1700,6 +1700,5 @@ Click Apply Now. If you are not logged in you will be asked to sign in and regis
 
   │  Interviews              ████████████████████  100.0%                                                                │                                    
   │  Documentation           ████████████████████  100.0%                                                                │                                    
-  │  AI/ML                   █████████████░░░░░░░   66.2%                                                                │                                    
-  │  Testing                 ████████░░░░░░░░░░░░   40.7% 
+  │  Testing                 ████████░░░░░░░░░░░░   37.8% 
 
