@@ -1669,10 +1669,8 @@ Work Location: In person
   │  Shipping                ████████████████████  100.0%                                                                │                                    
   │  Room                    ████████████████████  100.0%                                                                │                                    
   │  Documentation           ████████████████████  100.0%                                                                │                                    
-  │  Statistical Analysis    █████████████░░░░░░░   67.4%                                                                │                                    
-  │  SQL                     █████████████░░░░░░░   66.9%                                                                │                                    
-  │  AI/ML                   █████████████░░░░░░░   64.4%                                                                │                                    
-  │  Supply Chain            █████████░░░░░░░░░░░   45.7% 
+  │  Supply Chain            ██████████░░░░░░░░░░   48.1%                                                                │                                    
+  │  Office Productivity     ████████░░░░░░░░░░░░   39.3% 
 
 About the role
 As an UX Researcher Intern at Finvu, your core focus will be talking to users properly and turning what they say into design decisions. You are attached to a named mentor, join the team's stand-ups and reviews, and are trusted with work that matters rather than filler tasks. Questions are encouraged, your output is reviewed properly, and you get the feedback you need to actually improve.
