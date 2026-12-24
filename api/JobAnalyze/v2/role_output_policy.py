@@ -285,7 +285,7 @@ _EDUCATION_EVIDENCE = {
         re.IGNORECASE,
     ),
     "Communication": re.compile(
-        r"\b(?:communication\s+skills?|communicat(?:e|es|ed|ing)|"
+        r"\b(?:communication(?:\s+skills?)?|communicat(?:e|es|ed|ing)|"
         r"provide\s+feedback|parent\s+communication|student\s+feedback|"
         r"collaborat(?:e|es|ed|ing|ion)|liais(?:e|ing))\b",
         re.IGNORECASE,
