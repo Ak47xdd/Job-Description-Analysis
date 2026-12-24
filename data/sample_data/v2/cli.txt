@@ -1510,9 +1510,9 @@ Knowledge of quality management systems and construction documentation.
 Strong written and verbal communication skills.
 
   │  RCC                     ████████████████████  100.0%                                                                │                                    
+  │  Documentation           ████████████████████  100.0%                                                                │                                    
   │  Construction Managemen  ████████████████████  100.0%                                                                │                                    
-  │  Quality Engineering     ████████████████████  100.0%                                                                │                                    
-  │  Documentation           █████████░░░░░░░░░░░   46.8% 
+  │  Quality Engineering     ████████████████████  100.0% 
 
 You will assess, design, and support the implementation of IT controls, security measures, and risk solutions.
 
