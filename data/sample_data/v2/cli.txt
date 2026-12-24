@@ -1637,10 +1637,7 @@ Requirement
   │  Training                ████████████████████  100.0%                                                                │                                    
   │  Onboarding              ████████████████████  100.0%                                                                │                                    
   │  Interviews              ████████████████████  100.0%                                                                │                                    
-  │  Hrms                    ████████████████████  100.0%                                                                │                                    
-  │  SQL                     ██████████████░░░░░░   68.5%                                                                │                                    
-  │  AI/ML                   █████████████░░░░░░░   67.2%                                                                │                                    
-  │  Statistical Analysis    ████████████░░░░░░░░   59.5%
+  │  Hrms                    ████████████████████  100.0% 
 
 Global trade runs on coordination, and as a Logistics Coordinator, you will be at the centre of it. You will bring carriers, freight forwarders, warehouses and your own team together, so goods move across borders and across town without delay. Every booking, document and follow-up you handle keeps customers’ promises on track. It’s a role for someone organised, proactive and comfortable working with people across the supply chain. You will build real expertise in international freight and shipping, with room to grow into senior logistics, supply chain or operations roles as your experience deepens.
 
