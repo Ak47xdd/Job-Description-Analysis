@@ -265,3 +265,107 @@ def apply_civil_engineering_role_output_policy(
         key=lambda item: -item[1],
     )
 
+# Role-scoped recovery for two job families where broad semantic labels were
+# disabled by calibration. These rules emit only existing taxonomy labels and
+# require direct phrases in the original job description.
+_EDUCATION_ROLE_RE = re.compile(
+    r"\\b(?:english\\s+)?teacher\\b|\\b(?:educator|instructor)\\b",
+    re.IGNORECASE,
+)
+_HEALTHCARE_ADMIN_ROLE_RE = re.compile(
+    r"\\bhealthcare\\s+administrator\\b|\\bhealth\\s+care\\s+administrator\\b",
+    re.IGNORECASE,
+)
+
+_EDUCATION_EVIDENCE = {
+    "Training": re.compile(
+        r"\\b(?:teach(?:ing)?|lesson\\s+planning|curriculum(?:[- ]aligned)?|"
+        r"classroom\\s+instruction|instructional\\s+strategies|"
+        r"professional\\s+development|learning\\s+outcomes)\\b",
+        re.IGNORECASE,
+    ),
+    "Communication": re.compile(
+        r"\\b(?:communication\\s+skills?|communicat(?:e|es|ed|ing)|"
+        r"provide\\s+feedback|parent\\s+communication|student\\s+feedback|"
+        r"collaborat(?:e|es|ed|ing|ion)|liais(?:e|ing))\\b",
+        re.IGNORECASE,
+    ),
+    "Documentation": re.compile(
+        r"\\b(?:document(?:ation|ing)?|maintain\\s+records?|"
+        r"report(?:ing)?\\s+(?:on\\s+)?student\\s+progress|"
+        r"progress\\s+reports?|assessment\\s+records?)\\b",
+        re.IGNORECASE,
+    ),
+}
+
+_HEALTHCARE_ADMIN_EVIDENCE = {
+    "Leadership": re.compile(
+        r"\\b(?:leadership|lead(?:ing)?\\s+(?:a\\s+)?team|"
+        r"supervis(?:e|ing)\\s+(?:staff|teams?)|manage(?:ment)?\\s+of\\s+staff|"
+        r"staff\\s+leadership)\\b",
+        re.IGNORECASE,
+    ),
+    "Problem Solving": re.compile(
+        r"\\b(?:problem[ -]solving|solve\\s+(?:complex\\s+)?problems?|"
+        r"troubleshoot(?:ing)?)\\b",
+        re.IGNORECASE,
+    ),
+    "Process Improvement": re.compile(
+        r"\\b(?:process\\s+improvement|operational\\s+efficien(?:cy|t)|"
+        r"improv(?:e|ing)\\s+(?:operational\\s+)?workflows?|"
+        r"streamlin(?:e|ing)\\s+operations?)\\b",
+        re.IGNORECASE,
+    ),
+    "Communication": re.compile(
+        r"\\b(?:communication\\s+skills?|communicat(?:e|es|ed|ing)|"
+        r"liais(?:e|ing)|coordinate\\s+with\\s+(?:staff|clinicians|teams?))\\b",
+        re.IGNORECASE,
+    ),
+    "Documentation": re.compile(
+        r"\\b(?:documentation|maintain\\s+(?:patient\\s+)?records?|"
+        r"record[ -]keeping|reporting\\s+requirements?)\\b",
+        re.IGNORECASE,
+    ),
+    "Customer Service": re.compile(
+        r"\\b(?:customer\\s+service|patient\\s+(?:experience|satisfaction|relations?)|"
+        r"patient[ -]centred\\s+service)\\b",
+        re.IGNORECASE,
+    ),
+}
+
+
+def apply_education_healthcare_role_evidence(
+    output: list[tuple[str, float]],
+    *,
+    role: str,
+    job_desc: str,
+    label_vocab: list[str],
+) -> list[tuple[str, float]]:
+    """Recover directly evidenced existing labels for education/healthcare roles.
+
+    Only explicit evidence phrases activate a label, and only for the matching
+    role family. A 1.0 score is used as a deterministic-evidence marker, in
+    line with the existing exact-keyword fallback; this is not an SBERT score.
+    """
+    role_text = str(role or "")
+    description = str(job_desc or "")
+    if _EDUCATION_ROLE_RE.search(role_text):
+        evidence_map = _EDUCATION_EVIDENCE
+    elif _HEALTHCARE_ADMIN_ROLE_RE.search(role_text):
+        evidence_map = _HEALTHCARE_ADMIN_EVIDENCE
+    else:
+        return output
+
+    available = {str(label).casefold(): str(label) for label in label_vocab}
+    scores = {str(label).casefold(): float(score) for label, score in output}
+    for label, pattern in evidence_map.items():
+        key = label.casefold()
+        canonical = available.get(key)
+        if canonical and pattern.search(description):
+            scores[key] = max(scores.get(key, 0.0), 1.0)
+
+    return [
+        (available.get(label, label), score)
+        for label, score in scores.items()
+    ]
+
