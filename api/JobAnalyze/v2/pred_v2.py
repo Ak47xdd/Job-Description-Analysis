@@ -19,6 +19,7 @@ from huggingface_hub import hf_hub_download
 from tokenizers import Tokenizer
 from .role_output_policy import (
     apply_civil_engineering_role_output_policy,
+    apply_education_healthcare_role_evidence,
     apply_service_desk_role_output_policy,
     apply_uiux_role_output_policy,
 )
@@ -770,6 +771,16 @@ def JobAnalyze_v2_SBERT_batch(job_descs, role="", job_type="", top_k=50):
                 label_vocab=label_vocab,
                 thresholds=thresholds,
             )
+            # Recover only directly evidenced competencies for education and
+            # healthcare-administration roles. This is role-scoped and does
+            # not relax the calibrated thresholds for other job families.
+            output = apply_education_healthcare_role_evidence(
+                output,
+                role=role,
+                job_desc=raw_text,
+                label_vocab=label_vocab,
+            )
+            output = sorted(output, key=lambda item: -item[1])[:top_k]
 
             # FastAPI and Pydantic are canonicalized into their parent skill
             # buckets during data preparation and input normalization
