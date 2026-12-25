@@ -23,6 +23,16 @@ def test_substrings_inside_words_do_not_match():
     assert not skill_is_explicitly_present("c", "Experience with cloud systems.")
 
 
+def test_room_requires_android_or_kotlin_context():
+    labels = ["Room"]
+
+    assert detect_exact_keyword_matches(labels, "This role offers room to grow.") == []
+    assert detect_exact_keyword_matches(labels, "Experience with Room persistence in Android.") == ["Room"]
+    assert detect_exact_keyword_matches(labels, "Built a Kotlin app using Room.") == ["Room"]
+    assert not skill_is_explicitly_present("Room", "The team has plenty of room to grow.")
+    assert skill_is_explicitly_present("Room", "Android Room database experience.")
+
+
 def test_exact_keyword_layer_detects_tools_but_not_abstract_skills():
     labels = ["python", "jmeter", "figma", "git", "fastapi", "system design", "agile development"]
     matches = detect_exact_keyword_matches(
