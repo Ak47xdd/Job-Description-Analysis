@@ -63,6 +63,16 @@ def display_skill_name(name: str) -> str:
     return SKILL_DISPLAY_NAMES.get(key, format_model_label(value))
 
 
+def format_skill_result_line(label: str, value: float, label_width: int = 36, bar_width: int = 20) -> str:
+    """Render one result row without truncating its skill label."""
+    value = max(0.0, min(1.0, float(value)))
+    filled = int(round(value * bar_width))
+    empty = bar_width - filled
+    tone = "green" if value >= 0.75 else "yellow" if value >= 0.50 else "cyan"
+    bar = f"[{tone}]{'█' * filled}[/][dim]{'░' * empty}[/dim]"
+    return f"{escape(label):<{label_width}}   {bar}   [bold]{value * 100:5.1f}%[/bold]"
+
+
 class APIKeyScreen(Screen[str]):
     CSS = """
     APIKeyScreen { align: center middle; }
@@ -164,14 +174,13 @@ class AnalysisScreen(Screen[None]):
             lines.append("[dim]No skills predicted above threshold (0.30). Showing the highest-scoring skills instead:[/dim]")
             above_threshold = [(display_skill_name(str(label)), float(prob)) for label, prob in list(self.results)[:10]]
             lines.append("")
+        # Keep the row within the available terminal width while reserving
+        # a generous label column and visible gaps around the confidence bar.
+        content_width = max(48, min(108, self.size.width - 16))
+        bar_width = min(20, max(10, content_width - 44))
+        label_width = min(36, max(22, content_width - bar_width - 13))
         for label, prob in above_threshold[:20]:
-            value = max(0.0, min(1.0, prob))
-            width = 20
-            filled = int(round(value * width))
-            empty = width - filled
-            tone = "green" if value >= 0.75 else "yellow" if value >= 0.50 else "cyan"
-            bar = f"[{tone}]{'█' * filled}[/][dim]{'░' * empty}[/dim]"
-            lines.append(f"{escape(label)[:22]:22}  {bar}  [bold]{value * 100:5.1f}%[/bold]")
+            lines.append(format_skill_result_line(label, prob, label_width, bar_width))
         return "\n".join(lines)
 
     def on_button_pressed(self, event: Button.Pressed) -> None:
