@@ -138,7 +138,7 @@ Excellent problem-solving and analytical skills and the ability to work well in 
   │  C#                      █████████░░░░░░░░░░░   43.1%                                                                │                                    
   │  Git                     ████████░░░░░░░░░░░░   42.0%                                                                │                                    
   │  Security                ████████░░░░░░░░░░░░   38.2%                                                                │                                    
-  │  Agile                   ███████░░░░░░░░░░░░░   32.6%                                                                 │
+  │  Agile                   ███████░░░░░░░░░░░░░   32.6%                                                                  │
 
 
 
@@ -816,12 +816,12 @@ Elevated Visual &
 Functional Quality: Interfaces that feel intuitive, cohesive, and visually polished, requiring minimal rework during internal design reviews and QA.
 Proactive Execution: Clear communication on timelines, early escalation of blockers, and seamless collaboration across design and engineering teams.
 
-  │  Documentation           ████████████████████  100.0%                                                                │                                    
-  │  Cross-Functional Colla  ████████████████████  100.0%                                                                │                                    
-  │  Accessibility           ████████████████████  100.0%                                                                │                                    
-  │  UI/UX                   ██████████░░░░░░░░░░   51.6%                                                                │                                    
-  │  AI Tooling              █████████░░░░░░░░░░░   42.9%                                                                │                                    
-  │  Adobe Photoshop         ███████░░░░░░░░░░░░░   34.5%   
+  │  Documentation                          ████████████████████   100.0%                                                │                                    
+  │  Cross-Functional Collaboration         ████████████████████   100.0%                                                │                                    
+  │  Accessibility                          ████████████████████   100.0%                                                │                                    
+  │  UI/UX                                  ██████████░░░░░░░░░░    51.6%                                                │                                    
+  │  AI Tooling                             █████████░░░░░░░░░░░    42.9%                                                │                                    
+  │  Adobe Photoshop                        ███████░░░░░░░░░░░░░    34.5%   
 
 Accountant fresher
 
@@ -1305,7 +1305,9 @@ Full-time
 Workplace Type:
 On-site
 
- No skills predicted above threshold (0.30).
+  │  Training                ████████████████████  100.0%                                                                │                                    
+  │  Communication           ████████████████████  100.0%                                                                │                                    
+  │  Documentation           ████████████████████  100.0% 
 
 Company Description Sravia is a full-service advertising agency based in Kerala with over 40 years of experience in branding, advertising, and digital marketing. The company has delivered more than 4,000 campaigns and earned 20+ awards, partnering with leading brands across India and beyond. Sravia offers end-to-end creative solutions, from concept development to execution, across TV, print, outdoor, social media, and digital platforms. The team combines strategic thinking with strong creative direction to build impactful brand stories and measurable results. Sravia continues to evolve with media trends, providing a dynamic environment for creative professionals.
 Role Description This is a full-time, on-site Graphic Designer role based in Trivandrum. The Graphic Designer will create visual concepts for branding and advertising campaigns, including logos, marketing collateral, social media assets, and digital creatives. Responsibilities include collaborating with copywriters and account teams, translating client briefs into compelling designs, and maintaining brand consistency across all platforms. The role involves preparing design files for print and digital production, refining concepts based on feedback, and ensuring high-quality, timely delivery. The Graphic Designer will also contribute to brainstorming sessions and support the development of integrated campaigns.
@@ -1346,7 +1348,10 @@ Good to have
 Experience with healthcare software
 Knowledge of patient care standards
 
-No skills predicted above threshold (0.30)
+  │  Leadership              ████████████████████  100.0%                                                                │                                    
+  │  Problem Solving         ████████████████████  100.0%                                                                │                                    
+  │  Process Improvement     ████████████████████  100.0%                                                                │                                    
+  │  Communication           ████████████████████  100.0% 
 
 Job Requirements
 Quest Global is a global engineering services company that supports customers across a range of industries, including Aerospace & Defence, Automotive, Energy, Hi-Tech, MedTech & Healthcare, Rail, and Semiconductors. The company operates across multiple countries with engineering and delivery centres worldwide.
