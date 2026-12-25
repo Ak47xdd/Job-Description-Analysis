@@ -11,22 +11,22 @@ proven frameworks for AI engineering work.     Technical decisions are grounded 
 containerization for development and deployment workflows.     FastAPI or equivalent web frameworks for building APIs and backend services.     Working 
 knowledge of GitHub workflows, code review discipline, and infrastructure-as-code patterns
 
-  │  GitHub                  ████████████████████  100.0%                                                                │                                    
-  │  Python                  █████████████░░░░░░░   67.1%                                                                │                                    
-  │  APIs                    ████████████░░░░░░░░   59.0%                                                                │                                    
-  │  AWS/Azure               ███████████░░░░░░░░░   57.2%                                                                │                                    
-  │  Prompt Engineering      ███████████░░░░░░░░░   53.1%                                                                │                                    
-  │  LLMs                    ██████████░░░░░░░░░░   52.5%                                                                │                                    
-  │  Agents                  ██████████░░░░░░░░░░   51.4%                                                                │                                    
-  │  Git                     ██████████░░░░░░░░░░   50.9%                                                                │                                    
-  │  AI Tooling              ██████████░░░░░░░░░░   48.3%                                                                │                                    
-  │  MCP                     █████████░░░░░░░░░░░   47.0%                                                                │                                    
-  │  DevOps                  █████████░░░░░░░░░░░   44.4%                                                                │                                    
-  │  RAG                     █████████░░░░░░░░░░░   44.3%                                                                │                                    
-  │  Platform Engineering    █████████░░░░░░░░░░░   43.1%                                                                │                                    
-  │  SQL                     ████████░░░░░░░░░░░░   41.7%                                                                │                                    
-  │  Vector DB               ████████░░░░░░░░░░░░   38.4%                                                                │                                    
-  │  GenAI                   ███████░░░░░░░░░░░░░   35.4%                                                              │
+  │  GitHub                                 ████████████████████   100.0%                                                │                                    
+  │  Python                                 █████████████░░░░░░░    66.7%                                                │                                    
+  │  APIs                                   ████████████░░░░░░░░    59.4%                                                │                                    
+  │  AWS/Azure                              ████████████░░░░░░░░    58.2%                                                │                                    
+  │  Prompt Engineering                     ███████████░░░░░░░░░    53.1%                                                │                                    
+  │  LLMs                                   ███████████░░░░░░░░░    52.8%                                                │                                    
+  │  Agents                                 ██████████░░░░░░░░░░    51.7%                                                │                                    
+  │  Git                                    ██████████░░░░░░░░░░    51.5%                                                │                                    
+  │  AI Tooling                             ██████████░░░░░░░░░░    48.6%                                                │                                    
+  │  MCP                                    █████████░░░░░░░░░░░    47.0%                                                │                                    
+  │  DevOps                                 █████████░░░░░░░░░░░    45.1%                                                │                                    
+  │  RAG                                    █████████░░░░░░░░░░░    44.7%                                                │                                    
+  │  Platform Engineering                   █████████░░░░░░░░░░░    43.9%                                                │                                    
+  │  SQL                                    ████████░░░░░░░░░░░░    41.7%                                                │                                    
+  │  Vector DB                              ████████░░░░░░░░░░░░    38.9%                                                │                                    
+  │  GenAI                                  ███████░░░░░░░░░░░░░    35.8%                                                              │
 
 
 Java Backend Developer with AWS CloudExperience: 5+ YearsLocation: Trivandrum (TCS Office)Interview Mode: 
