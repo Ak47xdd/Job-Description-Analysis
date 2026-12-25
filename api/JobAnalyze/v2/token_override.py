@@ -121,9 +121,20 @@ def _compiled_pattern(skill: str) -> re.Pattern[str]:
 
 
 def skill_is_explicitly_present(skill: str, text: str) -> bool:
-    """Return True only for an isolated, case-insensitive exact token/phrase."""
+    """Return True only for an isolated, case-insensitive exact token/phrase.
+
+    Room is also an ordinary English word, so only treat it as the AndroidX
+    persistence library when the JD independently names Android or Kotlin.
+    """
     if not skill or not text:
         return False
+    if str(skill).strip().lower() == "room":
+        has_android_context = (
+            skill_is_explicitly_present("android", text)
+            or skill_is_explicitly_present("kotlin", text)
+        )
+        if not has_android_context:
+            return False
     return _compiled_pattern(skill).search(text) is not None
 
 
