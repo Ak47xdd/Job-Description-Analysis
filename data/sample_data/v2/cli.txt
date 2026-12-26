@@ -495,26 +495,26 @@ Strong hands-on experience with Azure services (Functions, Service Bus, Azure SQ
 Solid experience with Azure Databricks, Apache Spark, and writing optimized SQL/Python queries for large-scale data processing and analytics.
 Proficiency in modern JavaScript frameworks (Angular, React, or Vue) with experience developing enterprise-grade front-end applications.
 
-  │  Spark                   ████████████████████  100.0%                                                                │                                    
-  │  Scala                   ████████████████████  100.0%                                                                │                                ▇▇  
-  │  Full-Stack              ████████████████████  100.0%                                                                │                                    
-  │  Data Integration        ████████████████████  100.0%                                                                │                                    
-  │  Data Engineering        ████████████████████  100.0%                                                                │                                    
-  │  .NET                    ████████████████████  100.0%                                                                │                                    
-  │  AWS/Azure               ████████████████░░░░   77.9%                                                                │                                    
-  │  Platform Engineering    ███████████████░░░░░   73.5%                                                                │                                    
-  │  Security                ██████████████░░░░░░   70.7%                                                                │                                    
-  │  DevOps                  █████████████░░░░░░░   66.1%                                                                │                                    
-  │  Linux                   ███████████░░░░░░░░░   54.8%                                                                │                                    
-  │  Git                     ███████████░░░░░░░░░   54.3%                                                                │                                    
-  │  Python                  ██████████░░░░░░░░░░   52.2%                                                                │                                    
-  │  Cloud                   ██████████░░░░░░░░░░   51.4%                                                                │                                    
-  │  Microservices           ██████████░░░░░░░░░░   50.9%                                                                │                                    
-  │  Networking              ██████████░░░░░░░░░░   49.4%                                                                │                                    
-  │  Observability           ██████████░░░░░░░░░░   48.0%                                                                │                                    
-  │  JavaScript              █████████░░░░░░░░░░░   46.6%                                                                │                                    
-  │  APIs                    █████████░░░░░░░░░░░   43.2%                                                                │                                    
-  │  C#                      █████████░░░░░░░░░░░   43.1% 
+  │  Spark                                  ████████████████████   100.0%                                                │                                    
+  │  Scala                                  ████████████████████   100.0%                                                │                                ▇▇  
+  │  Full-Stack                             ████████████████████   100.0%                                                │                                    
+  │  Data Integration                       ████████████████████   100.0%                                                │                                    
+  │  Data Engineering                       ████████████████████   100.0%                                                │                                    
+  │  .NET                                   ████████████████████   100.0%                                                │                                    
+  │  AWS/Azure                              ████████████████░░░░    77.9%                                                │                                    
+  │  Platform Engineering                   ███████████████░░░░░    73.5%                                                │                                    
+  │  Security                               ██████████████░░░░░░    70.7%                                                │                                    
+  │  DevOps                                 █████████████░░░░░░░    66.1%                                                │                                    
+  │  Linux                                  ███████████░░░░░░░░░    54.8%                                                │                                    
+  │  Git                                    ███████████░░░░░░░░░    54.3%                                                │                                    
+  │  Python                                 ██████████░░░░░░░░░░    52.2%                                                │                                    
+  │  Cloud                                  ██████████░░░░░░░░░░    51.4%                                                │                                    
+  │  Microservices                          ██████████░░░░░░░░░░    50.9%                                                │                                    
+  │  Networking                             ██████████░░░░░░░░░░    49.4%                                                │                                    
+  │  Observability                          ██████████░░░░░░░░░░    48.0%                                                │                                    
+  │  JavaScript                             █████████░░░░░░░░░░░    46.6%                                                │                                    
+  │  APIs                                   █████████░░░░░░░░░░░    43.2%                                                │                                    
+  │  C#                                     █████████░░░░░░░░░░░    43.1%  
 
 Role: Salesforce CPQ QA Engineer (Playwright Automation)
 
