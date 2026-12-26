@@ -192,26 +192,26 @@ Deep knowledge of Azure cloud services, with a basic understanding of AWS as a p
 Experience in developing and managing cloud infrastructures using Crossplane.io is a plus.
 
 
-  │  GitHub                  ████████████████████  100.0%                                                                │                                    
-  │  AWS/Azure               ███████████████░░░░░   75.4%                                                                │                                    
-  │  Platform Engineering    ███████████████░░░░░   73.2%                                                                │                                ▅▅  
-  │  DevOps                  █████████████░░░░░░░   65.5%                                                                │                                    
-  │  Security                █████████████░░░░░░░   63.1%                                                                │                                    
-  │  Git                     ████████████░░░░░░░░   59.8%                                                                │                                    
-  │  Python                  ████████████░░░░░░░░   57.8%                                                                │                                    
-  │  TypeScript              ██████████░░░░░░░░░░   51.9%                                                                │                                    
-  │  Linux                   ██████████░░░░░░░░░░   50.9%                                                                │                                    
-  │  APIs                    ██████████░░░░░░░░░░   50.7%                                                                │                                    
-  │  Distributed Systems     █████████░░░░░░░░░░░   47.3%                                                                │                                    
-  │  JavaScript              █████████░░░░░░░░░░░   46.6%                                                                │                                    
-  │  Cloud                   █████████░░░░░░░░░░░   45.8%                                                                │                                    
-  │  Networking              █████████░░░░░░░░░░░   44.3%                                                                │                                    
-  │  Observability           █████████░░░░░░░░░░░   43.9%                                                                │                                    
-  │  Go                      ████████░░░░░░░░░░░░   42.1%                                                                │                                    
-  │  Event-Driven Architect  ████████░░░░░░░░░░░░   42.0%                                                                │                                    
-  │  SQL                     ████████░░░░░░░░░░░░   41.7%                                                                │                                    
-  │  Automation              ████████░░░░░░░░░░░░   40.4%                                                                │                                    
-  │  Testing                 ████████░░░░░░░░░░░░   37.8%
+  │  GitHub                                 ████████████████████   100.0%                                                │                                    
+  │  AWS/Azure                              ███████████████░░░░░    75.4%                                                │                                    
+  │  Platform Engineering                   ███████████████░░░░░    73.2%                                                │                                    
+  │  DevOps                                 █████████████░░░░░░░    65.5%                                                │                                    
+  │  Security                               █████████████░░░░░░░    63.1%                                                │                                    
+  │  Git                                    ████████████░░░░░░░░    59.8%                                                │                                    
+  │  Python                                 ████████████░░░░░░░░    57.8%                                                │                                    
+  │  TypeScript                             ██████████░░░░░░░░░░    51.9%                                                │                                ▆▆  
+  │  Linux                                  ██████████░░░░░░░░░░    50.9%                                                │                                    
+  │  APIs                                   ██████████░░░░░░░░░░    50.7%                                                │                                    
+  │  Distributed Systems                    █████████░░░░░░░░░░░    47.3%                                                │                                    
+  │  JavaScript                             █████████░░░░░░░░░░░    46.6%                                                │                                    
+  │  Cloud                                  █████████░░░░░░░░░░░    45.8%                                                │                                    
+  │  Networking                             █████████░░░░░░░░░░░    44.3%                                                │                                    
+  │  Observability                          █████████░░░░░░░░░░░    43.9%                                                │                                    
+  │  Go                                     ████████░░░░░░░░░░░░    42.1%                                                │                                    
+  │  Event-Driven Architecture              ████████░░░░░░░░░░░░    42.0%                                                │                                    
+  │  SQL                                    ████████░░░░░░░░░░░░    41.7%                                                │                                    
+  │  Automation                             ████████░░░░░░░░░░░░    40.4%                                                │                                    
+  │  Testing                                ████████░░░░░░░░░░░░    37.8%
 
 
 Job Title - Cloud Architect - Associate Manager - ACS SONG 
