@@ -414,13 +414,13 @@ monitoring and observability.
 - Proven ability to leverage AI tools to enhance productivity, optimise workflows to solve business problems, while applying critical judgment to ensure responsible and ethical use of data and AI outputs.
 
 
-  │  Performance Tuning      ████████████████████  100.0%                                                                │                                    
-  │  Migration               ████████████████████  100.0%                                                                │                                    
-  │  SQL                     █████████████░░░░░░░   65.3%                                                                │                                    
-  │  Java                    ███████████░░░░░░░░░   53.5%                                                                │                                    
-  │  AI/ML                   ██████████░░░░░░░░░░   52.2%                                                                │                                    
-  │  Observability           █████████░░░░░░░░░░░   43.3%                                                                │                                    
-  │  Platform Engineering    █████████░░░░░░░░░░░   42.6% 
+  │  Performance Tuning                     ████████████████████   100.0%                                                │                                    
+  │  Migration                              ████████████████████   100.0%                                                │                                    
+  │  SQL                                    █████████████░░░░░░░    65.3%                                                │                                    
+  │  Java                                   ███████████░░░░░░░░░    53.5%                                                │                                    
+  │  AI/ML                                  ██████████░░░░░░░░░░    52.2%                                                │                                    
+  │  Observability                          █████████░░░░░░░░░░░    43.3%                                                │                                    
+  │  Platform Engineering                   █████████░░░░░░░░░░░    42.6%
 
 
 Must-Have Skills
