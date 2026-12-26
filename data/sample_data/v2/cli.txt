@@ -289,20 +289,20 @@ Familiarity with Generative AI technologies (e.g., LLMs, transformers, prompt en
 Experience with MLOps tools, pipeline orchestration (e.g., MLflow, Airflow), or cloud platforms (AWS, GCP, Azure).
 
 
-  │  GitHub                  ████████████████████  100.0%                                                                │                                    
-  │  Scala                   ████████████████████  100.0%                                                                │                                    
-  │  Performance Tuning      ████████████████████  100.0%                                                                │                                    
-  │  MLOps                   ████████████████████  100.0%                                                                │                                    
-  │  Data Science            ████████████████████  100.0%                                                                │                                    
-  │  Python                  █████████████░░░░░░░   65.3%                                                                │                                    
-  │  AI/ML                   ███████████░░░░░░░░░   55.1%                                                                │                                    
-  │  Prompt Engineering      ███████████░░░░░░░░░   54.1%                                                                │                                    
-  │  SQL                     ███████████░░░░░░░░░   53.9%                                                                │                                    
-  │  NLP                     █████████░░░░░░░░░░░   43.3%                                                                │                                    
-  │  Git                     ████████░░░░░░░░░░░░   42.0%                                                                │                                    
-  │  Testing                 ████████░░░░░░░░░░░░   37.8%                                                                │                                    
-  │  LLMs                    ███████░░░░░░░░░░░░░   35.2%                                                                │                                    
-  │  R                       ██████░░░░░░░░░░░░░░   30.1% 
+  │  GitHub                                 ████████████████████   100.0%                                                │                                    
+  │  Scala                                  ████████████████████   100.0%                                                │                                    
+  │  Performance Tuning                     ████████████████████   100.0%                                                │                                    
+  │  MLOps                                  ████████████████████   100.0%                                                │                                    
+  │  Data Science                           ████████████████████   100.0%                                                │                                    
+  │  Python                                 █████████████░░░░░░░    65.3%                                                │                                    
+  │  AI/ML                                  ███████████░░░░░░░░░    55.1%                                                │                                    
+  │  Prompt Engineering                     ███████████░░░░░░░░░    54.1%                                                │                                    
+  │  SQL                                    ███████████░░░░░░░░░    53.9%                                                │                                    
+  │  NLP                                    █████████░░░░░░░░░░░    43.3%                                                │                                    
+  │  Git                                    ████████░░░░░░░░░░░░    42.0%                                                │                                    
+  │  Testing                                ████████░░░░░░░░░░░░    37.8%                                                │                                    
+  │  LLMs                                   ███████░░░░░░░░░░░░░    35.2%                                                │                                    
+  │  R                                      ██████░░░░░░░░░░░░░░    30.1%
 
 
 Abbott India is hiring a Senior Data Analyst in Thiruvananthapuram. This is a full-time, permanent role for candidates who want to work on real data analytics problems — owning datasets, numbers and reporting that the business actually makes decisions on, not practice exercises.
