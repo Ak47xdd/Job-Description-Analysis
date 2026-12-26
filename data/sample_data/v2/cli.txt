@@ -615,17 +615,17 @@ Exposure to API integrations, cloud-based applications, and enterprise system ar
 Experience working with US-based clients and distributed engineering teams.
 Experience in qualified services, accounting, financial services, or similar business domains would be an advantage. 
 
-  │  System Architecture     ████████████████████  100.0%                                                                │                                    
-  │  Migration               ████████████████████  100.0%                                                                │                                    
-  │  Integrations            ████████████████████  100.0%                                                                │                                    
-  │  Documentation           ████████████████████  100.0%                                                                │                                    
-  │  Agentic AI              ████████████████████  100.0%                                                                │                                    
-  │  Accounting              ████████████████████  100.0%                                                                │                                    
-  │  AI/ML                   ███████████░░░░░░░░░   52.6%                                                                │                                    
-  │  DevOps                  █████████░░░░░░░░░░░   42.8%                                                                │                                    
-  │  Automation              ████████░░░░░░░░░░░░   40.4%                                                                │                                    
-  │  Testing                 ████████░░░░░░░░░░░░   37.8%                                                                │                                    
-  │  Agile                   ███████░░░░░░░░░░░░░   32.6% 
+  │  System Architecture                    ████████████████████   100.0%                                                │                                    
+  │  Migration                              ████████████████████   100.0%                                                │                                    
+  │  Integrations                           ████████████████████   100.0%                                                │                                    
+  │  Documentation                          ████████████████████   100.0%                                                │                                    
+  │  Agentic AI                             ████████████████████   100.0%                                                │                                    
+  │  Accounting                             ████████████████████   100.0%                                                │                                    
+  │  AI/ML                                  ███████████░░░░░░░░░    52.6%                                                │                                    
+  │  DevOps                                 █████████░░░░░░░░░░░    42.8%                                                │                                    
+  │  Automation                             ████████░░░░░░░░░░░░    40.4%                                                │                                    
+  │  Testing                                ████████░░░░░░░░░░░░    37.8%                                                │                                    
+  │  Agile                                  ███████░░░░░░░░░░░░░    32.6%
 
 Mobile Application Developer (Android & iOS)
 
