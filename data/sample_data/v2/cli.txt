@@ -545,15 +545,15 @@ API Testing, Defect Tracking, Playwright, Functional Testing
 About UST
 UST is a global digital transformation solutions provider. For more than 20 years, UST has worked side by side with the world’s best companies to make a real impact through transformation. Powered by technology, inspired by people and led by purpose, UST partners with their clients from design to operation. With deep domain expertise and a future-proof philosophy, UST embeds innovation and agility into their clients’ organizations. With over 30,000 employees in 30 countries, UST builds for boundless impact—touching billions of lives in the process.
 
-  │  Playwright              ████████████████████  100.0%                                                                │                                    
-  │  Integrations            ████████████████████  100.0%                                                                │                                    
-  │  Documentation           ████████████████████  100.0%                                                                │                                    
-  │  Digital Transformation  ████████████████████  100.0%                                                                │                                    
-  │  CRM                     ████████████████████  100.0%                                                                │                                    
-  │  Configuration           ████████████████████  100.0%                                                                │                                    
-  │  Automation              ████████░░░░░░░░░░░░   40.4%                                                                │                                    
-  │  Salesforce              ████████░░░░░░░░░░░░   39.8%                                                                │                                    
-  │  Testing                 ████████░░░░░░░░░░░░   37.8% 
+  │  Playwright                             ████████████████████   100.0%                                                │                                    
+  │  Integrations                           ████████████████████   100.0%                                                │                                    
+  │  Documentation                          ████████████████████   100.0%                                                │                                    
+  │  Digital Transformation                 ████████████████████   100.0%                                                │                                    
+  │  CRM                                    ████████████████████   100.0%                                                │                                    
+  │  Configuration                          ████████████████████   100.0%                                                │                                    
+  │  Automation                             ████████░░░░░░░░░░░░    40.4%                                                │                                    
+  │  Salesforce                             ████████░░░░░░░░░░░░    39.8%                                                │                                ▂▂  
+  │  Testing                                ████████░░░░░░░░░░░░    37.8% 
 
 
 We are looking for an experienced Lead Business Analyst to support the ongoing development, enhancement, and operational evolution of the client platform. The ideal candidate should have strong business analysis capabilities, experience working with enterprise applications, and the ability to operate effectively within an agile engineering environment.
