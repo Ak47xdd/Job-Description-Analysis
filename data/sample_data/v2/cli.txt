@@ -246,11 +246,11 @@ Track infrastructure risks, assumptions, issues, and dependencies, and provide u
 Support internal initiatives and represent the company at relevant industry events.
 
 
-  │  Web Applications        ████████████████████  100.0%                                                                │                                    
-  │  AWS/Azure               ███████████░░░░░░░░░   56.8%                                                                │                                    
-  │  Microservices           ██████████░░░░░░░░░░   50.9%                                                                │                                    
-  │  DevOps                  █████████░░░░░░░░░░░   42.8%                                                                │                                ▄▄  
-  │  Security                ████████░░░░░░░░░░░░   38.2%                                                                
+  │  Web Applications                       ████████████████████   100.0%                                                │                                    
+  │  AWS/Azure                              ███████████░░░░░░░░░    56.8%                                                │                                    
+  │  Microservices                          ██████████░░░░░░░░░░    50.9%                                                │                                    
+  │  DevOps                                 █████████░░░░░░░░░░░    42.8%                                                │                                ▄▄  
+  │  Security                               ████████░░░░░░░░░░░░    38.2%                                                                
 
 
 
