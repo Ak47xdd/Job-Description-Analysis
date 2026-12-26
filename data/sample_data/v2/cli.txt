@@ -343,15 +343,15 @@ Eligibility criteria
 • Soft skills: structured thinking, attention to detail, stakeholder communication, ownership and the confidence to flag a number that looks wrong.
 
 
-  │  Data Engineering        ████████████████████  100.0%                                                                │                                    
-  │  A/B Testing             ████████████████████  100.0%                                                                │                                    
-  │  SQL                     ██████████████░░░░░░   70.6%                                                                │                                    
-  │  Python                  █████████████░░░░░░░   67.4%                                                                │                                    
-  │  Statistical Analysis    ███████████░░░░░░░░░   54.7%                                                                │                                    
-  │  Data Analytics          █████████░░░░░░░░░░░   45.8%                                                                │                                    
-  │  Tableau                 ████████░░░░░░░░░░░░   42.1%                                                                │                                    
-  │  Power BI                ████████░░░░░░░░░░░░   41.0%                                                                │                                    
-  │  Testing                 ████████░░░░░░░░░░░░   37.8% 
+  │  Data Engineering                       ████████████████████   100.0%                                                │                                    
+  │  A/B Testing                            ████████████████████   100.0%                                                │                                    
+  │  SQL                                    ██████████████░░░░░░    70.6%                                                │                                    
+  │  Python                                 █████████████░░░░░░░    67.4%                                                │                                    
+  │  Statistical Analysis                   ███████████░░░░░░░░░    54.7%                                                │                                    
+  │  Data Analytics                         █████████░░░░░░░░░░░    45.8%                                                │                                    
+  │  Tableau                                ████████░░░░░░░░░░░░    42.1%                                                │                                    
+  │  Power BI                               ████████░░░░░░░░░░░░    41.0%                                                │                                    
+  │  Testing                                ████████░░░░░░░░░░░░    37.8%
 
 Predicted :
   SQL, Python, Power BI, Tableau, Data Analysis, Statistical Analysis, A/B Testing, Data Engineering
