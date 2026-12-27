@@ -889,11 +889,11 @@ Present findings and recommendations to senior management.
 Monitor market trends and economic conditions for investment strategy insights.
 Ensure compliance with regulatory requirements and internal policies.
 
-  │  Financial Modeling      ████████████████████  100.0%                                                                │                                    
-  │  Financial Analysis      ████████████████████  100.0%                                                                │                                    
-  │  Data Analysis Tools     ████████████████████  100.0%                                                                │                                    
-  │  Budgeting               ████████████████████  100.0%                                                                │                                    
-  │  Analytical Skills       ████████████████████  100.0%
+  │  Financial Modeling                     ████████████████████   100.0%                                                │                                    
+  │  Financial Analysis                     ████████████████████   100.0%                                                │                                    
+  │  Data Analysis Tools                    ████████████████████   100.0%                                                │                                    
+  │  Budgeting                              ████████████████████   100.0%                                                │                                    
+  │  Analytical Skills                      ████████████████████   100.0% 
 
 The HR Generalist will be responsible for overseeing and managing the HR functions within the organization. This includes manpower planning, recruitments, IR, performance appraisal, benefits and compensation administration, compliance with labour laws and statutory provisions, and fostering a positive organizational culture. This role collaborates closely with leadership to align HR strategies with organizational goals and ensure that employee needs are met.
 
