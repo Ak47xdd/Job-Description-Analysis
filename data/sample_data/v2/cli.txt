@@ -980,26 +980,26 @@ Develop and execute digital marketing strategies focused on organic growth and b
 Key Requirements
 Minimum 4 years of experience in digital marketing. Experience in SaaS or technology product marketing. Knowledge of Google Ads and Meta Ads. Experience with email marketing and marketing automation. Understanding of conversion rate optimization and growth marketing.
 
-  │  Social Media Marketing  ████████████████████  100.0%                                                                │                                    
-  │  Meta Ads                ████████████████████  100.0%                                                                │                                ▃▃  
-  │  Marketing Automation    ████████████████████  100.0%                                                                │                                    
-  │  Market Research         ████████████████████  100.0%                                                                │                                    
-  │  GEO                     ████████████████████  100.0%                                                                │                                    
-  │  Email Marketing         ████████████████████  100.0%                                                                │                                    
-  │  Digital Marketing       ████████████████████  100.0%                                                                │                                    
-  │  Content Marketing       ████████████████████  100.0%                                                                │                                    
-  │  Competitor Analysis     ████████████████████  100.0%                                                                │                                    
-  │  AEO                     ████████████████████  100.0%                                                                │                                    
-  │  SEO                     ████████████████░░░░   82.3%                                                                │                                    
-  │  AI/ML                   ████████████████░░░░   79.1%                                                                │                                    
-  │  Google Analytics        ████████████████░░░░   78.8%                                                                │                                    
-  │  HTML                    █████████████░░░░░░░   65.9%                                                                │                                    
-  │  Link Building           ████████████░░░░░░░░   61.0%                                                                │                                    
-  │  Content Management Sys  ████████████░░░░░░░░   60.2%                                                                │                                    
-  │  Google Ads              ███████████░░░░░░░░░   56.4%                                                                │                                    
-  │  Content Writing         ██████████░░░░░░░░░░   52.5%                                                                │                                    
-  │  Off-Page Optimization   ██████████░░░░░░░░░░   52.0%                                                                │                                    
-  │  SaaS                    █████████░░░░░░░░░░░   44.5%
+  │  Social Media Marketing                 ████████████████████   100.0%                                                │                                    
+  │  Meta Ads                               ████████████████████   100.0%                                                │                                    
+  │  Marketing Automation                   ████████████████████   100.0%                                                │                                    
+  │  Market Research                        ████████████████████   100.0%                                                │                                    
+  │  GEO                                    ████████████████████   100.0%                                                │                                    
+  │  Email Marketing                        ████████████████████   100.0%                                                │                                    
+  │  Digital Marketing                      ████████████████████   100.0%                                                │                                    
+  │  Content Marketing                      ████████████████████   100.0%                                                │                                    
+  │  Competitor Analysis                    ████████████████████   100.0%                                                │                                    
+  │  AEO                                    ████████████████████   100.0%                                                │                                    
+  │  SEO                                    ████████████████░░░░    82.3%                                                │                                    
+  │  AI/ML                                  ████████████████░░░░    79.1%                                                │                                    
+  │  Google Analytics                       ████████████████░░░░    78.8%                                                │                                    
+  │  HTML                                   █████████████░░░░░░░    65.9%                                                │                                    
+  │  Link Building                          ████████████░░░░░░░░    61.0%                                                │                                    
+  │  Content Management Systems             ████████████░░░░░░░░    60.2%                                                │                                    
+  │  Google Ads                             ███████████░░░░░░░░░    56.4%                                                │                                    
+  │  Content Writing                        ██████████░░░░░░░░░░    52.5%                                                │                                    
+  │  Off-Page Optimization                  ██████████░░░░░░░░░░    52.0%                                                │                                    
+  │  SaaS                                   █████████░░░░░░░░░░░    44.5%
 
 We are looking for a versatile Bilingual Academic & Digital Content Writer (English & Malayalam) to join our Digital Team. You will be responsible for creating, adapting, and optimizing university-level educational and web content across both languages. The ideal candidate combines strong higher-education subject comprehension with modern digital writing skills—translating dense academic topics into engaging, easy-to-digest digital formats for university students.
 
