@@ -1346,10 +1346,10 @@ Good to have
 Experience with healthcare software
 Knowledge of patient care standards
 
-  │  Leadership              ████████████████████  100.0%                                                                │                                    
-  │  Problem Solving         ████████████████████  100.0%                                                                │                                    
-  │  Process Improvement     ████████████████████  100.0%                                                                │                                    
-  │  Communication           ████████████████████  100.0% 
+  │  Leadership                             ████████████████████   100.0%                                                │                                    
+  │  Problem Solving                        ████████████████████   100.0%                                                │                                    
+  │  Process Improvement                    ████████████████████   100.0%                                                │                                    
+  │  Communication                          ████████████████████   100.0% 
 
 Job Requirements
 Quest Global is a global engineering services company that supports customers across a range of industries, including Aerospace & Defence, Automotive, Energy, Hi-Tech, MedTech & Healthcare, Rail, and Semiconductors. The company operates across multiple countries with engineering and delivery centres worldwide.
@@ -1359,9 +1359,6 @@ We believe the hardest engineering problems need polymaths: curious minds who se
 Description
 
 Job Requirements
- 
-
- 
 
 Minimum 3-5 years’ experience in medical device industry
 
