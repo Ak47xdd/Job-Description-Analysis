@@ -1106,13 +1106,13 @@ Other Requirements
 
 Other Requirement : Bachelor\'s degree or diploma in IT or a related field preferred. 1–3 years of relevant IT Service Desk experience. ITIL Foundation certification preferred. Willingness to work in 24×7 rotational shifts, including weekends and holidays. Experience supporting global enterprise customers preferred. Ability to handle high-volume support environments. Experience supporting BFSI or insurance-sector customers is advantageous. Familiarity with remote support tools and enterprise security policies. Strong ticket documentation and customer interaction skills. Ability to work independently and collaborate with resolver groups.
 
-  │  Technical Support       ████████████████████  100.0%                                                                │                                    
-  │  Servicenow              ████████████████████  100.0%                                                                │                                    
-  │  Onboarding              ████████████████████  100.0%                                                                │                                    
-  │  Itil                    ████████████████████  100.0%                                                                │                                    
-  │  Documentation           ████████████████████  100.0%                                                                │                                    
-  │  Networking              ████████░░░░░░░░░░░░   40.5%                                                                │                                    
-  │  Security                ████████░░░░░░░░░░░░   38.2%  
+  │  Technical Support                      ████████████████████   100.0%                                                │                                    
+  │  Servicenow                             ████████████████████   100.0%                                                │                                    
+  │  Onboarding                             ████████████████████   100.0%                                                │                                    
+  │  Itil                                   ████████████████████   100.0%                                                │                                    
+  │  Documentation                          ████████████████████   100.0%                                                │                                    
+  │  Networking                             ████████░░░░░░░░░░░░    40.5%                                                │                                    
+  │  Security                               ████████░░░░░░░░░░░░    38.2% 
 
 Build your supply chain analytics career at John Deere India as a Supply Chain Data Analyst in Thiruvananthapuram. This is a full-time position with genuine ownership from the first month — your own datasets, your own dashboards, and stakeholders who rely on them.
 
