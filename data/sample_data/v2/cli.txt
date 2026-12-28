@@ -1263,14 +1263,14 @@ Excellent communication, analytical, and leadership skills
 Proficient in project management tools
 Ability to adapt to evolving technologies
 
-  │  Migration               ████████████████████  100.0%                                                                │                                    
-  │  Documentation           ████████████████████  100.0%                                                                │                                    
-  │  Change Management       ████████████████████  100.0%                                                                │                                    
-  │  Networking              ████████░░░░░░░░░░░░   40.5%                                                                │                                    
-  │  Security                ████████░░░░░░░░░░░░   38.2%                                                                │                                    
-  │  Testing                 ████████░░░░░░░░░░░░   37.8%                                                                │                                    
-  │  Governance              ███████░░░░░░░░░░░░░   35.8%                                                                │                                    
-  │  Agile                   ███████░░░░░░░░░░░░░   32.6% 
+  │  Migration                              ████████████████████   100.0%                                                │                                    
+  │  Documentation                          ████████████████████   100.0%                                                │                                    
+  │  Change Management                      ████████████████████   100.0%                                                │                                    
+  │  Networking                             ████████░░░░░░░░░░░░    40.5%                                                │                                    
+  │  Security                               ████████░░░░░░░░░░░░    38.2%                                                │                                    
+  │  Testing                                ████████░░░░░░░░░░░░    37.8%                                                │                                    
+  │  Governance                             ███████░░░░░░░░░░░░░    35.8%                                                │                                ▄▄  
+  │  Agile                                  ███████░░░░░░░░░░░░░    32.6%  
 
 Job Title: English Teacher (IGCSE & AS/A Levels)
 
