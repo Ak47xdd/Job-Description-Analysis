@@ -1449,14 +1449,13 @@ Material selection proficiency. Assess the impact of alternate material and fina
 
 Labelling and Packaging design experience
 
-  │  Material Selection      ████████████████████  100.0%                                                                │                                    
-  │  Documentation           ████████████████████  100.0%                                                                │                                    
-  │  Change Management       ████████████████████  100.0%                                                                │                                    
-  │  Assembly                ████████████████████  100.0%                                                                │                                    
-  │  Cad                     ████████████░░░░░░░░   62.1%                                                                │                                    
-  │  Mechanical Design       ███████████░░░░░░░░░   57.4%                                                                │                                    
-  │  Gd&t                    ███████████░░░░░░░░░   52.9%                                                                │                                ▄▄  
-  │  Risk Management         ████████░░░░░░░░░░░░   39.0% 
+  │  Material Selection                     ████████████████████   100.0%                                                │                                    
+  │  Documentation                          ████████████████████   100.0%                                                │                                    
+  │  Change Management                      ████████████████████   100.0%                                                │                                    
+  │  Assembly                               ████████████████████   100.0%                                                │                                    
+  │  Mechanical Design                      ███████████░░░░░░░░░    57.4%                                                │                                    
+  │  Gd&t                                   ███████████░░░░░░░░░    52.9%                                                │                                    
+  │  Risk Management                        ████████░░░░░░░░░░░░    39.0%  
 
 Job Summary
 
