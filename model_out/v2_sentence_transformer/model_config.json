@@ -5,7 +5,7 @@
   "input_dim": 384,
   "num_labels": 588,
   "label_vocab_path": "model/prep/v2/label_vocab_v2.json",
-  "label_vocab_sha256": "272ba4a969312039adc6db26b229636c0b2fc4d473d9c4c7347e535f02622868",
+  "label_vocab_sha256": "3bf071ccf060839b4ac1b62c44e56e4cff365591fd98dbfc5b4d57a5d8284bcb",
   "hidden_dim": 128,
   "dropout": 0.3,
   "batch_size": 32,
