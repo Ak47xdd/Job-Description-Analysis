@@ -1577,20 +1577,19 @@ Practical experience improving brand visibility across AI-powered search platfor
 Knowledge of content clustering, entity SEO, and topical authority.
 Experience developing and executing data-driven organic acquisition strategies.
 
-  │  GEO                     ████████████████████  100.0%                                                                │                                    
-  │  Competitor Analysis     ████████████████████  100.0%                                                                │                                    
-  │  AEO                     ████████████████████  100.0%                                                                │                                    
-  │  SEO                     ████████████████░░░░   79.3%                                                                │                                    
-  │  Google Analytics        ███████████████░░░░░   74.8%                                                                │                                    
-  │  AI/ML                   █████████████░░░░░░░   66.3%                                                                │                                    
-  │  Schema Markup           ████████████░░░░░░░░   61.8%                                                                │                                    
-  │  Link Building           ████████████░░░░░░░░   60.8%                                                                │                                    
-  │  HTML                    ███████████░░░░░░░░░   56.8%                                                                │                                    
-  │  Content Management Sys  ██████████░░░░░░░░░░   50.4%                                                                │                                    
-  │  Content Writing         █████████░░░░░░░░░░░   45.4%                                                                │                                    
-  │  SaaS                    █████████░░░░░░░░░░░   44.5%                                                                │                                    
-  │  Structured Data         ████████░░░░░░░░░░░░   42.0%                                                                │                                    
-  │  Vector DB               ███████░░░░░░░░░░░░░   34.3%
+  │  GEO                                    ████████████████████   100.0%                                                │                                    
+  │  Competitor Analysis                    ████████████████████   100.0%                                                │                                    
+  │  AEO                                    ████████████████████   100.0%                                                │                                    
+  │  SEO                                    ████████████████░░░░    79.3%                                                │                                    
+  │  Google Analytics                       ███████████████░░░░░    74.8%                                                │                                    
+  │  AI/ML                                  █████████████░░░░░░░    66.3%                                                │                                    
+  │  Schema Markup                          ████████████░░░░░░░░    61.8%                                                │                                    
+  │  Link Building                          ████████████░░░░░░░░    60.8%                                                │                                    
+  │  HTML                                   ███████████░░░░░░░░░    56.8%                                                │                                    
+  │  Content Management Systems             ██████████░░░░░░░░░░    50.4%                                                │                                    
+  │  Content Writing                        █████████░░░░░░░░░░░    45.4%                                                │                                    
+  │  SaaS                                   █████████░░░░░░░░░░░    44.5%                                                │                                    
+  │  Structured Data                        ████████░░░░░░░░░░░░    42.0% 
 
 Talent Acquisition Specialist (KERALITES only - NON IT)
 
