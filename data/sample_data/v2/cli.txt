@@ -1688,7 +1688,7 @@ Expect to leave with real project experience, exposure to professional tooling a
 How to apply
 Click Apply Now. If you are not logged in you will be asked to sign in and register first, after which you will be taken to Finvu's official careers page to complete your application. Applications are reviewed on a rolling basis and seats are limited, so apply early
 
-  │  Interviews              ████████████████████  100.0%                                                                │                                    
-  │  Documentation           ████████████████████  100.0%                                                                │                                    
-  │  Testing                 ████████░░░░░░░░░░░░   37.8% 
+  │  Interviews                             ████████████████████   100.0%                                                │                                    
+  │  Documentation                          ████████████████████   100.0%                                                │                                    
+  │  Testing                                ████████░░░░░░░░░░░░    37.8%
 
