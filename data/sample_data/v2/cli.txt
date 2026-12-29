@@ -1522,19 +1522,18 @@ Bachelor or Master’s degree in a related field.
 Preferred Skills
 Relevant industry certifications such as CISA, CISSP, CISM, CEH, or ISO 27001 LA/IA.
 
-  │  Documentation           ████████████████████  100.0%                                                                │                                    
-  │  Cobit                   ████████████████████  100.0%                                                                │                                    
-  │  Erp                     ███████████░░░░░░░░░   55.4%                                                                │                                    
-  │  Cisa                    ██████████░░░░░░░░░░   52.0%                                                                │                                    
-  │  Governance              ██████████░░░░░░░░░░   50.2%                                                                │                                    
-  │  Itgc                    █████████░░░░░░░░░░░   45.8%                                                                │                                    
-  │  Office Productivity     █████████░░░░░░░░░░░   43.9%                                                                │                                    
-  │  Cissp                   █████████░░░░░░░░░░░   43.5%                                                                │                                    
-  │  Risk Management         ████████░░░░░░░░░░░░   42.0%                                                                │                                    
-  │  Sox                     ████████░░░░░░░░░░░░   42.0%                                                                │                                    
-  │  Cism                    ████████░░░░░░░░░░░░   41.4%                                                                │                                    
-  │  Security                ████████░░░░░░░░░░░░   38.2%                                                                │                                    
-  │  Testing                 ████████░░░░░░░░░░░░   37.8% 
+  │  Documentation                          ████████████████████   100.0%                                                │                                    
+  │  Cobit                                  ████████████████████   100.0%                                                │                                    
+  │  Erp                                    ███████████░░░░░░░░░    55.4%                                                │                                    
+  │  Cisa                                   ██████████░░░░░░░░░░    52.0%                                                │                                    
+  │  Governance                             ██████████░░░░░░░░░░    49.2%                                                │                                    
+  │  Itgc                                   █████████░░░░░░░░░░░    45.8%                                                │                                    
+  │  Cissp                                  █████████░░░░░░░░░░░    43.5%                                                │                                    
+  │  Sox                                    ████████░░░░░░░░░░░░    42.0%                                                │                                    
+  │  Security                               ████████░░░░░░░░░░░░    41.4%                                                │                                    
+  │  Cism                                   ████████░░░░░░░░░░░░    41.4%                                                │                                    
+  │  Testing                                ████████░░░░░░░░░░░░    37.8%                                                │                                    
+  │  Risk Management                        ███████░░░░░░░░░░░░░    37.2% 
 
 We are looking for an experienced Senior Organic Growth Specialist with strong expertise in SEO, AEO, GEO, and organic growth strategies. The candidate will be responsible for improving organic search visibility, driving website traffic, increasing qualified leads, and strengthening brand presence across traditional search engines and AI-powered platforms.
 
